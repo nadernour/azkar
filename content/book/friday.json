@@ -333,7 +333,7 @@
         "collection": "ibnmajah",
         "hadith": 1278
       },
-      "text": "حدثنا أبو كريب محمد بن العلاء ثنا عبد الله بن المبارك عن عبد الله بن عبد الرحمن ابن يعلى عن عمرو بن شعيب عن أبيه **عن جده أن النبي ﷺ كبُّر في صلاة العيد سبعا وخمسا .**",
+      "text": "حدثنا أبو كريب محمد بن العلاء ثنا عبد الله بن المبارك عن عبد الله بن عبد الرحمن ابن يعلى عن عمرو بن شعيب عن أبيه **عن جده أن النبي ﷺ كبَّر في صلاة العيد سبعا وخمسا .**",
       "grading": "حسن لما بعد",
       "takhrij": "وأخرجه أبو داود رقم ١١٥١ ، وابن الجارود في المنتقى ٢٦٢ ، وأحمد ٢ / ١٨٠ .",
       "footnotes": [],
@@ -348,22 +348,11 @@
           "decided_by": "owner",
           "source": "transcriber",
           "reason": "Owner's review 2026-10-23 (decided by Claude at the owner's request): The grading's final «ه» is missing: «حسن لما بعده» (supported by the next entry, 582, the same practice of seven and five takbirs), as the Sheikh writes it elsewhere."
-        },
-        {
-          "id": 7,
-          "field": "text",
-          "printed": "كبُّر",
-          "corrected": "كبّر",
-          "confidence": 0.95,
-          "status": "approved",
-          "decided_by": "owner",
-          "source": "transcriber",
-          "reason": "Owner's review 2026-10-23 (decided by Claude at the owner's request): A misprinted vowel: «أن النبي ﷺ كَبَّر» takes a fatha with the shadda, but the page prints a damma-shaped stroke (zoomed at 1600 dpi, unlike the fatha of «رحَّب», p. 287). Only the shadda is kept."
         }
       ],
       "transcriber_notes": [
-        "Zoomed: «كبُّر» is printed with a shadda and a damma-like mark over the ba.",
-        "The grading reads «حسن لما بعد» as printed (presumably «لما بعده», i.e. supported by the next entry)."
+        "The grading reads «حسن لما بعد» as printed (presumably «لما بعده», i.e. supported by the next entry).",
+        "2026-11-17 shadda pass: at 2200 dpi the stroke is over the shadda (as on «علَّمه», p. 13), so the page prints «كَبَّر» with a fatha, which is right; the 2026-10-23 correction and the same-day kasra reading were wrong."
       ]
     },
     {
@@ -376,26 +365,15 @@
         "collection": "ibnmajah",
         "hadith": 1277
       },
-      "text": "حدثنا هشام بن عمار ثنا عبد الرحمن بن سعد بن عمار بن سعد مؤذن رسول الله ﷺ حدثني أبي عن أبيه **عن جده أن رسول الله ﷺ كان يكبُّر في العيدين في الأولى سبعا قبل القراءة وفي الآخرة خمسا قبل القراءة .**",
+      "text": "حدثنا هشام بن عمار ثنا عبد الرحمن بن سعد بن عمار بن سعد مؤذن رسول الله ﷺ حدثني أبي عن أبيه **عن جده أن رسول الله ﷺ كان يكبِّر في العيدين في الأولى سبعا قبل القراءة وفي الآخرة خمسا قبل القراءة .**",
       "grading": null,
       "takhrij": "والحاكم ٣ / ٦٠٧ ، والبيهقي ٣ / ٢٨٨ ، والدارمي ١ / ٣٧٦ ، وابن الجارود ٢٦٢ .",
       "footnotes": [],
-      "corrections": [
-        {
-          "id": 8,
-          "field": "text",
-          "printed": "يكبُّر",
-          "corrected": "يكبّر",
-          "confidence": 0.95,
-          "status": "approved",
-          "decided_by": "owner",
-          "source": "transcriber",
-          "reason": "Owner's review 2026-10-23 (decided by Claude at the owner's request): A misprinted vowel: «كان يُكَبِّر» takes a kasra under the shadda, but the page prints a damma-shaped stroke (zoomed). Only the shadda is kept."
-        }
-      ],
+      "corrections": [],
       "transcriber_notes": [
         "No grading is printed: the hadith is followed by «****», the end of the chapter.",
-        "Zoomed: «يكبُّر» is printed with a shadda and a damma-like mark."
+        "Zoomed: «يكبُّر» is printed with a shadda and a damma-like mark.",
+        "2026-11-17 (owner, confirmed at high zoom): the short stroke between the shadda and its letter is a kasra (docs/transcription.md, «Shadda with kasra»), not a damma or fatha; the 2026-10-23 reading was wrong."
       ]
     }
   ]

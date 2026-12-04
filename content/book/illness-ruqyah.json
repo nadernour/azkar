@@ -287,7 +287,7 @@
         "volume": 10,
         "page": 131
       },
-      "text": "حدثنا موسى بن إسماعيل حدثنا أبو عوانة عن منصور عن إبراهيم عن مسروق **عن عائشة رضي الله عنها أن رسول الله ﷺ إذا أتى مريضا ، أو أُتيَ به إليه قال عليه الصلاة والسلام : « أذهِبِ الباس ربّ الناس ، اشف وأنت الشافي ، لا شفاء إلا شفاؤك ، شفاء لا يغادر سقما » .** ورواه البخاري أيضا فتح ج١٠ ص٢٠٦ بزيادة يمسح بيده اليمنى ويقول : … .",
+      "text": "حدثنا موسى بن إسماعيل حدثنا أبو عوانة عن منصور عن إبراهيم عن مسروق **عن عائشة رضي الله عنها أن رسول الله ﷺ إذا أتى مريضا ، أو أُتيَ به إليه قال عليه الصلاة والسلام : « أذهِبِ الباس ربَّ الناس ، اشف وأنت الشافي ، لا شفاء إلا شفاؤك ، شفاء لا يغادر سقما » .** ورواه البخاري أيضا فتح ج١٠ ص٢٠٦ بزيادة يمسح بيده اليمنى ويقول : … .",
       "grading": "صحيح",
       "takhrij": "ورواه مسلم ج١٤ ص١٨٠ ، وأحمد ٦ / ٤٥ ، ١٠٩ ، ١١٤ ، ١٢٠ ، ١٢٦ ، ١٣١ ، ٢٧٨ .",
       "footnotes": [],
@@ -315,7 +315,8 @@
       ],
       "transcriber_notes": [
         "The Sheikh's line «ورواه البخاري أيضا … بزيادة …», printed in regular type before the grading, is kept in `text` as printed.",
-        "Marks zoomed: «أُتيَ», «أذهِبِ», «ربّ» (shadda only, no vowel)."
+        "Marks zoomed: «أُتيَ», «أذهِبِ», «ربّ» (shadda only, no vowel).",
+        "2026-11-17 shadda pass (owner's rule: a stroke over the shadda is a fatha, under it a kasra): the vowel printed with the shadda is now recorded."
       ]
     },
     {
@@ -329,14 +330,15 @@
         "volume": 10,
         "page": 123
       },
-      "text": "حدثنا يحيى بن يحيى أبو زكريا أخبرنا سليمان بن بلال عن يحيى بن سعيد قال : سمعت القاسم بن محمد قال : **قالت عائشة : وارأساه ، فقال رسول الله ﷺ : « ذاك لو كان وأنا حي فأستغفر لك وأدعو لك » . فقالت عائشة : واثكْلياه ، والله إني لأظنك تحب موتي ، ولو كان ذلك لظللت آخر يومك معرّسا ببعض أزواجك . فقال النبي ﷺ : « بل أنا وارأساه ، لقد هممت - أو أردت - أن أرسل إلى أبي بكر وابنه ، فأعهد أن يقول القائلون ، أو يتمنى المتمنون ، ثم قلت : يأبى الله ويدفع المؤمنون ، أو يدفع الله ويأبى المؤمنون » .**",
+      "text": "حدثنا يحيى بن يحيى أبو زكريا أخبرنا سليمان بن بلال عن يحيى بن سعيد قال : سمعت القاسم بن محمد قال : **قالت عائشة : وارأساه ، فقال رسول الله ﷺ : « ذاك لو كان وأنا حي فأستغفر لك وأدعو لك » . فقالت عائشة : واثكْلياه ، والله إني لأظنك تحب موتي ، ولو كان ذلك لظللت آخر يومك معرِّسا ببعض أزواجك . فقال النبي ﷺ : « بل أنا وارأساه ، لقد هممت - أو أردت - أن أرسل إلى أبي بكر وابنه ، فأعهد أن يقول القائلون ، أو يتمنى المتمنون ، ثم قلت : يأبى الله ويدفع المؤمنون ، أو يدفع الله ويأبى المؤمنون » .**",
       "grading": "صحيح",
       "takhrij": null,
       "footnotes": [],
       "corrections": [],
       "transcriber_notes": [
         "No numbered source footnote is printed for this entry, so `takhrij` is null.",
-        "Zoomed at 1600 dpi: «واثكْلياه» has a sukun on the kaf; «معرّسا» has a shadda on the ra (a small extra stroke on it may be a vowel, but too unclear to transcribe)."
+        "Zoomed at 1600 dpi: «واثكْلياه» has a sukun on the kaf; «معرّسا» has a shadda on the ra (a small extra stroke on it may be a vowel, but too unclear to transcribe).",
+        "2026-11-17 shadda pass (owner's rule: a stroke over the shadda is a fatha, under it a kasra): the vowel printed with the shadda is now recorded."
       ]
     },
     {
@@ -514,13 +516,14 @@
         "volume": 11,
         "page": 179
       },
-      "text": "حدثنا محمد بن يوسف حدثنا سفيان عن هشام بن عروة عن أبيه **عن عائشة رضي الله عنها قالت : قال النبي ﷺ : « اللهم حبّب إلينا المدينة ، كما حبَّبت إلينا مكة أو أشد ، وانقل حماها إلى الجُحْفة ، اللهم بارك لنا في مدّنا وصاعنا » .**",
+      "text": "حدثنا محمد بن يوسف حدثنا سفيان عن هشام بن عروة عن أبيه **عن عائشة رضي الله عنها قالت : قال النبي ﷺ : « اللهم حبِّب إلينا المدينة ، كما حبَّبت إلينا مكة أو أشد ، وانقل حماها إلى الجُحْفة ، اللهم بارك لنا في مدِّنا وصاعنا » .**",
       "grading": "صحيح",
       "takhrij": "ورواه مسلم ج٩ ص١٥٠ نووي ، وأحمد ٦ / ٦٥ .",
       "footnotes": [],
       "corrections": [],
       "transcriber_notes": [
-        "Marks zoomed: «حبَّبت» (shadda and fatha), «الجُحْفة»; on «حبّب» and «مدّنا» the shadda's vowel stroke is too unclear to read, so only the shadda is transcribed."
+        "Marks zoomed: «حبَّبت» (shadda and fatha), «الجُحْفة»; on «حبّب» and «مدّنا» the shadda's vowel stroke is too unclear to read, so only the shadda is transcribed.",
+        "2026-11-17 shadda pass (owner's rule: a stroke over the shadda is a fatha, under it a kasra): the vowel printed with the shadda is now recorded."
       ]
     },
     {

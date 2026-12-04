@@ -397,7 +397,7 @@
         "volume": 11,
         "page": 196
       },
-      "text": "حدثنا محمد بن بشار حدثنا عبد الملك بن صباح حدثنا شعبة عن أبي إسحاق عن ابن أبي موسى **عن أبيه عن النبي ﷺ أنه كان يدعو بهذا الدعاء : « رب اغفر لي خطيئتي وجهلي ، وإسرافي في أمري كله ، وما أنت أعلم به مني ، اللهم اغفر لي خطاياي وعمدي ، وجهلي وجدي ، وكل ذلك عندي ، اللهم اغفر لي ما قدمت وما أخرت ، وما أسررت وما أعلنت ، أنت المقدم وأنت المؤخر ، وأنت على كل شيء قدير » .** وقال عبيد الله بن معاذ حدثنا أبي حدثنا شعبة عن أبي إسحاق عن أبي بردة بن أبي موسى عن أبيه عن النبي ﷺ بنحوه .",
+      "text": "حدثنا محمد بن بشار حدثنا عبد الملك بن صباح حدثنا شعبة عن أبي إسحاق عن ابن أبي موسى **عن أبيه عن النبي ﷺ أنه كان يدعو بهذا الدعاء : « رب اغفر لي خطيئتي وجهلي ، وإسرافي في أمري كله ، وما أنت أعلم به مني ، اللهم اغفر لي خطاياي وعمدي ، وجهلي وجِدِّي ، وكل ذلك عندي ، اللهم اغفر لي ما قدمت وما أخرت ، وما أسررت وما أعلنت ، أنت المقدم وأنت المؤخر ، وأنت على كل شيء قدير » .** وقال عبيد الله بن معاذ حدثنا أبي حدثنا شعبة عن أبي إسحاق عن أبي بردة بن أبي موسى عن أبيه عن النبي ﷺ بنحوه .",
       "grading": "صحيح",
       "takhrij": "ورواه مسلم ج١٧ ص٤٠ .",
       "footnotes": [
@@ -407,16 +407,17 @@
         {
           "id": 6,
           "field": "text",
-          "printed": "وجدي",
+          "printed": "وجِدِّي",
           "corrected": "وهزلي",
           "confidence": 0.9,
-          "status": "approved",
-          "decided_by": "auto",
-          "reason": "Substitution: the printed wording occurs nowhere (with 3 word(s) of context); the alternative is attested 1 time(s) in the collections and 1 on dorar.net; the OCR confirms the page prints it; in the hadith text the wording of the cited source (bukhari 6398) is used."
+          "status": "rejected",
+          "decided_by": "owner",
+          "reason": "Substitution: the printed wording occurs nowhere (with 3 word(s) of context); the alternative is attested 1 time(s) in the collections and 1 on dorar.net; the OCR confirms the page prints it; in the hadith text the wording of the cited source (bukhari 6398) is used. Rejected by the owner on 2026-11-18 (second look): the book's «وجِدِّي» is kept."
         }
       ],
       "transcriber_notes": [
-        "The further chain «وقال عبيد الله بن معاذ … بنحوه», printed in regular type without an entry number, is kept in text as printed."
+        "The further chain «وقال عبيد الله بن معاذ … بنحوه», printed in regular type without an entry number, is kept in text as printed.",
+        "2026-11-18 (owner, on the scan): «وجِدِّي» is printed with a kasra under the jim and a shadda with kasra on the dal."
       ]
     },
     {
@@ -482,7 +483,7 @@
         "volume": 17,
         "page": 79
       },
-      "text": "حدثنا قتيبة بن سعيد وأبو كامل فضيل بن حسين الجحدري كلاهما عن يزيد بن زريع - واللفظ لأبي كامل - حدثنا يزيد حدثنا التيمي عن أبي عثمان **عن عبد الله ابن مسعود أن رجلا أصاب من امرأة قبلة فأتى النبي ﷺ فذكر ذلك له قال : فنزلت : ﴿ أقم الصلاة طرفى النهار وزلفا من الليل إن الحسنات يذهبن السيئات ذلك ذكرى للذاكرين ﴾ قال : فقال الرجل : إليّ هذه يا رسول الله ؟ قال : « لمن عمل بها من أمتي » .**",
+      "text": "حدثنا قتيبة بن سعيد وأبو كامل فضيل بن حسين الجحدري كلاهما عن يزيد بن زريع - واللفظ لأبي كامل - حدثنا يزيد حدثنا التيمي عن أبي عثمان **عن عبد الله ابن مسعود أن رجلا أصاب من امرأة قبلة فأتى النبي ﷺ فذكر ذلك له قال : فنزلت : ﴿ أقم الصلاة طرفى النهار وزلفا من الليل إن الحسنات يذهبن السيئات ذلك ذكرى للذاكرين ﴾ قال : فقال الرجل : إليَّ هذه يا رسول الله ؟ قال : « لمن عمل بها من أمتي » .**",
       "grading": "صحيح",
       "takhrij": "وأخرجه البخاري ج٨ ص٣٥٥ فتح ، والترمذي في التفسير تفسير سورة القدر ، وابن ماجه في الصلاة ٢٣٢ ، وأحمد ١ / ٤٣٠ ، وعزاه المزي في الأطراف للنسائيّ في السنن الكبرى في التفسير .",
       "footnotes": [
@@ -492,7 +493,7 @@
         {
           "id": 8,
           "field": "text",
-          "printed": "إليّ",
+          "printed": "إليَّ",
           "corrected": "ألي",
           "confidence": 0.9,
           "status": "approved",
@@ -503,7 +504,8 @@
       ],
       "transcriber_notes": [
         "«ابن مسعود» starts a line, kept as printed. Review of 2026-11-15: the ya of «إليّ» (before «هذه») carries a small mark, the same as on «إليّ» elsewhere in the book; transcribed as a shadda. The book's reading «إليّ هذه» (hamza under the alif) is a misprint for «ألي هذه», corrected by hand.",
-        "The takhrij prints «تفسير سورة القدر» although the verse is from Hud; transcribed as printed."
+        "The takhrij prints «تفسير سورة القدر» although the verse is from Hud; transcribed as printed.",
+        "2026-11-18 (owner, on the scan): the mark on the ya of «إليَّ» (before «هذه») is a shadda with a fatha on top."
       ]
     },
     {

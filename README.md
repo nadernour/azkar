@@ -1,12 +1,12 @@
 # Azkar
 
-A free, offline iPhone and Android app with the authentic azkar (remembrances) of the day and night, in Arabic and English.
+A free, offline Android app (iPhone later) with the authentic azkar (remembrances) of the day and night, in Arabic and English.
 
 All content comes from the book **الصحيح المسند من أذكار اليوم والليلة** (*Al-Sahih al-Musnad min Adhkar al-Yawm wal-Laylah*) by Sheikh Mustafa al-Adawi. The Sheikh has allowed his work to be used freely for the benefit of people.
 
 ## Status
 
-The whole book is transcribed: 693 numbered entries in 41 chapters (pp. 5–439) plus the Sheikh's own text, each matched, cross-checked with OCR, vocalized and reviewed. The review of 2026-10-23 settled every open question (`.cache/reports/review-2026-10-23.html`), and a second review, finished on 2026-11-15, read every page again against the scans and judged every earlier decision (`.cache/reports/review-2026-11-15.html`). Nothing is open. Next is step 7, preparing the content for the app. No app code yet.
+The whole book is transcribed: 693 numbered entries in 41 chapters (pp. 5–439) plus the Sheikh's own text, each matched, cross-checked with OCR, vocalized and reviewed. The review of 2026-10-23 settled every open question (`.cache/reports/review-2026-10-23.html`), and a second review, finished on 2026-11-15, read every page again against the scans and judged every earlier decision (`.cache/reports/review-2026-11-15.html`). Nothing is open. On 2026-11-17 the owner reviewed every decision on one page and confirmed them (one heading correction undone, six vowel readings fixed). Next is step 7, preparing the content for the app. No app code yet.
 
 ## Features
 
@@ -14,20 +14,22 @@ The whole book is transcribed: 693 numbered entries in 41 chapters (pp. 5–439)
 
 1. **Main sections:** Morning, Evening, After Prayer, Sleep & Waking, Adhan & Mosque, Home, Food, Travel, Distress & Illness, Istighfar, General Dhikr
 2. **Browse by the book's chapters**, in the Sheikh's original order
-3. **Dhikr card:** fully vocalized Arabic text, repeat count, virtue (فضل), source and the Sheikh's grading (صحيح / حسن), with a tap to show the full narration and chain of narrators
+3. **Dhikr card:** Arabic text with tashkeel (the book's marks and the matched hadith's; words with neither stay bare), repeat count, virtue (فضل), source and the Sheikh's grading (صحيح / حسن), with a tap to show the full narration and chain of narrators
 4. **Tap counter** on each dhikr that moves to the next one when a set is done, with progress through a session (e.g. the morning azkar)
 5. **Vibration when a set is complete** (not on every tap)
 6. **Free tasbih counter**
-7. **English translation and transliteration**, each of which can be shown or hidden
-8. **Arabic or English interface** (right-to-left / left-to-right)
-9. **Search** in Arabic (ignores tashkeel and hamza forms) and in English
-10. **Favorites**
-11. **Reading settings:** font size, light / dark mode
-12. **Share** a dhikr as text with its source, or as an image card
-13. **Fully offline**, with no account, ads or tracking
-14. **About screen** crediting the Sheikh and the book
+7. **Arabic interface** (right-to-left)
+8. **Search** in Arabic (ignores tashkeel and hamza forms)
+9. **Favorites**
+10. **Reading settings:** font size, light / dark mode
+11. **Share** a dhikr as text with its source, or as an image card
+12. **Fully offline**, with no account, ads or tracking
+13. **About screen** crediting the Sheikh and the book
 
 ### Later
+
+- English translation and transliteration, and an English interface: left out of v1 (owner, 2026-11-17), since a translation of religious text needs a qualified translator and reviewer
+- Footnotes and source references (not shown in v1; they need a reading pass against the scans first)
 
 - More languages (Urdu, Indonesian, French, Turkish, …)
 
@@ -55,14 +57,14 @@ After all chapters are done:
 7. **Prepare for the app.** Pull out the exact words to say, repeat counts and virtues. Assign sections and tags. Mark entries that are supporting hadith (virtues, rulings) rather than azkar to recite. Points the build must handle, found in the reviews of 2026-10-23 and 2026-11-15:
    - Apply every approved correction, to all fields (`text`, `heading`, `grading`, `takhrij`, `footnotes.N`) and to the Sheikh's own text, with `corrected()` in `tools/book.py`.
    - `text` also holds further narrations and the Sheikh's remarks («قلت : …», «وقال الطبراني …»); separate them from the hadith, which can also improve matching (entry 132's three Tabarani narrations keep it unmatched and unvocalized).
-   - About 9% of hadith-text words have no tashkeel, mostly in the 41 entries whose source isn't in the databases or whose match is weak (`content/vocalized/`, `tashkeel: none`).
+   - About 9% of hadith-text words have no tashkeel, mostly in the 41 entries whose source isn't in the databases or whose match is weak (`content/vocalized/`, `tashkeel: none`). They stay bare in v1, including in the words to say (owner, 2026-11-17).
    - The book's letter forms are kept as printed («فى», final «ى» for «ي», «على» for «علي»); decide how to display them.
    - Some quotations open without closing as printed (e.g. entries 152, 248, 312, 605), so « » can't be relied on to find the words to say.
    - An entry without a heading of its own inherits the one before it, which may not describe it (entry 143, «سبحان الله وبحمده», sits under «سيد الاستغفار»); give app titles per entry.
    - A work unit is not always one subject: entries 567–569 (fasting and Laylat al-Qadr, pp. 353–354) sit in the `dreams` unit because the book prints no chapter title before them, and entry 568 stands under entry 567's heading. Assign sections per entry.
    - Words flagged `near_difference` (about 1,200) or `conflict` (14) in `content/vocalized/` carry a database ending that may not fit the book's wording, or a printed mark the database disagrees with (entry 168: the book reads the verb «قدَّر الله», the database the noun); check their endings when the display text is built.
-   - Footnotes and source references were transcribed without an OCR cross-check and only sampled in the reviews; have them read once more before they are shown in the app.
-8. **Translate.** Write the English translation of the meaning and the transliteration, then have them reviewed.
+   - Footnotes and source references were transcribed without an OCR cross-check and only sampled in the reviews; have them read once more before they are shown in the app (not in v1).
+8. **Translate** (after v1). The English translation of the meaning and the transliteration, by a qualified translator, then reviewed.
 9. **Final review.** A person with Arabic and sharia knowledge checks every entry before release.
 
 ### Content tools
@@ -122,14 +124,17 @@ Each entry record holds:
 
 ## Tech stack
 
-- **React Native + Expo (TypeScript):** one codebase for iPhone and Android. Expo's cloud build service (EAS) builds and submits the iPhone app without needing a Mac.
-- **expo-sqlite** for the bundled database.
+- **Kotlin + Jetpack Compose**, native Android first (decided 2026-11-17, replacing the React Native + Expo plan). iOS comes later.
+- Android 7.0 and newer (minSdk 24, as in the Riyad app). One Activity, Navigation Compose, Material 3; no dependency-injection framework and no network permission; R8 and a Baseline Profile.
+- **A bundled SQLite database** built from the content JSON by a Python script, opened with Room (`createFromAsset`), with an FTS table for search. Favorites, counters and settings live in a separate database and DataStore, so content updates never touch them.
+- A plain Android app with no extra structure for iOS (the owner's answer of 2026-11-18). iOS is decided when its turn comes; the content database and JSON can be reused by any iOS app.
 
 ## Release
 
 - Apple Developer account ($99/year) and Google Play developer account ($25 one-time)
 - Privacy policy (required by both stores, even though the app collects no data)
-- Store listings and screenshots in Arabic and English
+- Store listings and screenshots in Arabic (the app is Arabic-only in v1)
+- Google Play first; Apple when the iOS app exists
 
 ## Sources and credits
 

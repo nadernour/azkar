@@ -146,7 +146,7 @@
         "volume": 11,
         "page": 188
       },
-      "text": "حدثنا إسماعيل قال : حدثنا مالك عن نافع **عن عبد الله بن عمر رضي الله عنهما أن رسول الله ﷺ كان إذا قفل من غزو أو حج أو عمرة يكبُّر على كل شرف من الأرض ثلاث تكبيرات ثم يقول : « لا إله إلا الله وحده لا شريك له ، له الملك وله الحمد وهو على كل شيء قدير ، آيبون تائبون عابدون ، لربنا حامدون صدق الله وعده ، ونصر عبده ، وهزم الأحزاب وحده » .**",
+      "text": "حدثنا إسماعيل قال : حدثنا مالك عن نافع **عن عبد الله بن عمر رضي الله عنهما أن رسول الله ﷺ كان إذا قفل من غزو أو حج أو عمرة يكبِّر على كل شرف من الأرض ثلاث تكبيرات ثم يقول : « لا إله إلا الله وحده لا شريك له ، له الملك وله الحمد وهو على كل شيء قدير ، آيبون تائبون عابدون ، لربنا حامدون صدق الله وعده ، ونصر عبده ، وهزم الأحزاب وحده » .**",
       "grading": "صحيح",
       "takhrij": "ورواه مسلم ج٩ ص١١٢ نووي ، وأبو داود ج٣ ص٢١٣ ، والترمذي ج٤ ص٢١ تحفة وقال : حسن صحيح . وابن السني في عمل اليوم والليلة رقم ٥١٩ ورقم ٥٣٥ ، وأحمد ٢ / ١٥ ، ٦٣ .",
       "footnotes": [
@@ -154,22 +154,11 @@
         "(**) [على «حج»] قوله من غزو أو حج أو عمرة : قال الحافظ ظاهره اختصاص ذلك بهذه الأمور الثلاثة وليس الحكم كذلك عند الجمهور بل يشرع قول ذلك في كل سفر إذا كان سفر طاعة كصلة الرحم وطلب العلم لما يشمل الجميع من اسم الطاعة .",
         "(***) [على «عابدون»] في بعض الروايات - الصحيحة أيضا - زيادة ساجدون ."
       ],
-      "corrections": [
-        {
-          "id": 17,
-          "field": "text",
-          "printed": "يكبُّر",
-          "corrected": "يكبّر",
-          "confidence": 0.95,
-          "status": "approved",
-          "decided_by": "owner",
-          "source": "transcriber",
-          "reason": "Owner's review 2026-10-23 (decided by Claude at the owner's request): A misprinted vowel: «يُكَبِّر على كل شرف» takes a kasra under the shadda, but the page prints a damma-shaped stroke (zoomed at 408 dpi). Only the shadda is kept, so the database's «يُكَبِّرُ» shows."
-        }
-      ],
+      "corrections": [],
       "transcriber_notes": [
         "«يكبُّر» zoomed: a shadda with a damma is printed over the ba.",
-        "Footnote (**) runs from p. 396 onto p. 397 («=») and is joined."
+        "Footnote (**) runs from p. 396 onto p. 397 («=») and is joined.",
+        "2026-11-17 (owner, confirmed at high zoom): the short stroke between the shadda and its letter is a kasra (docs/transcription.md, «Shadda with kasra»), not a damma or fatha; the 2026-10-23 reading was wrong."
       ]
     },
     {

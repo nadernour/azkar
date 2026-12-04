@@ -478,7 +478,7 @@
         "volume": 8,
         "page": 144
       },
-      "text": "حدثني محمد بن عبيد حدثنا عيسى بن يونس عن عمر بن سعيد قال : أخبرني ابن أبي مليكة أن أبا عمر ذكوان مولى عائشة أخبره **أن عائشة كانت تقول : إن من نعم الله عليّ ، أن رسول الله ﷺ توفي في بيتي وفي يومي بين سحري ونحري ، وأن الله جمع بين ريقي وريقه عند موته . دخل عليّ عبد الرحمن وبيده السواك ، وأنا مسندة رسول الله ﷺ ، فرأيته ينظر إليه ، وعرفت أنه يحب السواك ، فقلت : آخذه لك ؟ فأشار برأسه أن نعم ، فتناولته ، فاشتد عليه ، وقلت : ألينه لك ؟ فأشار برأسه أن نعم ، فلينته ، فأمره ، وبين يديه ركوة - أو علبة يشك عمر - فيها ماء ، فجعل يدخل يديه في الماء ، فيمسح بها وجهه يقول : « لا إله إلا الله ، إن للموت سكرات » ثم نصب يده ، فجعل يقول : « في الرفيق الأعلى » ، حتى قبض ، ومالت يده .**",
+      "text": "حدثني محمد بن عبيد حدثنا عيسى بن يونس عن عمر بن سعيد قال : أخبرني ابن أبي مليكة أن أبا عمر ذكوان مولى عائشة أخبره **أن عائشة كانت تقول : إن من نعم الله عليَّ ، أن رسول الله ﷺ توفي في بيتي وفي يومي بين سحري ونحري ، وأن الله جمع بين ريقي وريقه عند موته . دخل عليَّ عبد الرحمن وبيده السواك ، وأنا مسندة رسول الله ﷺ ، فرأيته ينظر إليه ، وعرفت أنه يحب السواك ، فقلت : آخذه لك ؟ فأشار برأسه أن نعم ، فتناولته ، فاشتد عليه ، وقلت : ألينه لك ؟ فأشار برأسه أن نعم ، فلينته ، فأمره ، وبين يديه ركوة - أو علبة يشك عمر - فيها ماء ، فجعل يدخل يديه في الماء ، فيمسح بها وجهه يقول : « لا إله إلا الله ، إن للموت سكرات » ثم نصب يده ، فجعل يقول : « في الرفيق الأعلى » ، حتى قبض ، ومالت يده .**",
       "grading": "صحيح",
       "takhrij": null,
       "footnotes": [],
@@ -517,7 +517,8 @@
       "transcriber_notes": [
         "The hadith runs onto p. 291; grading on p. 291.",
         "«عليّ» (twice): a shadda is printed over the ya (zoomed).",
-        "No source-reference footnote is printed for this entry on pp. 290–291; takhrij is null."
+        "No source-reference footnote is printed for this entry on pp. 290–291; takhrij is null.",
+        "2026-11-17 shadda pass (owner's rule: a stroke over the shadda is a fatha, under it a kasra): the vowel printed with the shadda is now recorded."
       ]
     },
     {
@@ -1072,7 +1073,7 @@
         "volume": 3,
         "page": 160
       },
-      "text": "حدثنا أبو نعيم حدثنا سعيد بن عبيد عن علي بن ربيعة **عن المغيرة رضي الله عنه قال : سمعت رسول الله ﷺ يقول : « إنَّ كذبا عليّ ليس ككذب على أحد ، من كذب عليّ عامدا متعمدا فليتبوأ مقعده من النار » . سمعت النبي ﷺ يقول : « من نيح عليه يعذب بما نيح عليه » .**",
+      "text": "حدثنا أبو نعيم حدثنا سعيد بن عبيد عن علي بن ربيعة **عن المغيرة رضي الله عنه قال : سمعت رسول الله ﷺ يقول : « إنَّ كذبا عليَّ ليس ككذب على أحد ، من كذب عليّ عامدا متعمدا فليتبوأ مقعده من النار » . سمعت النبي ﷺ يقول : « من نيح عليه يعذب بما نيح عليه » .**",
       "grading": "صحيح",
       "takhrij": "روى مسلم الجزء الأخير من الحديث « من نيح .. » ج٦ ص٢٣٥ نووي ، ولفظ « من كذب .. النار » رواه مسلم ج١٨ ص١٢٩ من حديث أبي سعيد الخدري ، والجزء الخاص بالنياحة رواه الترمذي ج٤ ص٧٨٠ تحفة وقال : حسن صحيح غريب . وأحمد ٤ / ٢٥٢ .",
       "footnotes": [],
@@ -1091,7 +1092,8 @@
       "transcriber_notes": [
         "«إنَّ»: a shadda and a fatha over the nun; «عليّ» (twice): a shadda after the ya (zoomed at 543 dpi).",
         "In the chain, «علي بن ربيعة» carries small marks under the lam and over the ya that can't be read as definite vowels at 543 dpi; written without them.",
-        "Takhrij: «ص٧٨٠» is printed so (zoomed); kept as printed."
+        "Takhrij: «ص٧٨٠» is printed so (zoomed); kept as printed.",
+        "2026-11-17 shadda pass (owner's rule: a stroke over the shadda is a fatha, under it a kasra): the vowel printed with the shadda is now recorded."
       ]
     },
     {
@@ -1682,7 +1684,7 @@
         "volume": 4,
         "page": 466
       },
-      "text": "حدثنا المكي بن إبراهيم حدثنا يزيد بن أبي عبيد **عن سلمة بن الأكوع رضي الله عنه قال : كنا جلوسا عند النبي ﷺ إذ أُتي بجنازة فقالوا : صل عليها ، فقال : « هل عليه دين ؟ » قالوا : لا قال : « فهل ترك شيئا ؟ » قالوا : لا فصلى عليه ، ثم أُتي بجنازة أخرى فقالوا : يا رسول الله صل عليها . قال : « هل عليه دين ؟ » قيل : نعم قال : « فهل ترك شيئا ؟ » قالوا : ثلاثة دنانير فصلى عليها . ثم أُتي بالثالثة فقالوا : صل عليها فقال : « هل ترك شيئا ؟ » قالو : لا فقال : « هل عليه دين ؟ » قالوا : ثلاثة دنانير قال : « صلوا على صاحبكم » . قال أبو قتادة : صلّ عليه يا رسول الله وعليَّ دينه . فصلى عليه .**",
+      "text": "حدثنا المكي بن إبراهيم حدثنا يزيد بن أبي عبيد **عن سلمة بن الأكوع رضي الله عنه قال : كنا جلوسا عند النبي ﷺ إذ أُتي بجنازة فقالوا : صل عليها ، فقال : « هل عليه دين ؟ » قالوا : لا قال : « فهل ترك شيئا ؟ » قالوا : لا فصلى عليه ، ثم أُتي بجنازة أخرى فقالوا : يا رسول الله صل عليها . قال : « هل عليه دين ؟ » قيل : نعم قال : « فهل ترك شيئا ؟ » قالوا : ثلاثة دنانير فصلى عليها . ثم أُتي بالثالثة فقالوا : صل عليها فقال : « هل ترك شيئا ؟ » قالو : لا فقال : « هل عليه دين ؟ » قالوا : ثلاثة دنانير قال : « صلوا على صاحبكم » . قال أبو قتادة : صلِّ عليه يا رسول الله وعليَّ دينه . فصلى عليه .**",
       "grading": "صحيح",
       "takhrij": "وأخرجه النسائيّ ج٤ ص٦٥ ، وأحمد ٤ / ٤٧ ، ٥٠ .",
       "footnotes": [],
@@ -1703,7 +1705,8 @@
         "«صلّ عليه»: a shadda over the lam; «عليَّ»: a shadda and a fatha over the ya (zoomed at 724 dpi).",
         "«قالو : لا» is printed without the final alif; kept as printed.",
         "«فصلى» and «أخرى» are printed with dotless final ya.",
-        "Review 2026-10-23: «أُتي» (passive) is printed with a damma on the hamza (zoomed at 1600 dpi, p. 313); it had been written with a fatha."
+        "Review 2026-10-23: «أُتي» (passive) is printed with a damma on the hamza (zoomed at 1600 dpi, p. 313); it had been written with a fatha.",
+        "2026-11-17 shadda pass (owner's rule: a stroke over the shadda is a fatha, under it a kasra): the vowel printed with the shadda is now recorded."
       ]
     },
     {
@@ -1923,10 +1926,10 @@
           "printed": "لغيره",
           "corrected": "صحيح لغيره",
           "confidence": 0.95,
-          "status": "approved",
+          "status": "rejected",
           "decided_by": "owner",
           "source": "transcriber",
-          "reason": "Owner's review 2026-10-23 (decided by Claude at the owner's request): The grading line prints only «لغيره»: the first word is missing, with no gap where it stood (checked on the scan, p. 317). The Sheikh's own footnote on it cites «رجاله رجال الصحيح» (al-Zawa'id), and his source footnote quotes al-Albani's «إسناده صحيح» for the supporting route through Amir ibn Sa'd, so the grading is read as «صحيح لغيره»."
+          "reason": "Owner's review 2026-10-23 (decided by Claude at the owner's request): The grading line prints only «لغيره»: the first word is missing, with no gap where it stood (checked on the scan, p. 317). The Sheikh's own footnote on it cites «رجاله رجال الصحيح» (al-Zawa'id), and his source footnote quotes al-Albani's «إسناده صحيح» for the supporting route through Amir ibn Sa'd, so the grading is read as «صحيح لغيره». Rejected by the owner on 2026-11-18 (second look): the missing first word of the grading isn't supplied; it could be «حسن» as well as «صحيح»."
         }
       ],
       "transcriber_notes": [
@@ -2342,7 +2345,7 @@
         "volume": 1,
         "page": 317
       },
-      "text": "حدثنا عثمان قال : حدثنا جرير عن منصور عن مجاهد **عن ابن عباس قال : مرّ النبي ﷺ بحائط من حيطان المدينة - أو مكة - فسمع صوت إنسانين يعذبان في قبورهما فقال النبي ﷺ : « يعذبان ، وما يعذبان في كبير - ثم قال - بلى ، كان أحدهما لا يستتر من بوله وكان الآخر يمشي بالنميمة » . ثم دعا بجريدة فكسرها كسرتين فوضع على كل قبر منهما كسرة فقيل له : يا رسول الله لم فعلت هذا ؟ قال : « لعله أن يخفف عنهما ما لم تيبسا أو إلى أن ييبسا » .**",
+      "text": "حدثنا عثمان قال : حدثنا جرير عن منصور عن مجاهد **عن ابن عباس قال : مرَّ النبي ﷺ بحائط من حيطان المدينة - أو مكة - فسمع صوت إنسانين يعذبان في قبورهما فقال النبي ﷺ : « يعذبان ، وما يعذبان في كبير - ثم قال - بلى ، كان أحدهما لا يستتر من بوله وكان الآخر يمشي بالنميمة » . ثم دعا بجريدة فكسرها كسرتين فوضع على كل قبر منهما كسرة فقيل له : يا رسول الله لم فعلت هذا ؟ قال : « لعله أن يخفف عنهما ما لم تيبسا أو إلى أن ييبسا » .**",
       "grading": "صحيح",
       "takhrij": "ورواه مسلم ج٣ ص٢٠٠ ، وأبو داود ج١ ص٢٥ ، وابن ماجه مختصرا رقم ٣٤٧ ، والنسائيّ ج١ ص٢٨ ، ج٤ ص١٠٦ ، والترمذي ج١ ص٢٣٢ تحفة .",
       "footnotes": [
@@ -2353,7 +2356,8 @@
         "The citation and chain are on p. 325; the hadith, grading and takhrij on p. 326.",
         "«مرّ»: a shadda is printed over the ra (zoomed at 1600 dpi).",
         "The footnote marker (*) is printed both on «يستتر» in the text and after «وأبو داود» in the takhrij; one footnote.",
-        "«بلى», «على» and «إلى» are printed with dotless final ya."
+        "«بلى», «على» and «إلى» are printed with dotless final ya.",
+        "2026-11-17 shadda pass (owner's rule: a stroke over the shadda is a fatha, under it a kasra): the vowel printed with the shadda is now recorded."
       ]
     },
     {

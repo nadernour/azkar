@@ -204,7 +204,7 @@
         "volume": 2,
         "page": 527
       },
-      "text": "حدثنا عبد الله بن يزيد حدثنا حيوة ثنا أبو صخر أن يزيد بن عبد الله بن قسيط أخبره **عن أبي هريرة عن النبي ﷺ قال : « ما من أحد يسلم عليّ إلا رد الله عز وجل إليّ روحي حتى أرد عليه السلام » .**",
+      "text": "حدثنا عبد الله بن يزيد حدثنا حيوة ثنا أبو صخر أن يزيد بن عبد الله بن قسيط أخبره **عن أبي هريرة عن النبي ﷺ قال : « ما من أحد يسلم عليَّ إلا رد الله عز وجل إليَّ روحي حتى أرد عليه السلام » .**",
       "grading": "صحيح",
       "takhrij": "وأخرجه أبو داود في الحج ٩٨ : ١ .",
       "footnotes": [
@@ -212,7 +212,8 @@
       ],
       "corrections": [],
       "transcriber_notes": [
-        "The mark over the final ya of «عليّ» and «إليّ» is a small hamza-like shadda (zoomed); written as a shadda. The (*) footnote belongs to the heading."
+        "The mark over the final ya of «عليّ» and «إليّ» is a small hamza-like shadda (zoomed); written as a shadda. The (*) footnote belongs to the heading.",
+        "2026-11-17 shadda pass (owner's rule: a stroke over the shadda is a fatha, under it a kasra): the vowel printed with the shadda is now recorded."
       ]
     },
     {
@@ -689,7 +690,7 @@
         "volume": 11,
         "page": 40
       },
-      "text": "حدثنا ابن بكير حدثنا الليث عن عقيل عن ابن شهاب عن عبد الرحمن بن عبد الله ابن كعب أن عبد الله بن كعب قال : **سمعت كعب بن مالك يحدث حين تخلف عن تبوك ونهى رسول الله ﷺ عن كلامنا ، وآتي رسول الله ﷺ فأسلّمُ عليه ، فأقول في نفسي : هل حرك شفتيه برد السلام أم لا ؟ حتى كملَت خمسون ليلة ، وآذن النبي ﷺ بتوبة الله علينا حين صلى الفجر .**",
+      "text": "حدثنا ابن بكير حدثنا الليث عن عقيل عن ابن شهاب عن عبد الرحمن بن عبد الله ابن كعب أن عبد الله بن كعب قال : **سمعت كعب بن مالك يحدث حين تخلف عن تبوك ونهى رسول الله ﷺ عن كلامنا ، وآتي رسول الله ﷺ فأسلِّمُ عليه ، فأقول في نفسي : هل حرك شفتيه برد السلام أم لا ؟ حتى كملَت خمسون ليلة ، وآذن النبي ﷺ بتوبة الله علينا حين صلى الفجر .**",
       "grading": "صحيح",
       "takhrij": "ورواه مسلم ج١٧ ص٨٧ بطوله ، وأبو داود في الطلاق ١١ : ٢ مختصرا ، والنسائي في الطلاق ١٨ : ٢ .",
       "footnotes": [
@@ -699,7 +700,8 @@
       ],
       "corrections": [],
       "transcriber_notes": [
-        "The heading is printed on two lines, «ترك رد السلام على أصحاب المعاصي» over «إذا لم تخش مفسدة», joined with a space; its (*) footnote is printed after the bold label «تعقيب :» at the foot of p. 236, kept at the start of that footnote. «ابن كعب» begins a printed line. Marks zoomed: «فأسلّمُ» (shadda on the lam, damma on the mim), «كملَت». «وآتي» and «وآذن» as printed. The unnumbered paragraph «قال الحافظ …» runs from p. 236 onto p. 237 («=») and is joined, as its own item."
+        "The heading is printed on two lines, «ترك رد السلام على أصحاب المعاصي» over «إذا لم تخش مفسدة», joined with a space; its (*) footnote is printed after the bold label «تعقيب :» at the foot of p. 236, kept at the start of that footnote. «ابن كعب» begins a printed line. Marks zoomed: «فأسلّمُ» (shadda on the lam, damma on the mim), «كملَت». «وآتي» and «وآذن» as printed. The unnumbered paragraph «قال الحافظ …» runs from p. 236 onto p. 237 («=») and is joined, as its own item.",
+        "2026-11-17 shadda pass (owner's rule: a stroke over the shadda is a fatha, under it a kasra): the vowel printed with the shadda is now recorded."
       ]
     },
     {
@@ -713,13 +715,14 @@
         "volume": 5,
         "page": 8
       },
-      "text": "حدثنا موسى بن إسماعيل حدثنا حماد أخبرنا عطاء الخرساني عن يحيى بن يعمر **عن عمار بن ياسر قال : قدمت على أهلي وقد تشققت يداي ، فخلقوني بزعفران ، فغدوت على النبي ﷺ فسلمت عليه فلم يرد عليّ ، وقال : « اذهب فاغسل هذا عنك » .**",
+      "text": "حدثنا موسى بن إسماعيل حدثنا حماد أخبرنا عطاء الخرساني عن يحيى بن يعمر **عن عمار بن ياسر قال : قدمت على أهلي وقد تشققت يداي ، فخلقوني بزعفران ، فغدوت على النبي ﷺ فسلمت عليه فلم يرد عليَّ ، وقال : « اذهب فاغسل هذا عنك » .**",
       "grading": "حسن لما بعده",
       "takhrij": "وانظر مسند أحمد ٤ / ١١١ ، ١٧١ ، ١٧٣ .",
       "footnotes": [],
       "corrections": [],
       "transcriber_notes": [
-        "«الخرساني» as printed. «عليّ» prints a shadda (zoomed)."
+        "«الخرساني» as printed. «عليّ» prints a shadda (zoomed).",
+        "2026-11-17 shadda pass (owner's rule: a stroke over the shadda is a fatha, under it a kasra): the vowel printed with the shadda is now recorded."
       ]
     },
     {

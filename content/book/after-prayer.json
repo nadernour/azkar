@@ -322,41 +322,19 @@
         "collection": "ibnmajah",
         "hadith": 928
       },
-      "text": "حدثنا هشام بن عمار ثنا عبد الحميد بن حبيب ثنا الأُوزاعي ح وحدثنا عبد الرحمن ابن إبراهيم الدمشقي قال : ثنا الوليد بن مسلم قال : حدثنا الأُوزاعي حدثني شداد أبو عمار حدثنا أبو أسماء الرحبي **حدثني ثوبان أن رسول الله ﷺ كان إذا انصرف من صلاته استغفر ثلاث مرات ثم يقول : « اللهم أنت السلام ومنك السلام تباركت يا ذا الجلال والإكرام » .**",
+      "text": "حدثنا هشام بن عمار ثنا عبد الحميد بن حبيب ثنا الأوزاعي ح وحدثنا عبد الرحمن ابن إبراهيم الدمشقي قال : ثنا الوليد بن مسلم قال : حدثنا الأوزاعي حدثني شداد أبو عمار حدثنا أبو أسماء الرحبي **حدثني ثوبان أن رسول الله ﷺ كان إذا انصرف من صلاته استغفر ثلاث مرات ثم يقول : « اللهم أنت السلام ومنك السلام تباركت يا ذا الجلال والإكرام » .**",
       "grading": "صحيح",
       "takhrij": "وأخرجه مسلم ج٥ ص٨٩ نووي ، والنسائيّ ج٣ ص٦٨ ، والترمذي تحفة ج٢ ص١٩٥ ، وأبو عوانة ج٢ ص٢٦٤ ، وأبو داود في الصلاة ٣٦١ .",
       "footnotes": [
         "(**) [على «والإكرام»] وهناك زيادة تفسيرية من قول التابعي .. وهي ( قال الوليد للأُوزاعي : كيف الاستغفار ؟ قال : تقول : استغفر الله ، استغفر الله ) ."
       ],
-      "corrections": [
-        {
-          "id": 17,
-          "field": "text",
-          "printed": "ثنا الأُوزاعي ح وحدثنا",
-          "corrected": "ثنا الأوزاعي ح وحدثنا",
-          "confidence": 0.95,
-          "status": "approved",
-          "decided_by": "owner",
-          "source": "transcriber",
-          "reason": "Owner's review 2026-10-23 (decided by Claude at the owner's request): A misprinted mark in the narrator's name: al-Awza'i is «الأَوْزاعي»; the hamza is printed with a damma-like head (zoomed at 1600 dpi). The mark is dropped so the database's tashkeel shows."
-        },
-        {
-          "id": 18,
-          "field": "text",
-          "printed": "الأُوزاعي حدثني",
-          "corrected": "الأوزاعي حدثني",
-          "confidence": 0.95,
-          "status": "approved",
-          "decided_by": "owner",
-          "source": "transcriber",
-          "reason": "Owner's review 2026-10-23 (decided by Claude at the owner's request): The same misprinted mark as in the first «الأوزاعي» of this chain; dropped so the database's tashkeel shows."
-        }
-      ],
+      "corrections": [],
       "transcriber_notes": [
         "The heading is printed «٨ -حديث ثوبان», the dash attached to «حديث»; written with spaces.",
         "«الأُوزاعي» has a damma over the hamza both times in the chain, and «للأُوزاعي» in the footnote too (checked at 1100–1600 dpi).",
         "«عبد الرحمن ابن إبراهيم»: «ابن» is printed at the start of a line; kept as printed. «ثلاث مرات ثم يقول» checked at 730 dpi.",
-        "The footnote marker is (**), since (*) on the same page belongs to entry 123. In it «استغفر» is printed with a plain alef both times; kept as printed."
+        "The footnote marker is (**), since (*) on the same page belongs to entry 123. In it «استغفر» is printed with a plain alef both times; kept as printed.",
+        "2026-11-18 (owner, on the scan): «الأوزاعي» carries no mark on the alif in either place; the damma-like mark recorded on 2026-10-23 was a misreading, so the text is bare and corrections 17 and 18 are gone."
       ]
     },
     {
@@ -403,7 +381,8 @@
         "«المقرئ» ends in a «ي»-shaped letter with the hamza above its tail and no dots (checked at 1600 dpi); written «ئ».",
         "«الصنابحى» is printed without dots under the final letter all three times (checked at 1600 dpi); kept as printed.",
         "The closing sentence «وأوصى بذلك معاذٌ الصنابحىّ وأوصى به الصنابحىّ أبا عبد الرحمن .» is in regular type. At 1600 dpi «معاذ» carries a damma whose tail curls up, read as tanween damm. Review of 2026-11-15: the small mark after both «الصنابحى» is the book's nisba mark (the same mark as on «النسائيّ»), written as a shadda by the rule; it had been read as a damma, which gave the first one (the object of «أوصى») a wrong ending.",
-        "«حيوة ابن شريح»: «ابن» is printed at the start of a line; kept as printed."
+        "«حيوة ابن شريح»: «ابن» is printed at the start of a line; kept as printed.",
+        "2026-11-18 (owner): the mark on both «الصنابحىّ» is the book's nisba mark, recorded as a bare shadda. It looks like a shadda with a damma, but the same mark stands on the object («أوصى بذلك معاذٌ الصنابحيَّ») and on the subject, so it is no vowel; the vowels come from Abu Dawud 1522."
       ]
     },
     {
@@ -568,10 +547,10 @@
           "printed": "كأجر حجة قال الطبراني",
           "corrected": "كأجر حجة وعمرة » قال : قال رسول الله ﷺ : « تامة تامة تامة » . قال الطبراني",
           "confidence": 0.95,
-          "status": "approved",
+          "status": "rejected",
           "decided_by": "owner",
           "source": "transcriber",
-          "reason": "Owner's review 2026-10-23 (decided by Claude at the owner's request): The end of the hadith was lost in typesetting: p. 87 ends with «كانت له كأجر حجة» at the end of a full line, with no closing quotation mark, just above the footnote rule, and p. 88 opens with al-Tabarani's citation (checked on the scan). The cited al-Tirmidhi 586 continues «كانت له كأجر حجة وعمرة» قال : قال رسول الله ﷺ : «تامة تامة تامة», which is restored here."
+          "reason": "Owner's review 2026-10-23 (decided by Claude at the owner's request): The end of the hadith was lost in typesetting: p. 87 ends with «كانت له كأجر حجة» at the end of a full line, with no closing quotation mark, just above the footnote rule, and p. 88 opens with al-Tabarani's citation (checked on the scan). The cited al-Tirmidhi 586 continues «كانت له كأجر حجة وعمرة» قال : قال رسول الله ﷺ : «تامة تامة تامة», which is restored here. Rejected by the owner on 2026-11-18 (second look): the hadith is shown as printed, without the restored ending."
         }
       ],
       "transcriber_notes": [

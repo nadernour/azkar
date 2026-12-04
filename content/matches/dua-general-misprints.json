@@ -1399,7 +1399,7 @@
     "decision": "approve",
     "confidence": 0.98,
     "evidence": "Substitution: the printed wording occurs nowhere (with 3 word(s) of context); the printed word exists nowhere in the collections; the alternative is attested 2 time(s) in the collections and 5 on dorar.net; the OCR confirms the page prints it.",
-    "printed": "يسّامع",
+    "printed": "يسَّامع",
     "corrected": "يتسامع"
   },
   {
