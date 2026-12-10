@@ -547,10 +547,10 @@
           "printed": "كأجر حجة قال الطبراني",
           "corrected": "كأجر حجة وعمرة » قال : قال رسول الله ﷺ : « تامة تامة تامة » . قال الطبراني",
           "confidence": 0.95,
-          "status": "rejected",
+          "status": "approved",
           "decided_by": "owner",
           "source": "transcriber",
-          "reason": "Owner's review 2026-10-23 (decided by Claude at the owner's request): The end of the hadith was lost in typesetting: p. 87 ends with «كانت له كأجر حجة» at the end of a full line, with no closing quotation mark, just above the footnote rule, and p. 88 opens with al-Tabarani's citation (checked on the scan). The cited al-Tirmidhi 586 continues «كانت له كأجر حجة وعمرة» قال : قال رسول الله ﷺ : «تامة تامة تامة», which is restored here. Rejected by the owner on 2026-11-18 (second look): the hadith is shown as printed, without the restored ending."
+          "reason": "Owner's review 2026-10-23 (decided by Claude at the owner's request): The end of the hadith was lost in typesetting: p. 87 ends with «كانت له كأجر حجة» at the end of a full line, with no closing quotation mark, just above the footnote rule, and p. 88 opens with al-Tabarani's citation (checked on the scan). The cited al-Tirmidhi 586 continues «كانت له كأجر حجة وعمرة» قال : قال رسول الله ﷺ : «تامة تامة تامة», which is restored here. Rejected by the owner on 2026-11-18 (second look); approved again by the owner on 2026-12-10, to match entry 194, on the condition that the printed quotation is left open: checked on the scan at 600 dpi, the opening «« من صلى الفجر» has no closing mark on p. 87 or at the top of p. 88."
         }
       ],
       "transcriber_notes": [

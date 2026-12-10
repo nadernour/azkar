@@ -17,10 +17,12 @@
       "book_page": 363,
       "heading": "الصيد والذبائح والأضاحي",
       "kind": "verses",
-      "text": "قال تعالى : **﴿ ولا تأكلوا مما لم يذكر اسم الله عليه وإنه لفسق وإن الشياطين ليوحون إلى أوليائهم ليجادلوكم وإن أطعمتموهم إنكم لمشركون ﴾** الأنعام .",
+      "text": "قال تعالى : **﴿ ولا تأكلوا مما لم يذكر اسم الله عليه وإنه لفسق وإن الشياطين ليوحون إلى أوليائهم ليجادلوكم وإن أطعتموهم إنكم لمشركون ﴾** الأنعام .",
       "footnotes": [],
       "corrections": [],
-      "transcriber_notes": []
+      "transcriber_notes": [
+        "Review of 2026-12-04: al-An'am 121 had been transcribed «وإن أطعمتموهم»; the page prints «أطعتموهم» (no mim after the ʿayn, zoomed at 900 dpi; the OCR read it right at 58% confidence, under the check's 80% threshold). Fixed in the text (Owner's answer of 2026-12-09 to the review questions of 2026-12-04)."
+      ]
     }
   ],
   "entries": [

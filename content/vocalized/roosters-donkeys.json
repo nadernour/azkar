@@ -9,6 +9,11 @@
       "counts": {
         "database": 41
       },
+      "compared": {
+        "open-hadith-data": 38,
+        "hisn-al-muslim": 22,
+        "dorar": 20
+      },
       "words": [
         {
           "text": "حَدَّثَنَا",

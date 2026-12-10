@@ -1,0 +1,68 @@
+{
+  "chapter": "tahajjud",
+  "readings": [
+    {
+      "entry": 23,
+      "word": 14,
+      "vocalized": "عَنْ",
+      "reading": "عَنْ",
+      "reason": "The ending doesn't depend on the difference nearby (book «طاووس», database «طَاوُسٍ،»)."
+    },
+    {
+      "entry": 23,
+      "word": 16,
+      "vocalized": "**سَمِعَ",
+      "reading": "**سَمِعَ",
+      "reason": "The ending doesn't depend on the difference nearby (book «طاووس», database «طَاوُسٍ،»)."
+    },
+    {
+      "entry": 23,
+      "word": 57,
+      "vocalized": "نُورُ",
+      "reading": "نُورُ",
+      "reason": "The ending doesn't depend on the difference nearby (book «السمٰوات والأرض ، ولك الحمد أنت ملك», database «∅»)."
+    },
+    {
+      "entry": 23,
+      "word": 65,
+      "vocalized": "السَّمَٰوَاتِ",
+      "reading": "السَّمَٰوَاتِ",
+      "reason": "The ending doesn't depend on the difference nearby (book «السمٰوات والأرض ، ولك الحمد أنت ملك», database «∅»)."
+    },
+    {
+      "entry": 23,
+      "word": 142,
+      "vocalized": "سُفْيَانُ",
+      "reading": "سُفْيَانُ",
+      "reason": "The ending doesn't depend on the difference nearby (the database's longer wording)."
+    },
+    {
+      "entry": 23,
+      "word": 143,
+      "vocalized": "قَالَ",
+      "reading": "قَالَ",
+      "reason": "The ending doesn't depend on the difference nearby (the database's longer wording)."
+    },
+    {
+      "entry": 23,
+      "word": 147,
+      "vocalized": "مُسْلِمٍ",
+      "reading": "مُسْلِمٍ",
+      "reason": "The ending doesn't depend on the difference nearby (book «∅», database «سَمِعَهُ»)."
+    },
+    {
+      "entry": 23,
+      "word": 148,
+      "vocalized": "مِنْ",
+      "reading": "مِنْ",
+      "reason": "The ending doesn't depend on the difference nearby (book «∅», database «سَمِعَهُ»)."
+    },
+    {
+      "entry": 23,
+      "word": 150,
+      "vocalized": "عَنِ",
+      "reading": "عَنِ",
+      "reason": "The ending doesn't depend on the difference nearby (book «طاووس», database «طَاوُسٍ»)."
+    }
+  ]
+}

@@ -172,7 +172,7 @@
           "status": "approved",
           "decided_by": "owner",
           "source": "transcriber",
-          "reason": "Owner's review 2026-10-23 (decided by Claude at the owner's request): The rest of the hadith was lost in typesetting: p. 128 ends with «ثم أكثر أن يقول :» and p. 129 opens with the next heading and entry 195 (checked on the scan), so the end, the grading and the source footnote are missing. The text printed so far matches Bukhari 540 at 97% (the same chain, Abu al-Yaman from Shu'ayb from al-Zuhri), and the end is restored from it. The grading stays null: none is printed."
+          "reason": "Owner's review 2026-10-23 (decided by Claude at the owner's request): The rest of the hadith was lost in typesetting: p. 128 ends with «ثم أكثر أن يقول :» and p. 129 opens with the next heading and entry 195 (checked on the scan), so the end, the grading and the source footnote are missing. The text printed so far matches Bukhari 540 at 97% (the same chain, Abu al-Yaman from Shu'ayb from al-Zuhri), and the end is restored from it. The grading stays null: none is printed. Confirmed by the owner on 2026-12-10, when the question was reopened. Entry 193, under the same heading «الاستعاذة من الفتن», is Qatada's narration of the same event from Anas, with the words of refuge; entry 194 is al-Zuhri's narration, and its end comes from Bukhari 540 by the same chain."
         }
       ],
       "transcriber_notes": [

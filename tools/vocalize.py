@@ -21,19 +21,57 @@ Rules (see "Content pipeline" in the README):
   follows the book's seat and the word is flagged.
 - A final «ى» that takes a vowel, shadda or sukun from the database is a ya
   («إِلَيَّ»), so it is written «ي»; a bare «ى» stays as printed.
+- A database word ending in sukun right before a joining hamza takes the helping
+  vowel of joined speech («مِنْ اللَّهِ» → «مِنَ اللَّهِ», «عَنْ ابْنِ» → «عَنِ ابْنِ»,
+  «أَدْرَكْتُمْ الْ» → «أَدْرَكْتُمُ الْ»); such words carry "helping_vowel".
+
+Other sources. Every word that took the database's marks is compared with
+three vocalized texts (tools/vowel_sources.py):
+- Open-Hadith-Data: where the matched hadith comes from hadith-api, the same
+  hadith there, found by its word pairs.
+- Hisn al-Muslim: the azkar items that share at least three word triples with
+  the entry.
+- dorar.net: the narrations found for a few phrases of the entry's text.
+The other text is lined up with the entry. For Hisn al-Muslim and dorar.net,
+which hold other narrations, a word counts only inside a run of at least
+MIN_RUN agreeing words, and not at a run's end where the texts go on
+differently. Only vowels both write count: a sukun, a mark one leaves out (the
+lam before a hamza on alif, a last letter's pause form «عَنْ» for the helping
+vowel «عَنِ») and a vowel written on the alif after its letter («لاَ» / «لَا»)
+are spelling habits, not readings. The shadda counts too, except on dorar.net,
+whose editors often leave it out. A word on which any source writes a
+different vowel gets "readings": for each source that compared it, how many of
+its texts write the same vowels ("same") and each different spelling
+(«كَلِّ»: open-hadith-data {"كُلِّ": 1}). Each entry's "compared" says how
+many of its words each source compared. The sources share some errors'
+origins, so agreement is no proof; these words are the ones a reader must
+look at first.
+
+Vowel readings. The words read by Claude (those with "readings", "near_difference"
+or "conflict" first) are recorded in content/vowels/<name>.json:
+{"readings": [{"entry", "word" (index in "words"), "vocalized" (the word as
+this tool writes it), "reading" (the word as it should be), "reason"}]}. A
+reading equal to the word confirms it ("read": "kept"); another one replaces it
+("read": "fixed", the word as this tool wrote it kept in "vocalized"). The book's
+letters never change: a reading only moves marks. A reading whose word has
+changed since is reported as stale and left out.
 """
 
 import argparse
+import collections
 import difflib
 import json
 import pathlib
 
-from arabic import normalize_word
+from arabic import normalize_word, words as normalized_words
 from book import corrected, load_chapter
+from match import load_open_hadith, pairs
+from vowel_sources import Dorar, HisnAlMuslim
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 MATCHES_DIR = ROOT / "content" / "matches"
 OUT_DIR = ROOT / "content" / "vocalized"
+VOWELS_DIR = ROOT / "content" / "vowels"
 
 MARKS = ({chr(c) for c in range(0x064B, 0x0660)} | {"ٰ"}
          | {chr(c) for c in range(0x0610, 0x061B)} | {chr(c) for c in range(0x06D6, 0x06EE)})
@@ -45,6 +83,9 @@ FATHA, DAMMA, KASRA, FATHATAN = "َ", "ُ", "ِ", "ً"
 SEAT_VOWEL = {"إ": KASRA, "أ": FATHA}
 SALUTATION = "ﷺ"
 SALUTATION_WORDS = [normalize_word(w) for w in "صلى الله عليه وسلم".split()]
+SUKUN = "ْ"
+SAME_HADITH = 0.6  # share of the matched hadith's word pairs the other database's hadith must have
+MIN_RUN = 3  # agreeing words in a row before a word of another narration is compared
 
 
 def is_letter(ch: str) -> bool:
@@ -165,30 +206,210 @@ def vocalize(text: str, db_text: str | None) -> list[dict]:
     return words
 
 
+PLURAL_MIM = ("هُمْ", "هِمْ", "كُمْ", "تُمْ")
+
+
+def helping_vowels(words: list[dict]) -> None:
+    """A word ending in sukun meets the joining hamza of the next word («مِنْ» «الله»): in joined
+    speech it takes a helping vowel, which the database often leaves out, writing the pause form.
+    Only database marks change, and only where nothing comes between the two words (a quotation
+    mark or comma means a pause). The vowel is a fatha for «مِن» before the article, a damma for
+    the plural «هم كم تم», a kasra otherwise («عَنِ ابنِ»)."""
+    for w, nxt in zip(words, words[1:]):
+        t = w["text"].rstrip("*")
+        if w["tashkeel"] != "database" or not t.endswith(SUKUN):
+            continue
+        start = nxt["text"].lstrip("*")
+        if not start or start[0] not in "اٱ" or len(letters(start)) < 2:
+            continue
+        bare = "".join(ch for ch, _ in letters(start))
+        if t == "مِنْ" and bare.startswith("ال"):
+            vowel = FATHA
+        elif t.endswith(PLURAL_MIM):
+            vowel = DAMMA
+        else:
+            vowel = KASRA
+        i = w["text"].rindex(SUKUN)
+        w["text"] = w["text"][:i] + vowel + w["text"][i + 1:]
+        w["helping_vowel"] = True
+
+
+def vowels(token: str) -> list[list[str]]:
+    """[letter, vowels] of a token, without sukun or dagger alif. A vowel written on a bare alif or «ى»
+    belongs to the letter before it («لاَ» is «لَا», «رَبَّاً» is «رَبًّا»)."""
+    out = [[ch, "".join(m for m in marks if m not in (SUKUN, DAGGER_ALIF))] for ch, marks in letters(token)]
+    for i in range(1, len(out)):
+        if out[i][0] in "اى" and out[i][1] and not out[i - 1][1]:
+            out[i - 1][1], out[i][1] = out[i][1], ""
+        elif out[i][0] == "ا" and out[i][1] == FATHATAN and out[i - 1][1].replace(SHADDA, "") == FATHA:
+            # «مَقَامَاً» is «مَقَامًا» with the tanween written on the alif.
+            out[i - 1][1], out[i][1] = out[i - 1][1].replace(FATHA, FATHATAN), ""
+    return out
+
+
+SHADDA = "ّ"
+
+
+def relation(mine: str, other: str, shadda: bool = True) -> str | None:
+    """"same" if the two write the same vowels on every letter where both write one, "different" if
+    not, None if they can't be compared (different letters, or nothing written on the same letter).
+    A shadda counts where both write marks on the letter, unless shadda=False (a source that often
+    leaves the shadda out)."""
+    a, b = vowels(mine), vowels(other)
+    if len(a) != len(b):
+        return None
+    compared = different = False
+    for (letter, x), (_, y) in zip(a, b):
+        if letter in "اى" or not x or not y:
+            continue
+        vx, vy = sorted(x.replace(SHADDA, "")), sorted(y.replace(SHADDA, ""))
+        if vx and vy:
+            compared = True
+            different |= vx != vy
+        if shadda and (SHADDA in x) != (SHADDA in y):
+            compared = True
+            different = True
+    return ("different" if different else "same") if compared else None
+
+
+class SecondDatabase:
+    """The matched hadith as Open-Hadith-Data has it, found by its word pairs."""
+
+    def __init__(self) -> None:
+        self.rows: dict[str, list[dict]] = collections.defaultdict(list)
+        self.index: dict[str, dict] = collections.defaultdict(lambda: collections.defaultdict(list))
+        for row in load_open_hadith():
+            k = len(self.rows[row["collection"]])
+            self.rows[row["collection"]].append(row)
+            for p in row["pairs"]:
+                self.index[row["collection"]][p].append(k)
+
+    def find(self, match: dict) -> str | None:
+        if match.get("source") != "hadith-api" or match["collection"] not in self.rows:
+            return None
+        own = pairs(normalized_words(match["text"]))
+        votes = collections.Counter(k for p in own for k in self.index[match["collection"]].get(p, ()))
+        if not votes:
+            return None
+        k, n = votes.most_common(1)[0]
+        return self.rows[match["collection"]][k]["text"] if n >= SAME_HADITH * len(own) else None
+
+
+def key(token: str) -> str:
+    return "".join(ch.translate(FOLD) for ch, _ in letters(token))
+
+
+SALUTATION_KEYS = [key(w) for w in "صلى الله عليه وسلم".split()]
+
+
+def compare(words: list[dict], other_text: str, name: str, min_run: int, seen: dict) -> set[int]:
+    """Line the other text up with the entry and compare the vowels of each word that took the
+    database's marks. In seen[word index][name], counts "same" and each differing spelling. With
+    min_run > 1, only words inside a run of at least min_run agreeing words count, and a run's end
+    word only where the other text ends too (its ending can depend on the next word). Returns the
+    indexes of the words compared."""
+    mine = [i for i, w in enumerate(words) if letters(w["text"])]
+    other = [t for t in other_text.split() if letters(t)]
+    keys = [key(t) for t in other]
+    for k in range(len(keys) - 3, -1, -1):
+        if keys[k:k + 4] == SALUTATION_KEYS:
+            del other[k:k + 4], keys[k:k + 4]
+    matcher = difflib.SequenceMatcher(None, [key(words[i]["text"]) for i in mine], keys, autojunk=False)
+    compared = set()
+    for tag, i1, i2, j1, j2 in matcher.get_opcodes():
+        if tag != "equal" or i2 - i1 < min_run:
+            continue
+        for k in range(i2 - i1):
+            edge = (k == 0 and i1 > 0 and j1 > 0) or (k == i2 - i1 - 1 and i2 < len(mine) and j2 < len(other))
+            w, t = words[mine[i1 + k]], other[j1 + k]
+            if w["tashkeel"] != "database" or (min_run > 1 and edge):
+                continue
+            r = relation(w["text"], t, shadda=name != "dorar")
+            if r:
+                compared.add(mine[i1 + k])
+                counts = seen.setdefault(mine[i1 + k], {}).setdefault(name, collections.Counter())
+                counts["same" if r == "same" else t] += 1
+    return compared
+
+
+def quran_spans(tokens: list[str]) -> list[bool]:
+    """Whether each token is inside ﴿…﴾."""
+    out, inside = [], False
+    for t in tokens:
+        if "﴿" in t:
+            inside = True
+        out.append(inside)
+        if "﴾" in t:
+            inside = False
+    return out
+
+
+def apply_readings(name: str, entry_number: int, words: list[dict], readings: list[dict]) -> None:
+    """Apply the vowel readings decided for this entry (content/vowels/<name>.json). A reading whose
+    word no longer has the vowels it was decided on is reported and left out."""
+    for r in readings:
+        if r["entry"] != entry_number:
+            continue
+        w = words[r["word"]] if r["word"] < len(words) else None
+        if w is None or w["text"] != r["vocalized"]:
+            print(f"  stale vowel reading: {name} entry {entry_number} word {r['word']} "
+                  f"({r['vocalized']} → {r['reading']}), the word is now {w['text'] if w else 'missing'}")
+            continue
+        bare = lambda t: "".join(ch for ch in t if ch not in MARKS)
+        if bare(r["reading"]) != bare(r["vocalized"]):
+            raise SystemExit(f"{name} entry {entry_number} word {r['word']}: the reading "
+                             f"{r['reading']} changes the letters of {r['vocalized']}")
+        w["read"] = "kept" if r["reading"] == r["vocalized"] else "fixed"
+        if w["read"] == "fixed":
+            w["vocalized"], w["text"] = w["text"], r["reading"]
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("name")
+    parser.add_argument("--offline", action="store_true", help="use only dorar.net answers already cached")
     args = parser.parse_args()
 
     book = load_chapter(args.name)
     matches = json.loads((MATCHES_DIR / f"{args.name}.json").read_text(encoding="utf-8"))
     results = {r["number"]: r for r in matches["results"]}
+    readings_path = VOWELS_DIR / f"{args.name}.json"
+    readings = json.loads(readings_path.read_text(encoding="utf-8"))["readings"] if readings_path.exists() else []
+    second, hisn, dorar = SecondDatabase(), HisnAlMuslim(), Dorar(args.offline)
     entries = []
     for entry in book["entries"]:
         match = results[entry["number"]]["match"]
         words = vocalize(corrected(entry, "text"), match["text"] if match else None)
-        counts = {}
+        helping_vowels(words)
+        seen, compared = {}, {}
+        if any(w["tashkeel"] == "database" for w in words):
+            tokens = [w["text"] for w in words]
+            other_text = second.find(match) if match else None
+            if other_text:
+                compared["open-hadith-data"] = len(compare(words, other_text, "open-hadith-data", 1, seen))
+            keys = [k for k in (normalize_word(t) for t in tokens) if k]
+            compared["hisn-al-muslim"] = len(set().union(*(compare(words, t, "hisn-al-muslim", MIN_RUN, seen)
+                                                           for t in hisn.find(keys))))
+            usable = [w["tashkeel"] == "database" and not q for w, q in zip(words, quran_spans(tokens))]
+            compared["dorar"] = len(set().union(*(compare(words, t, "dorar", MIN_RUN, seen)
+                                                  for t, _ in dorar.texts(tokens, usable))))
+        for i, by_source in seen.items():
+            if any(set(c) - {"same"} for c in by_source.values()):
+                words[i]["readings"] = {source: dict(c) for source, c in sorted(by_source.items())}
+        apply_readings(args.name, entry["number"], words, readings)
+        counts = collections.Counter()
         for w in words:
-            if w["tashkeel"]:
-                counts[w["tashkeel"]] = counts.get(w["tashkeel"], 0) + 1
-            if w["flag"]:
-                counts[w["flag"]] = counts.get(w["flag"], 0) + 1
+            for k in (w["tashkeel"], w["flag"], "readings" if "readings" in w else None,
+                      f"read_{w['read']}" if "read" in w else None):
+                if k:
+                    counts[k] += 1
         entries.append({
             "number": entry["number"],
             "heading": corrected(entry, "heading"),
             "match": f"{match['collection']} {match['number']}" if match else None,
             "text": " ".join(w["text"] for w in words),
-            "counts": counts,
+            "counts": dict(sorted(counts.items())),
+            "compared": {k: v for k, v in compared.items() if v},
             "words": words,
         })
         print(f"{entry['number']:>4}  " + "  ".join(f"{k}={v}" for k, v in sorted(counts.items())))
@@ -197,6 +418,8 @@ def main() -> None:
     out = OUT_DIR / f"{args.name}.json"
     out.write_text(json.dumps({"chapter": book["chapter"], "entries": entries},
                               ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    if dorar.skipped:
+        print(f"{dorar.skipped} dorar.net search(es) skipped: run again to compare with dorar.net")
     print(f"Wrote {out.relative_to(ROOT)}")
 
 

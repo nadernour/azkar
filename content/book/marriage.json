@@ -49,7 +49,19 @@
       "kind": "verses",
       "text": "**﴿ فلما وضعتها قالت ربى إنى وضعتها أنثى والله أعلم بما وضعت وليس الذكر كالأنثى وإنى سميتها مريم وإنى أعيذها بك وذريتها من الشيطان الرجيم ﴾** آل عمران .",
       "footnotes": [],
-      "corrections": [],
+      "corrections": [
+        {
+          "id": 16,
+          "field": "text",
+          "printed": "قالت ربى إنى",
+          "corrected": "قالت رب إنى",
+          "confidence": 0.95,
+          "status": "approved",
+          "decided_by": "owner",
+          "source": "transcriber",
+          "reason": "Owner's answer of 2026-12-09 to the review questions of 2026-12-04: Al Imran 3:36 reads «قالت رب إني وضعتها أنثى»; the book adds a ya to «رب». Found by the Quran check of 2026-12-04; the page checked at 900 dpi. Only the added ya is corrected: «إنى» is the book's letter form."
+        }
+      ],
       "transcriber_notes": [
         "The verse is printed with final «ى» in «ربى», «إنى», «وإنى»; kept as printed.",
         "Review of 2026-11-15: the verses are printed in bold (checked on the scan); bold markers added."

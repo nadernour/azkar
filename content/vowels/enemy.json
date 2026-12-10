@@ -1,0 +1,166 @@
+{
+  "chapter": "enemy",
+  "readings": [
+    {
+      "entry": 600,
+      "word": 26,
+      "vocalized": "بِكَ",
+      "reading": "بِكَ",
+      "reason": "Unchanged by the book's «أحاول»."
+    },
+    {
+      "entry": 600,
+      "word": 28,
+      "vocalized": "وَبِكَ",
+      "reading": "وَبِكَ",
+      "reason": "Unchanged by the book's «أحاول» and «أصاول»."
+    },
+    {
+      "entry": 600,
+      "word": 30,
+      "vocalized": "وَبِكَ",
+      "reading": "وَبِكَ",
+      "reason": "Unchanged by the book's «أصاول»."
+    },
+    {
+      "entry": 601,
+      "word": 37,
+      "vocalized": "بْنُ",
+      "reading": "بْنُ",
+      "reason": "In apposition to the subject «عبدُ الله», nominative."
+    },
+    {
+      "entry": 601,
+      "word": 75,
+      "vocalized": "الْعَدُوِّ",
+      "reading": "الْعَدُوِّ",
+      "reason": "Genitive, governed by «لقاء»."
+    },
+    {
+      "entry": 601,
+      "word": 102,
+      "vocalized": "عَلَيْهِمْ",
+      "reading": "عَلَيْهِمْ",
+      "reason": "Genitive pronoun after «على»."
+    },
+    {
+      "entry": 603,
+      "word": 16,
+      "vocalized": "قَالَ",
+      "reading": "قَالَ",
+      "reason": "Unchanged by the book's «لي»."
+    },
+    {
+      "entry": 603,
+      "word": 18,
+      "vocalized": "رَسُولُ",
+      "reading": "رَسُولُ",
+      "reason": "Subject of «قال», nominative."
+    },
+    {
+      "entry": 605,
+      "word": 184,
+      "vocalized": "مَا",
+      "reading": "مَا",
+      "reason": "Unchanged by the book's «ههنا»."
+    },
+    {
+      "entry": 605,
+      "word": 186,
+      "vocalized": "لَكَ",
+      "reading": "لَكَ",
+      "reason": "Unchanged by the book's «ههنا»."
+    },
+    {
+      "entry": 605,
+      "word": 246,
+      "vocalized": "حَتَّى",
+      "reading": "حَتَّى",
+      "reason": "Unchanged by the book's «دله»."
+    },
+    {
+      "entry": 605,
+      "word": 248,
+      "vocalized": "عَلَى",
+      "reading": "عَلَى",
+      "reason": "Unchanged by the book's «دله»."
+    },
+    {
+      "entry": 605,
+      "word": 294,
+      "vocalized": "فَدَعَا",
+      "reading": "فَدَعَا",
+      "reason": "Unchanged by the book's «بالمنشار»."
+    },
+    {
+      "entry": 605,
+      "word": 296,
+      "vocalized": "فَوَضَعَ",
+      "reading": "فَوَضَعَ",
+      "reason": "Unchanged by the book's «المنشار»."
+    },
+    {
+      "entry": 605,
+      "word": 298,
+      "vocalized": "فِي",
+      "reading": "فِي",
+      "reason": "Unchanged by the book's «المنشار»."
+    },
+    {
+      "entry": 605,
+      "word": 308,
+      "vocalized": "بِجَلِيسِ",
+      "reading": "بِجَلِيسِ",
+      "reason": "Genitive, governing «الملك»; dorar.net's tanween is a typo."
+    },
+    {
+      "entry": 605,
+      "word": 316,
+      "vocalized": "فَوَضَعَ",
+      "reading": "فَوَضَعَ",
+      "reason": "Active verb, as Open-Hadith-Data."
+    },
+    {
+      "entry": 605,
+      "word": 318,
+      "vocalized": "فِي",
+      "reading": "فِي",
+      "reason": "Unchanged by the book's «المنشار»."
+    },
+    {
+      "entry": 605,
+      "word": 354,
+      "vocalized": "ذُرْوَتَهُ",
+      "reading": "ذُرْوَتَهُ",
+      "reason": "«ذُروة» and «ذِروة» (the top) are both said."
+    },
+    {
+      "entry": 605,
+      "word": 375,
+      "vocalized": "بِهِمُ",
+      "reading": "بِهِمُ",
+      "reason": "The helping damma of «بهمُ» before the article."
+    },
+    {
+      "entry": 605,
+      "word": 469,
+      "vocalized": "وَتَصْلُبُنِي",
+      "reading": "وَتَصْلُبُنِي",
+      "reason": "«صَلَبَ يَصلُب» and «يَصلِب» are both said."
+    },
+    {
+      "entry": 605,
+      "word": 479,
+      "vocalized": "السَّهْمَ",
+      "reading": "السَّهْمَ",
+      "reason": "Object of «ضع»."
+    },
+    {
+      "entry": 605,
+      "word": 606,
+      "vocalized": "فَإِنَّكِ",
+      "reading": "فَإِنَّكِ",
+      "reason": "Addressed to the mother, feminine."
+    }
+  ]
+}

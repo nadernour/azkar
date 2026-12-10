@@ -1,0 +1,341 @@
+{
+  "chapter": "asking-permission",
+  "readings": [
+    {
+      "entry": 401,
+      "word": 91,
+      "vocalized": "بْنُ",
+      "reading": "بْنُ",
+      "reason": "In apposition to the subject «أبيٌّ», nominative; one dorar.net typo."
+    },
+    {
+      "entry": 401,
+      "word": 125,
+      "vocalized": "بُسْرٍ",
+      "reading": "بُسْرٍ",
+      "reason": "Genitive after «عن», with tanween as the name stands alone; Open-Hadith-Data's form goes with its longer name."
+    },
+    {
+      "entry": 402,
+      "word": 17,
+      "vocalized": "مِنْ",
+      "reading": "مِنْ",
+      "reason": "The preposition «مِنْ»; Open-Hadith-Data's «مَنْ» is a typo."
+    },
+    {
+      "entry": 403,
+      "word": 63,
+      "vocalized": "بِلِبَأٍ",
+      "reading": "بِلِبَأٍ",
+      "reason": "Genitive after «ب»."
+    },
+    {
+      "entry": 403,
+      "word": 86,
+      "vocalized": "أَدْخُلُ",
+      "reading": "أَدْخُلُ",
+      "reason": "Indicative verb of the question."
+    },
+    {
+      "entry": 403,
+      "word": 90,
+      "vocalized": "أَسْلَمَ",
+      "reading": "أَسْلَمَ",
+      "reason": "Unchanged by the book's joined «بعدما»."
+    },
+    {
+      "entry": 407,
+      "word": 14,
+      "vocalized": "هُرَيْرَةَ",
+      "reading": "هُرَيْرَةَ",
+      "reason": "Unchanged by the book's «رضي الله عنه»."
+    },
+    {
+      "entry": 407,
+      "word": 18,
+      "vocalized": "قَالَ",
+      "reading": "قَالَ",
+      "reason": "Unchanged by the book's «رضي الله عنه»."
+    },
+    {
+      "entry": 407,
+      "word": 32,
+      "vocalized": "إِذْنٍ",
+      "reading": "إِذْنٍ",
+      "reason": "Genitive, governed by «بغير»."
+    },
+    {
+      "entry": 407,
+      "word": 37,
+      "vocalized": "فَفَقَأْتَ",
+      "reading": "فَفَقَأْتَ",
+      "reason": "Addressed to «you»; unchanged by the book's wording before it."
+    },
+    {
+      "entry": 408,
+      "word": 28,
+      "vocalized": "اللَّهِ",
+      "reading": "اللَّهِ",
+      "reason": "Genitive, governed by «رسول»."
+    },
+    {
+      "entry": 408,
+      "word": 30,
+      "vocalized": "مِدرَى",
+      "reading": "مِدرَى",
+      "reason": "The book's own marks, kept as printed."
+    },
+    {
+      "entry": 408,
+      "word": 31,
+      "vocalized": "يَحُكُّ",
+      "reading": "يَحُكُّ",
+      "reason": "Unchanged by the book's «بها»."
+    },
+    {
+      "entry": 408,
+      "word": 33,
+      "vocalized": "رَأْسَهُ",
+      "reading": "رَأْسَهُ",
+      "reason": "Object of «يحك»."
+    },
+    {
+      "entry": 408,
+      "word": 44,
+      "vocalized": "أَعْلَمُ",
+      "reading": "أَعْلَمُ",
+      "reason": "Indicative after «لو»."
+    },
+    {
+      "entry": 408,
+      "word": 46,
+      "vocalized": "تَنْتَظِرَنِي",
+      "reading": "تَنْتَظِرُنِي",
+      "reason": "The book has «أنك تنتظرني» where the database has «أن تنتظرني»: after «أنَّك» the verb is indicative, not subjunctive."
+    },
+    {
+      "entry": 410,
+      "word": 1,
+      "vocalized": "قُتَيْبَةُ",
+      "reading": "قُتَيْبَةُ",
+      "reason": "Subject of the book's «حدثنا», nominative."
+    },
+    {
+      "entry": 410,
+      "word": 6,
+      "vocalized": "بْنُ",
+      "reading": "بْنُ",
+      "reason": "In apposition to the subject «يزيد», nominative; dorar.net's genitives come from other wordings."
+    },
+    {
+      "entry": 411,
+      "word": 6,
+      "vocalized": "بْنُ",
+      "reading": "بْنُ",
+      "reason": "In apposition to the subject «عمرو», nominative."
+    },
+    {
+      "entry": 411,
+      "word": 12,
+      "vocalized": "بْنُ",
+      "reading": "بْنُ",
+      "reason": "In apposition to the subject «الحسن», nominative."
+    },
+    {
+      "entry": 411,
+      "word": 20,
+      "vocalized": "بْنَ",
+      "reading": "بْنَ",
+      "reason": "In apposition to the object «عبيدَ الله», accusative."
+    },
+    {
+      "entry": 411,
+      "word": 39,
+      "vocalized": "وَالزُّبَيْرَ",
+      "reading": "وَالزُّبَيْرَ",
+      "reason": "Joined to the object of «بعثني», accusative."
+    },
+    {
+      "entry": 411,
+      "word": 40,
+      "vocalized": "وَالْمِقْدَادَ",
+      "reading": "وَالْمِقْدَادَ",
+      "reason": "Joined to the object of «بعثني», accusative."
+    },
+    {
+      "entry": 411,
+      "word": 45,
+      "vocalized": "انْطَلِقُوا",
+      "reading": "انْطَلِقُوا",
+      "reason": "Imperative; unchanged by the book's «قال»."
+    },
+    {
+      "entry": 411,
+      "word": 53,
+      "vocalized": "ظَعِينَةً",
+      "reading": "ظَعِينَةً",
+      "reason": "Subject of «إنّ» put after its predicate, accusative."
+    },
+    {
+      "entry": 411,
+      "word": 77,
+      "vocalized": "الْكِتَابَ",
+      "reading": "الْكِتَابَ",
+      "reason": "Object of «أخرجي»."
+    },
+    {
+      "entry": 411,
+      "word": 81,
+      "vocalized": "مَا",
+      "reading": "مَا",
+      "reason": "Unchanged by the book's «قالت»."
+    },
+    {
+      "entry": 411,
+      "word": 203,
+      "vocalized": "اللَّهِ",
+      "reading": "اللَّهِ",
+      "reason": "Genitive, governed by «رسول»."
+    },
+    {
+      "entry": 411,
+      "word": 206,
+      "vocalized": "عُنُقَهُ",
+      "reading": "عُنُقَهُ",
+      "reason": "Object of the book's «أضرب»."
+    },
+    {
+      "entry": 411,
+      "word": 232,
+      "vocalized": "لَكُمْ",
+      "reading": "لَكُمْ",
+      "reason": "Genitive after «ل»."
+    },
+    {
+      "entry": 412,
+      "word": 30,
+      "vocalized": "عَلَى",
+      "reading": "عَلَى",
+      "reason": "The preposition's only vowel; the entry is matched to a Musnad Ahmad record holding many of Hammam's hadith, and only the chain and this word take its marks."
+    },
+    {
+      "entry": 413,
+      "word": 47,
+      "vocalized": "إِنِّي",
+      "reading": "إِنِّي",
+      "reason": "One dorar.net typo."
+    },
+    {
+      "entry": 414,
+      "word": 21,
+      "vocalized": "تَحَلَّمَ",
+      "reading": "تَحَلَّمَ",
+      "reason": "Past verb of the condition."
+    },
+    {
+      "entry": 414,
+      "word": 22,
+      "vocalized": "بحُلْم",
+      "reading": "بِحُلْمٍ",
+      "reason": "The book prints a damma on the ha and a sukun on the lam; the kasra of «ب» and the genitive tanween added."
+    },
+    {
+      "entry": 414,
+      "word": 23,
+      "vocalized": "لَمْ",
+      "reading": "لَمْ",
+      "reason": "Unchanged by the book's marks before it."
+    },
+    {
+      "entry": 414,
+      "word": 37,
+      "vocalized": "حَدِيثِ",
+      "reading": "حَدِيثِ",
+      "reason": "Genitive after «إلى»."
+    },
+    {
+      "entry": 414,
+      "word": 48,
+      "vocalized": "فِي",
+      "reading": "فِي",
+      "reason": "Unchanged by the book's «أذنيه»."
+    },
+    {
+      "entry": 414,
+      "word": 50,
+      "vocalized": "الآنُكُ",
+      "reading": "الآنُكُ",
+      "reason": "Subject of the passive «صُبَّ», nominative."
+    },
+    {
+      "entry": 414,
+      "word": 58,
+      "vocalized": "عُذِّبِ",
+      "reading": "عُذِّبَ",
+      "reason": "Past passive verb, the condition's answer: «عُذِّبَ» with a fatha (Open-Hadith-Data and dorar.net); the kasra is a slip."
+    },
+    {
+      "entry": 414,
+      "word": 71,
+      "vocalized": "أَيُّوبُ",
+      "reading": "أَيُّوبُ",
+      "reason": "Subject of «وصله», nominative."
+    },
+    {
+      "entry": 416,
+      "word": 6,
+      "vocalized": "ذَرٍّ",
+      "reading": "ذَرٍّ",
+      "reason": "Genitive, governed by «بن»."
+    },
+    {
+      "entry": 416,
+      "word": 8,
+      "vocalized": "مُحَمَّدُ",
+      "reading": "مُحَمَّدُ",
+      "reason": "Subject of the book's «وحدثني», nominative."
+    },
+    {
+      "entry": 416,
+      "word": 57,
+      "vocalized": "فَأُذِنَ",
+      "reading": "فَأُذِنَ",
+      "reason": "Passive «فأُذِن», as Open-Hadith-Data."
+    },
+    {
+      "entry": 417,
+      "word": 1,
+      "vocalized": "عُثْمَانُ",
+      "reading": "عُثْمَانُ",
+      "reason": "Subject of the book's «حدثني», nominative."
+    },
+    {
+      "entry": 417,
+      "word": 14,
+      "vocalized": "عنه",
+      "reading": "عنه",
+      "reason": "Unchanged by the book's «قال»."
+    },
+    {
+      "entry": 417,
+      "word": 17,
+      "vocalized": "قَالَ",
+      "reading": "قَالَ",
+      "reason": "Unchanged by the book's «قال»."
+    },
+    {
+      "entry": 417,
+      "word": 23,
+      "vocalized": "كُنْتُمْ",
+      "reading": "كُنْتُمْ",
+      "reason": "One dorar.net typo."
+    },
+    {
+      "entry": 417,
+      "word": 37,
+      "vocalized": "يُحْزِنَهُ",
+      "reading": "يُحْزِنَهُ",
+      "reason": "«يُحزِنه» (from «أحزن») as Open-Hadith-Data; «يَحزُنه» (from «حزن») is also said."
+    }
+  ]
+}

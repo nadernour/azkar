@@ -1,0 +1,159 @@
+{
+  "chapter": "dreams",
+  "readings": [
+    {
+      "entry": 562,
+      "word": 31,
+      "vocalized": "رُؤْيَا",
+      "reading": "رُؤْيَا",
+      "reason": "Subject of «تكد», nominative; unchanged by the book's «المؤمن»."
+    },
+    {
+      "entry": 562,
+      "word": 33,
+      "vocalized": "تَكْذِبُ",
+      "reading": "تَكْذِبُ",
+      "reason": "Indicative verb, predicate of «تكد»."
+    },
+    {
+      "entry": 562,
+      "word": 88,
+      "vocalized": "أَدْرِي",
+      "reading": "أَدْرِي",
+      "reason": "Indicative verb; unchanged by the book's «أهو»."
+    },
+    {
+      "entry": 562,
+      "word": 90,
+      "vocalized": "فِي",
+      "reading": "فِي",
+      "reason": "Unchanged by the book's «أهو»."
+    },
+    {
+      "entry": 562,
+      "word": 92,
+      "vocalized": "أَمْ",
+      "reading": "أَمْ",
+      "reason": "Unchanged by the book's «قال»."
+    },
+    {
+      "entry": 562,
+      "word": 94,
+      "vocalized": "ابْنُ",
+      "reading": "ابْنُ",
+      "reason": "Subject of the book's «قال», nominative."
+    },
+    {
+      "entry": 562,
+      "word": 95,
+      "vocalized": "سِيرِينَ",
+      "reading": "سِيرِينَ",
+      "reason": "Genitive, a diptote."
+    },
+    {
+      "entry": 562,
+      "word": 98,
+      "vocalized": "مُحَمَّدُ",
+      "reading": "مُحَمَّدُ",
+      "reason": "Subject of the book's «وحدثني», nominative."
+    },
+    {
+      "entry": 562,
+      "word": 139,
+      "vocalized": "النُّبُوَّةِ",
+      "reading": "النُّبُوَّةِ",
+      "reason": "Genitive after «من»."
+    },
+    {
+      "entry": 564,
+      "word": 30,
+      "vocalized": "كُنْتُ",
+      "reading": "كُنْتُ",
+      "reason": "Unchanged by the book's «أرى»."
+    },
+    {
+      "entry": 564,
+      "word": 32,
+      "vocalized": "الرُّؤْيَا",
+      "reading": "الرُّؤْيَا",
+      "reason": "Object of the book's «أرى»."
+    },
+    {
+      "entry": 564,
+      "word": 34,
+      "vocalized": "حَتَّى",
+      "reading": "حَتَّى",
+      "reason": "Unchanged by the book's «فتمرضني»."
+    },
+    {
+      "entry": 566,
+      "word": 13,
+      "vocalized": "خَيْرًا",
+      "reading": "خَيْرًا",
+      "reason": "Accusative, «أثنى عليه خيرًا»."
+    },
+    {
+      "entry": 566,
+      "word": 15,
+      "vocalized": "عَنْ",
+      "reading": "عَنْ",
+      "reason": "Unchanged without the database's remark."
+    },
+    {
+      "entry": 566,
+      "word": 30,
+      "vocalized": "الصَّالِحَةُ",
+      "reading": "الصَّالِحَةُ",
+      "reason": "Adjective of the subject, nominative."
+    },
+    {
+      "entry": 566,
+      "word": 33,
+      "vocalized": "وَالْحُلْمُ",
+      "reading": "وَالْحُلْمُ",
+      "reason": "Subject, nominative."
+    },
+    {
+      "entry": 566,
+      "word": 37,
+      "vocalized": "حَلَمَ",
+      "reading": "حَلَمَ",
+      "reason": "Past verb of the condition; unchanged by the book's «أحدكم»."
+    },
+    {
+      "entry": 566,
+      "word": 39,
+      "vocalized": "فَلْيَتَعَوَّذْ",
+      "reading": "فَلْيَتَعَوَّذْ",
+      "reason": "Jussive imperative with «ل»."
+    },
+    {
+      "entry": 566,
+      "word": 50,
+      "vocalized": "أَبِيهِ",
+      "reading": "أَبِيهِ",
+      "reason": "Genitive after «عن»."
+    },
+    {
+      "entry": 566,
+      "word": 53,
+      "vocalized": "حَدَّثَنَا",
+      "reading": "حَدَّثَنَا",
+      "reason": "Unchanged by the book's «قال»."
+    },
+    {
+      "entry": 568,
+      "word": 43,
+      "vocalized": "لَدَعْوَةً",
+      "reading": "لَدَعْوَةً",
+      "reason": "Subject of «إنّ» put after its predicate, accusative."
+    },
+    {
+      "entry": 568,
+      "word": 45,
+      "vocalized": "تُرَدُّ",
+      "reading": "تُرَدُّ",
+      "reason": "Passive indicative."
+    }
+  ]
+}

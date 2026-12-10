@@ -63,7 +63,19 @@
       "kind": "verses",
       "text": "(١) **﴿ ... إذ أخرجه الذين كفروا ثانى اثنين إذ هما فى الغار إذ يقول لصاحبه لا تحزن إن الله معنا ... ﴾** . براءة ٤٠ . (٢) **﴿ فما آمن لموسى إلا ذرية من قومه على خوف من فرعون وملئهم أن يفتنهم وإن فرعون لعال فى الأرض وإنه لمن المسرفين وقال موسى يا قوم إن كنتم آمنتم بالله فعليه توكلوا إن كنتم مسلمين فقالوا على الله توكلنا ربنا لا تجعلنا فتنة للقوم الظالمين ونجنا برحمتك من القوم الكافرين ﴾** . يونس ٨٣-٨٦ . (٣) **﴿ فخرج منها خائفا يترقب قال ربى نجنى من القوم الظالمين ﴾** . القصص .",
       "footnotes": [],
-      "corrections": [],
+      "corrections": [
+        {
+          "id": 10,
+          "field": "text",
+          "printed": "قال ربى نجنى",
+          "corrected": "قال رب نجنى",
+          "confidence": 0.95,
+          "status": "approved",
+          "decided_by": "owner",
+          "source": "transcriber",
+          "reason": "Owner's answer of 2026-12-09 to the review questions of 2026-12-04: al-Qasas 28:21 reads «قال رب نجني من القوم الظالمين»; the book adds a ya to «رب». Found by the Quran check of 2026-12-04; the page (p. 378) checked at 900 dpi. Only the added ya is corrected: «نجنى» is the book's letter form."
+        }
+      ],
       "transcriber_notes": [
         "A numbered list of three verses; (٣) is printed at the top of p. 378. The book's «*» verse separators are left out (see notes)."
       ]

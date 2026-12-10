@@ -1,0 +1,54 @@
+{
+  "chapter": "waking-at-night",
+  "readings": [
+    {
+      "entry": 22,
+      "word": 7,
+      "vocalized": "الأَوْزَاعِيِّ",
+      "reading": "الأَوْزَاعِيِّ",
+      "reason": "Genitive after «عن»; Open-Hadith-Data's nominative follows its own different chain word."
+    },
+    {
+      "entry": 22,
+      "word": 8,
+      "vocalized": "قَالَ",
+      "reading": "قَالَ",
+      "reason": "Unchanged by the book's «ثنا»."
+    },
+    {
+      "entry": 22,
+      "word": 10,
+      "vocalized": "عُمَيْرُ",
+      "reading": "عُمَيْرُ",
+      "reason": "Subject of the book's «ثنا» as of the database's «حدثني»: nominative."
+    },
+    {
+      "entry": 22,
+      "word": 13,
+      "vocalized": "قَالَ",
+      "reading": "قَالَ",
+      "reason": "Unchanged by the book's «حدثنا»."
+    },
+    {
+      "entry": 22,
+      "word": 15,
+      "vocalized": "جُنَادَةُ",
+      "reading": "جُنَادَةُ",
+      "reason": "Subject of the book's «حدثنا» as of the database's «حدثني»: nominative."
+    },
+    {
+      "entry": 22,
+      "word": 80,
+      "vocalized": "تَوَضَّأَ",
+      "reading": "تَوَضَّأَ",
+      "reason": "Past verb of the condition; unchanged without the source's «وصلى» (kept out by the owner, 2026-12-10)."
+    },
+    {
+      "entry": 22,
+      "word": 81,
+      "vocalized": "قُبِلَتْ",
+      "reading": "قُبِلَتْ",
+      "reason": "Passive answer of the condition; unchanged without «وصلى»."
+    }
+  ]
+}

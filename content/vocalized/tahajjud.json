@@ -7,11 +7,17 @@
       "match": "bukhari 1120",
       "text": "حَدَّثَنَا عَلِيُّ بْنُ عَبْدِ اللَّهِ قَالَ حَدَّثَنَا سُفْيَانُ قَالَ حَدَّثَنَا سُلَيْمَانُ بْنُ أَبِي مُسْلِمٍ عَنْ طاووس **سَمِعَ ابْنَ عَبَّاسٍ رضي الله عنهما قَالَ : كَانَ النَّبِيُّ ﷺ إِذَا قَامَ مِنَ اللَّيْلِ يَتَهَجَّدُ قَالَ : « اللَّهُمَّ لَكَ الْحَمْدُ أَنْتَ قَيِّمُ السَّمَٰوَاتِ وَالأَرْضِ وَمَنْ فِيهِنَّ ، وَلَكَ الْحَمْدُ لَكَ مُلْكُ السَّمَٰوَاتِ وَالأَرْضِ وَمَنْ فِيهِنَّ ، وَلَكَ الْحَمْدُ أَنْتَ نُورُ السمٰوات والأرض ، ولك الحمد أنت ملك السَّمَٰوَاتِ وَالأَرْضِ ، وَلَكَ الْحَمْدُ أَنْتَ الْحَقُّ وَوَعْدُكَ الْحَقُّ ، وَلِقَاؤُكَ حَقٌّ ، وَقَوْلُكَ حَقٌّ ، وَالْجَنَّةُ حَقٌّ وَالنَّارُ حَقٌّ ، وَالنَّبِيُّونَ حَقٌّ ، وَمُحَمَّدٌ ﷺ حَقٌّ ، وَالسَّاعَةُ حَقٌّ ، اللَّهُمَّ لَكَ أَسْلَمْتُ ، وَبِكَ آمَنْتُ ، وَعَلَيْكَ تَوَكَّلْتُ ، وَإِلَيْكَ أَنَبْتُ ، وَبِكَ خَاصَمْتُ ، وَإِلَيْكَ حَاكَمْتُ ، فَاغْفِرْ لِي مَا قَدَّمْتُ وَمَا أَخَّرْتُ ، وَمَا أَسْرَرْتُ وَمَا أَعْلَنْتُ ، أَنْتَ الْمُقَدِّمُ وَأَنْتَ الْمُؤَخِّرُ لاَ إِلَهَ إِلاَّ أَنْتَ أَوْ لاَ إِلَهَ غَيْرُكَ » .** قَالَ سُفْيَانُ قَالَ سُلَيْمَانُ بْنُ أَبِي مُسْلِمٍ مِنْ طاووس عَنِ ابْنِ عَبَّاسٍ رضي الله عنهما عَنِ النَّبِيِّ ﷺ .",
       "counts": {
+        "book": 1,
         "database": 124,
         "near_difference": 9,
-        "none": 7,
         "no_match": 8,
-        "book": 1
+        "none": 7,
+        "read_kept": 9
+      },
+      "compared": {
+        "open-hadith-data": 118,
+        "hisn-al-muslim": 55,
+        "dorar": 84
       },
       "words": [
         {
@@ -87,7 +93,8 @@
         {
           "text": "عَنْ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "طاووس",
@@ -97,7 +104,8 @@
         {
           "text": "**سَمِعَ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "ابْنَ",
@@ -302,7 +310,8 @@
         {
           "text": "نُورُ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "السمٰوات",
@@ -342,7 +351,8 @@
         {
           "text": "السَّمَٰوَاتِ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "وَالأَرْضِ",
@@ -727,12 +737,14 @@
         {
           "text": "سُفْيَانُ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "قَالَ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "سُلَيْمَانُ",
@@ -752,12 +764,14 @@
         {
           "text": "مُسْلِمٍ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "مِنْ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "طاووس",
@@ -767,7 +781,8 @@
         {
           "text": "عَنِ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "ابْنِ",

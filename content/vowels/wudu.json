@@ -1,0 +1,145 @@
+{
+  "chapter": "wudu",
+  "readings": [
+    {
+      "entry": 29,
+      "word": 10,
+      "vocalized": "ح",
+      "reading": "ح",
+      "reason": "The ending doesn't depend on the difference nearby (book «وثنا», database «وَحَدَّثَنَا»)."
+    },
+    {
+      "entry": 29,
+      "word": 12,
+      "vocalized": "مُحَمَّدُ",
+      "reading": "مُحَمَّدُ",
+      "reason": "The ending doesn't depend on the difference nearby (book «وثنا», database «وَحَدَّثَنَا»)."
+    },
+    {
+      "entry": 29,
+      "word": 57,
+      "vocalized": "يَذْكُرِ",
+      "reading": "يَذْكُرِ",
+      "reason": "Active verb, with its helping kasra; the other source's different reading is a typo."
+    },
+    {
+      "entry": 29,
+      "word": 58,
+      "vocalized": "اسْمَ",
+      "reading": "اسْمَ",
+      "reason": "Object of «يذكر», accusative."
+    },
+    {
+      "entry": 31,
+      "word": 49,
+      "vocalized": "يَذْكُرِ",
+      "reading": "يَذْكُرِ",
+      "reason": "Active verb, with its helping kasra; the other source's different reading is a typo."
+    },
+    {
+      "entry": 31,
+      "word": 50,
+      "vocalized": "اسْمَ",
+      "reading": "اسْمَ",
+      "reason": "Object of «يذكر», accusative."
+    },
+    {
+      "entry": 32,
+      "word": 1,
+      "vocalized": "مُحَمَّدُ",
+      "reading": "مُحَمَّدُ",
+      "reason": "The ending doesn't depend on the difference nearby (book «حدثنا», database «حَدَّثَنِي»)."
+    },
+    {
+      "entry": 32,
+      "word": 113,
+      "vocalized": "فَيُبْلِغُ",
+      "reading": "فَيُبْلِغُ",
+      "reason": "Indicative, joined to «يتوضأ»."
+    },
+    {
+      "entry": 32,
+      "word": 116,
+      "vocalized": "الْوُضُوءَ",
+      "reading": "الْوُضُوءَ",
+      "reason": "«الوُضوء» (the act) and «الوَضوء»: Both readings are known; the database's stays."
+    },
+    {
+      "entry": 32,
+      "word": 135,
+      "vocalized": "الثَّمَانِيَةُ",
+      "reading": "الثَّمَانِيَةُ",
+      "reason": "Adjective of «أبوابُ», nominative."
+    },
+    {
+      "entry": 32,
+      "word": 139,
+      "vocalized": "شَاءَ",
+      "reading": "شَاءَ",
+      "reason": "Past verb in the relative clause."
+    },
+    {
+      "entry": 33,
+      "word": 34,
+      "vocalized": "بْنُ",
+      "reading": "بْنُ",
+      "reason": "In apposition to the subject, nominative."
+    },
+    {
+      "entry": 33,
+      "word": 66,
+      "vocalized": "خَشْفَ",
+      "reading": "خَشْفَ",
+      "reason": "«خَشْف» (the sound of steps); «خِشْف» is another word, so the other source's different reading is a typo."
+    },
+    {
+      "entry": 33,
+      "word": 87,
+      "vocalized": "طُهُورًا",
+      "reading": "طُهُورًا",
+      "reason": "«طُهور» (the act) and «طَهور»: Both readings are known; the database's stays."
+    },
+    {
+      "entry": 34,
+      "word": 30,
+      "vocalized": "حَاجَتَهُ",
+      "reading": "حَاجَتَهُ",
+      "reason": "The ending doesn't depend on the difference nearby (book «فغسل», database «غَسَلَ»)."
+    },
+    {
+      "entry": 34,
+      "word": 32,
+      "vocalized": "وَجْهَهُ",
+      "reading": "وَجْهَهُ",
+      "reason": "The ending doesn't depend on the difference nearby (book «فغسل», database «غَسَلَ»)."
+    },
+    {
+      "entry": 35,
+      "word": 31,
+      "vocalized": "اسْمَ",
+      "reading": "اسْمَ",
+      "reason": "The sura's opening words, quoted as the Quran reads them."
+    },
+    {
+      "entry": 35,
+      "word": 34,
+      "vocalized": "وَقُلْ",
+      "reading": "وَقُلْ",
+      "reason": "The ending doesn't depend on the difference nearby (book «ياأيها», database «يَا أَيُّهَا»)."
+    },
+    {
+      "entry": 35,
+      "word": 36,
+      "vocalized": "الْكَافِرُونَ",
+      "reading": "الْكَافِرُونَ",
+      "reason": "The ending doesn't depend on the difference nearby (book «ياأيها», database «يَا أَيُّهَا»)."
+    },
+    {
+      "entry": 35,
+      "word": 45,
+      "vocalized": "الْمَلِكِ",
+      "reading": "الْمَلِكِ",
+      "reason": "Genitive, governed by «سبحان»."
+    }
+  ]
+}

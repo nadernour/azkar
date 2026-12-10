@@ -8,7 +8,13 @@
       "text": "حَدَّثَنَا يَحْيَى بْنُ مُوسَى وَزِيَادُ بْنُ أَيُّوبَ قَالاَ : حَدَّثَنَا أَبُو عَامِرٍ الْعَقَدِيُّ عَنْ سُلَيْمَانَ ابْنِ بِلاَلٍ عَنْ عُمَارَةَ بْنِ غَزِيَّةَ عَنْ عَبْدِ اللَّهِ بْنِ عَلِيِّ بْنِ حُسَيْنِ بْنِ عَلِيِّ بْنِ أَبِي طَالِبٍ عَنْ أَبِيهِ **عَنْ حُسَيْنِ بْنِ عَلِيِّ بْنِ أَبِي طَالِبٍ قَالَ : قَالَ رَسُولُ اللَّهِ ﷺ : « الْبَخِيلُ الَّذِي مَنْ ذُكِرْتُ عِنْدَهُ فَلَمْ يُصَلِّ عَلَيَّ » .**",
       "counts": {
         "database": 53,
-        "near_difference": 3
+        "near_difference": 3,
+        "read_kept": 3
+      },
+      "compared": {
+        "open-hadith-data": 52,
+        "hisn-al-muslim": 5,
+        "dorar": 6
       },
       "words": [
         {
@@ -219,12 +225,14 @@
         {
           "text": "طَالِبٍ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "قَالَ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": ":",
@@ -299,7 +307,8 @@
         {
           "text": "عَلَيَّ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "»",
@@ -321,8 +330,15 @@
       "counts": {
         "database": 107,
         "near_difference": 8,
+        "no_match": 2,
         "none": 2,
-        "no_match": 2
+        "read_kept": 12,
+        "readings": 4
+      },
+      "compared": {
+        "open-hadith-data": 105,
+        "hisn-al-muslim": 4,
+        "dorar": 34
       },
       "words": [
         {
@@ -348,7 +364,8 @@
         {
           "text": "الدَّوْرَقِيُّ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "أخبرنا",
@@ -358,7 +375,8 @@
         {
           "text": "رِبْعِيُّ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "بْنُ",
@@ -438,12 +456,14 @@
         {
           "text": "هُرَيْرَةَ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "قَالَ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": ":",
@@ -493,7 +513,17 @@
         {
           "text": "ذُكِرْتُ",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "readings": {
+            "dorar": {
+              "ذكِرْتَ": 1,
+              "same": 13
+            },
+            "open-hadith-data": {
+              "same": 1
+            }
+          },
+          "read": "kept"
         },
         {
           "text": "عِنْدَهُ",
@@ -508,7 +538,20 @@
         {
           "text": "يُصَلِّ",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "readings": {
+            "dorar": {
+              "يُصِلّ": 1,
+              "same": 13
+            },
+            "hisn-al-muslim": {
+              "same": 1
+            },
+            "open-hadith-data": {
+              "same": 1
+            }
+          },
+          "read": "kept"
         },
         {
           "text": "عَلَيَّ",
@@ -543,7 +586,17 @@
         {
           "text": "رَمَضَانُ",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "readings": {
+            "dorar": {
+              "رمضانَ": 1,
+              "same": 10
+            },
+            "open-hadith-data": {
+              "same": 1
+            }
+          },
+          "read": "kept"
         },
         {
           "text": "ثُمَّ",
@@ -608,7 +661,17 @@
         {
           "text": "الْكِبَرَ",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "readings": {
+            "dorar": {
+              "same": 8,
+              "الكبَرُ": 1
+            },
+            "open-hadith-data": {
+              "same": 1
+            }
+          },
+          "read": "kept"
         },
         {
           "text": "فَلَمْ",
@@ -673,7 +736,8 @@
         {
           "text": "أَحَدُهُمَا**",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": ".",
@@ -683,7 +747,8 @@
         {
           "text": "وَفِي",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "الْبَابِ",
@@ -703,7 +768,8 @@
         {
           "text": "وَأَنَسٍ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": ".",
@@ -718,7 +784,8 @@
         {
           "text": "حَدِيثٌ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "حَسَنٌ",
@@ -946,9 +1013,12 @@
       "number": 178,
       "heading": "٢ - الصلاة على النبي ﷺ في كل مجلس",
       "match": "ahmad 9586",
-      "text": "حَدَّثَنَا عَبْدُ الرَّحْمَنِ عَنْ شُعْبَةَ عَنِ الْأَعْمَشِ عَنْ أَبِي صَالِحٍ **عَنْ أَبِي هُرَيْرَةَ عَنْ النَّبِيِّ ﷺ قَالَ : « مَا قَعَدَ قَوْمٌ مَقْعَدًا لَا يَذْكُرُونَ اللَّهَ عَزَّ وَجَلَّ وَيُصَلُّونَ عَلَى النَّبِيِّ ﷺ إِلَّا كَانَ عَلَيْهِمْ حَسْرَةً يَوْمَ الْقِيَامَةِ وَإِنْ دَخَلُوا الْجَنَّةَ لِلثَّوَابِ » .**",
+      "text": "حَدَّثَنَا عَبْدُ الرَّحْمَنِ عَنْ شُعْبَةَ عَنِ الْأَعْمَشِ عَنْ أَبِي صَالِحٍ **عَنْ أَبِي هُرَيْرَةَ عَنِ النَّبِيِّ ﷺ قَالَ : « مَا قَعَدَ قَوْمٌ مَقْعَدًا لَا يَذْكُرُونَ اللَّهَ عَزَّ وَجَلَّ وَيُصَلُّونَ عَلَى النَّبِيِّ ﷺ إِلَّا كَانَ عَلَيْهِمْ حَسْرَةً يَوْمَ الْقِيَامَةِ وَإِنْ دَخَلُوا الْجَنَّةَ لِلثَّوَابِ » .**",
       "counts": {
         "database": 38
+      },
+      "compared": {
+        "dorar": 19
       },
       "words": [
         {
@@ -1017,9 +1087,10 @@
           "flag": null
         },
         {
-          "text": "عَنْ",
+          "text": "عَنِ",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "helping_vowel": true
         },
         {
           "text": "النَّبِيِّ",
@@ -1180,8 +1251,13 @@
       "text": "حَدَّثَنَا عَبْدُ الصَّمَدِ ثنا حَمَّادٌ عَنْ سُهَيْلٍ عَنْ أَبِيهِ **عَنْ أَبِي هُرَيْرَةَ أَنَّ رَسُولَ اللَّهِ ﷺ قَالَ : « مَا جَلَسَ قَوْمٌ مَجْلِسًا فَتَفَرَّقُوا عَنْ غَيْرِ ذِكْرِ اللَّهِ إِلَّا تَفَرَّقُوا عَنْ مِثْلِ جِيفَةِ حِمَارٍ وَكَانَ ذَلِكَ الْمَجْلِسُ حَسْرَةً عَلَيْهِمْ يَوْمَ الْقِيَامَةِ » .**",
       "counts": {
         "database": 37,
+        "letters_differ": 1,
         "none": 1,
-        "letters_differ": 1
+        "read_kept": 1,
+        "readings": 1
+      },
+      "compared": {
+        "dorar": 21
       },
       "words": [
         {
@@ -1242,7 +1318,15 @@
         {
           "text": "هُرَيْرَةَ",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "readings": {
+            "dorar": {
+              "same": 12,
+              "هريرةََ": 1,
+              "هَرَيْرةَ": 1
+            }
+          },
+          "read": "kept"
         },
         {
           "text": "أَنَّ",
@@ -1405,13 +1489,18 @@
       "number": 180,
       "heading": "٣ - بين يدي الدعاء",
       "match": "ahmad 22811",
-      "text": "ثنا أَبُو عَبْدِ الرَّحْمَنِ الْمُقْرِيُ ثنا حَيْوَةُ قَالَ : أَخْبَرَنِي أَبُو هانيء حُمَيْدُ بْنُ هانيء عَنْ عَمْرِو ابْنِ مَالِكٍ الْجَنْبِيِّ حَدَّثَنِي أَنَّهُ **سَمِعَ فَضَالَةَ بْنَ عُبَيْدٍ صَاحِبَ رَسُولِ اللَّهِ ﷺ يَقُولُ : سَمِعَ رَسُولُ اللَّهِ ﷺ رَجُلًا يَدْعُو فِي الصَّلَاةِ وَلَمْ يَذْكُرْ اللَّهَ عَزَّ وَجَلَّ وَلَمْ يُصَلِّ عَلَى النَّبِيِّ ﷺ فَقَالَ رَسُولُ اللَّهِ ﷺ : « عَجِلَ هَذَا » ثُمَّ دَعَاهُ وقال لَهُ وَلِغَيْرِهِ : « إِذَا صَلَّى أَحَدُكُمْ فَلْيَبْدَأْ بِتَحْمِيدِ رَبِّهِ وَالثَّنَاءِ عَلَيْهِ ثُمَّ لِيُصَلِّ عَلَى النَّبِيِّ ﷺ ثُمَّ لِيَدْعُ بَعْدُ بِمَا شَاءَ » .**",
+      "text": "ثنا أَبُو عَبْدِ الرَّحْمَنِ الْمُقْرِيُ ثنا حَيْوَةُ قَالَ : أَخْبَرَنِي أَبُو هانيء حُمَيْدُ بْنُ هانيء عَنْ عَمْرِو ابْنِ مَالِكٍ الْجَنْبِيِّ حَدَّثَنِي أَنَّهُ **سَمِعَ فَضَالَةَ بْنَ عُبَيْدٍ صَاحِبَ رَسُولِ اللَّهِ ﷺ يَقُولُ : سَمِعَ رَسُولُ اللَّهِ ﷺ رَجُلًا يَدْعُو فِي الصَّلَاةِ وَلَمْ يَذْكُرِ اللَّهَ عَزَّ وَجَلَّ وَلَمْ يُصَلِّ عَلَى النَّبِيِّ ﷺ فَقَالَ رَسُولُ اللَّهِ ﷺ : « عَجِلَ هَذَا » ثُمَّ دَعَاهُ وقال لَهُ وَلِغَيْرِهِ : « إِذَا صَلَّى أَحَدُكُمْ فَلْيَبْدَأْ بِتَحْمِيدِ رَبِّهِ وَالثَّنَاءِ عَلَيْهِ ثُمَّ لِيُصَلِّ عَلَى النَّبِيِّ ﷺ ثُمَّ لِيَدْعُ بَعْدُ بِمَا شَاءَ » .**",
       "counts": {
-        "none": 5,
-        "letters_differ": 4,
         "database": 67,
+        "letters_differ": 4,
         "near_difference": 2,
-        "no_match": 1
+        "no_match": 1,
+        "none": 5,
+        "read_kept": 4,
+        "readings": 2
+      },
+      "compared": {
+        "dorar": 33
       },
       "words": [
         {
@@ -1620,9 +1709,10 @@
           "flag": null
         },
         {
-          "text": "يَذْكُرْ",
+          "text": "يَذْكُرِ",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "helping_vowel": true
         },
         {
           "text": "اللَّهَ",
@@ -1717,7 +1807,8 @@
         {
           "text": "دَعَاهُ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "وقال",
@@ -1727,7 +1818,8 @@
         {
           "text": "لَهُ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "وَلِغَيْرِهِ",
@@ -1792,7 +1884,14 @@
         {
           "text": "لِيُصَلِّ",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "readings": {
+            "dorar": {
+              "same": 11,
+              "لَيُصَلِّ": 1
+            }
+          },
+          "read": "kept"
         },
         {
           "text": "عَلَى",
@@ -1817,7 +1916,14 @@
         {
           "text": "لِيَدْعُ",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "readings": {
+            "dorar": {
+              "same": 11,
+              "لَيَدْعُ": 1
+            }
+          },
+          "read": "kept"
         },
         {
           "text": "بَعْدُ",
@@ -1850,20 +1956,26 @@
       "number": 181,
       "heading": "٤ - يوم الجمعة",
       "match": "ahmad 15575",
-      "text": "حَدَّثَنَا حُسَيْنُ بْنُ عَلِيٍّ الْجُعْفِيُّ عَنْ عَبْدِ الرَّحْمَنِ بْنِ يَزِيدَ بْنِ جَابِرٍ عَنْ أَبِي الْأَشْعَثِ الصَّنْعَانِيِّ **عَنْ أَوْسِ بْنِ أبي أَوْسٍ قَالَ : قَالَ رَسُولُ اللَّهِ ﷺ : « مِنْ أَفْضَلِ أَيَّامِكُمْ يَوْمُ الْجُمُعَةِ فِيهِ خُلِقَ آدَمُ وَفِيهِ قُبِضَ وَفِيهِ النَّفْخَةُ وَفِيهِ الصَّعْقَةُ فَأَكْثِرُوا عَلَيَّ مِنْ الصَّلَاةِ فَإِنَّ صَلَاتَكُمْ مَعْرُوضَةٌ عَلَيَّ » ، فَقَالُوا : يَا رَسُولَ اللَّهِ وَكَيْفَ تُعْرَضُ عَلَيْكَ صَلَاتُنَا وَقَدْ أَرَمْتَ ؟ يَعْنِي وَقَدْ بَلِيتَ . قَالَ : « إِنَّ اللَّهَ حَرَّمَ عَلَى الْأَرْضِ أَنْ تَأْكُلَ أَجْسَادَ الْأَنْبِيَاءِ صَلَوَاتُ اللَّهِ عَلَيْهِمْ » .**",
+      "text": "حَدَّثَنَا حُسَيْنُ بْنُ عَلِيٍّ الْجُعْفِيُّ عَنْ عَبْدِ الرَّحْمَنِ بْنِ يَزِيدَ بْنِ جَابِرٍ عَنْ أَبِي الْأَشْعَثِ الصَّنْعَانِيِّ **عَنْ أَوْسِ بْنِ أبي أَوْسٍ قَالَ : قَالَ رَسُولُ اللَّهِ ﷺ : « مِنْ أَفْضَلِ أَيَّامِكُمْ يَوْمُ الْجُمُعَةِ فِيهِ خُلِقَ آدَمُ وَفِيهِ قُبِضَ وَفِيهِ النَّفْخَةُ وَفِيهِ الصَّعْقَةُ فَأَكْثِرُوا عَلَيَّ مِنَ الصَّلَاةِ فَإِنَّ صَلَاتَكُمْ مَعْرُوضَةٌ عَلَيَّ » ، فَقَالُوا : يَا رَسُولَ اللَّهِ وَكَيْفَ تُعْرَضُ عَلَيْكَ صَلَاتُنَا وَقَدْ أَرَمْتَ ؟ يَعْنِي وَقَدْ بَلِيتَ . قَالَ : « إِنَّ اللَّهَ حَرَّمَ عَلَى الْأَرْضِ أَنْ تَأْكُلَ أَجْسَادَ الْأَنْبِيَاءِ صَلَوَاتُ اللَّهِ عَلَيْهِمْ » .**",
       "counts": {
+        "book": 1,
+        "conflict": 1,
         "database": 71,
         "near_difference": 9,
-        "none": 1,
         "no_match": 1,
-        "book": 1,
-        "conflict": 1
+        "none": 1,
+        "read_kept": 12,
+        "readings": 2
+      },
+      "compared": {
+        "dorar": 41
       },
       "words": [
         {
           "text": "حَدَّثَنَا",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "حُسَيْنُ",
@@ -1953,7 +2065,8 @@
         {
           "text": "بْنِ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "أبي",
@@ -1963,7 +2076,8 @@
         {
           "text": "أَوْسٍ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "قَالَ",
@@ -2023,7 +2137,15 @@
         {
           "text": "يَوْمُ",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "readings": {
+            "dorar": {
+              "same": 3,
+              "يومَ": 8,
+              "يَومَ": 2
+            }
+          },
+          "read": "kept"
         },
         {
           "text": "الْجُمُعَةِ",
@@ -2086,19 +2208,22 @@
           "flag": null
         },
         {
-          "text": "مِنْ",
+          "text": "مِنَ",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "helping_vowel": true
         },
         {
           "text": "الصَّلَاةِ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "فَإِنَّ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "صَلَاتَكُمْ",
@@ -2173,12 +2298,14 @@
         {
           "text": "وَقَدْ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "أَرَمْتَ",
           "tashkeel": "book",
-          "flag": "conflict"
+          "flag": "conflict",
+          "read": "kept"
         },
         {
           "text": "؟",
@@ -2188,7 +2315,8 @@
         {
           "text": "يَعْنِي",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "وَقَدْ",
@@ -2228,12 +2356,14 @@
         {
           "text": "اللَّهَ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "حَرَّمَ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "عَلَى",
@@ -2263,7 +2393,15 @@
         {
           "text": "الْأَنْبِيَاءِ",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "readings": {
+            "dorar": {
+              "same": 15,
+              "الأنبِيَاءُ": 1,
+              "الأنبياءُ": 1
+            }
+          },
+          "read": "kept"
         },
         {
           "text": "صَلَوَاتُ",
@@ -2298,12 +2436,16 @@
       "match": "ahmad 8449",
       "text": "ثنا سُرَيْجٌ قَالَ ثنا عَبْدُ اللَّهِ بْنُ نَافِعٍ عَنِ ابْنِ أَبِي ذِئْبٍ عَنْ سَعِيدٍ الْمَقْبُرِيِّ **عَنْ أَبِي هُرَيْرَةَ قَالَ : قَالَ رَسُولُ اللَّهِ ﷺ : « لَا تَتَّخِذُوا قَبْرِي عِيدًا وَلَا تَجْعَلُوا بُيُوتَكُمْ قُبُورًا وَحَيْثُمَا كُنْتُمْ فَصَلُّوا عَلَيَّ فَإِنَّ صَلَاتَكُمْ تَبْلُغُنِي » .** قال أبو داود ج٢ ص٥٣٤ : حدثنا أحمد بن صالح قرأت على عبد الله بن نافع أخبرني ابن أبي ذئب عن سعيد المقبري **عن أبي هريرة قال : قال رسول الله ﷺ : « لا تجعلوا بيوتكم قبورا ولا تجعلوا قبري عيدا ، وصلوا عليَّ فإن صلاتكم تبلغني حيث كنتم » .**",
       "counts": {
-        "none": 45,
-        "letters_differ": 2,
+        "book": 1,
         "database": 35,
+        "letters_differ": 2,
         "near_difference": 1,
         "no_match": 44,
-        "book": 1
+        "none": 45,
+        "read_kept": 1
+      },
+      "compared": {
+        "dorar": 13
       },
       "words": [
         {
@@ -2509,7 +2651,8 @@
         {
           "text": "تَبْلُغُنِي",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "»",
@@ -2789,7 +2932,14 @@
       "match": "bukhari 3370",
       "text": "حَدَّثَنَا قَيْسُ بْنُ حَفْصٍ وَمُوسَى بْنُ إِسْمَاعِيلَ قَالاَ : حَدَّثَنَا عَبْدُ الْوَاحِدِ بْنُ زِيَادٍ حَدَّثَنَا أَبُو قُرَّةَ مُسْلِمُ بْنُ سَالِمٍ الْهَمْدَانِيُّ قَالَ : حَدَّثَنِي عَبْدُ اللَّهِ بْنُ عِيسَى **سَمِعَ عَبْدَ الرَّحْمَنِ بْنَ أَبِي لَيْلَى قَالَ : لَقِيَنِي كَعْبُ بْنُ عُجْرَةَ فَقَالَ : أَلاَ أُهْدِي لَكَ هَدِيَّةً سَمِعْتُهَا مِنَ النَّبِيِّ ﷺ ؟ فَقُلْتُ : بَلَى فَاَهْدِهَا لِي ، فَقَالَ : سَأَلْنَا رَسُولَ اللَّهِ ﷺ فَقُلْنَا : يَا رَسُولَ اللَّهِ كَيْفَ الصَّلاَةُ عَلَيْكُمْ أَهْلَ الْبَيْتِ ، فَإِنَّ اللَّهَ قَدْ عَلَّمَنَا كَيْفَ نُسَلِّمُ . قَالَ : « قُولُوا : اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ ، اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ » .**",
       "counts": {
-        "database": 104
+        "database": 104,
+        "read_kept": 3,
+        "readings": 3
+      },
+      "compared": {
+        "open-hadith-data": 103,
+        "hisn-al-muslim": 34,
+        "dorar": 65
       },
       "words": [
         {
@@ -3180,7 +3330,17 @@
         {
           "text": "عَلَّمَنَا",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "readings": {
+            "dorar": {
+              "علِمْنا": 1,
+              "same": 1
+            },
+            "open-hadith-data": {
+              "same": 1
+            }
+          },
+          "read": "kept"
         },
         {
           "text": "كَيْفَ",
@@ -3335,7 +3495,20 @@
         {
           "text": "وَعَلَى",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "readings": {
+            "dorar": {
+              "same": 4,
+              "وعِلى": 1
+            },
+            "hisn-al-muslim": {
+              "same": 1
+            },
+            "open-hadith-data": {
+              "same": 1
+            }
+          },
+          "read": "kept"
         },
         {
           "text": "آلِ",
@@ -3380,7 +3553,20 @@
         {
           "text": "إِبْرَاهِيمَ",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "readings": {
+            "dorar": {
+              "same": 23,
+              "إبراهيمِ؛": 2
+            },
+            "hisn-al-muslim": {
+              "same": 1
+            },
+            "open-hadith-data": {
+              "same": 1
+            }
+          },
+          "read": "kept"
         },
         {
           "text": "إِنَّكَ",
@@ -3416,10 +3602,17 @@
       "text": "حَدَّثَنَا آدَمُ ثنا شُعْبَةُ حَدَّثَنَا الْحَكَمُ قَالَ **سَمِعْتُ عَبْدَ الرَّحْمَنِ بْنَ أَبِي لَيْلَى قَالَ : لَقِيَنِي كَعْبُ بْنُ عُجْرَةَ فَقَالَ : أَلاَ أُهْدِي لَكَ هَدِيَّةً ؟ إِنَّ النَّبِيَّ ﷺ خَرَجَ عَلَيْنَا فَقُلْنَا : يَا رَسُولَ اللَّهِ قَدْ عَلِمْنَا كَيْفَ نُسَلِّمُ عَلَيْكَ ، فَكَيْفَ نُصَلِّي عَلَيْكَ ؟ قَالَ : « قولوا : اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ ، اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا بَارَكْتَ عَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ » .**",
       "counts": {
         "database": 69,
-        "none": 2,
         "letters_differ": 1,
         "near_difference": 2,
-        "no_match": 1
+        "no_match": 1,
+        "none": 2,
+        "read_kept": 3,
+        "readings": 1
+      },
+      "compared": {
+        "open-hadith-data": 69,
+        "hisn-al-muslim": 30,
+        "dorar": 34
       },
       "words": [
         {
@@ -3655,7 +3848,8 @@
         {
           "text": "قَالَ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": ":",
@@ -3680,7 +3874,8 @@
         {
           "text": "اللَّهُمَّ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "صَلِّ",
@@ -3780,7 +3975,20 @@
         {
           "text": "وَعَلَى",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "readings": {
+            "dorar": {
+              "same": 3,
+              "وعِلى": 1
+            },
+            "hisn-al-muslim": {
+              "same": 1
+            },
+            "open-hadith-data": {
+              "same": 1
+            }
+          },
+          "read": "kept"
         },
         {
           "text": "آلِ",
@@ -3850,7 +4058,14 @@
       "match": "bukhari 3369",
       "text": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ أَخْبَرَنَا مَالِكُ بْنُ أَنَسٍ عَنْ عَبْدِ اللَّهِ بْنِ أَبِي بَكْرِ بْنِ مُحَمَّدِ ابْنِ عَمْرِو بْنِ حَزْمٍ عَنْ أَبِيهِ عَنْ عَمْرِو بْنِ سُلَيْمٍ الزُّرَقِيِّ **أَخْبَرَنِي أَبُو حُمَيْدٍ السَّاعِدِيُّ رضي الله عنه : أَنَّهُمْ قَالُوا : يَا رَسُولَ اللَّهِ كَيْفَ نُصَلِّي عَلَيْكَ ؟ فَقَالَ رَسُولُ اللَّهِ ﷺ : « قُولُوا : اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَأَزْوَاجِهِ وَذُرِّيَّتِهِ كَمَا صَلَّيْتَ عَلَى آلِ إِبْرَاهِيمَ ، وَبَارِكْ عَلَى مُحَمَّدٍ وَأَزْوَاجِهِ وَذُرِّيَّتِهِ كَمَا بَارَكْتَ عَلَى آلِ إِبْرَاهِيمَ ، إِنَّكَ حَمِيدٌ مَجِيدٌ » .**",
       "counts": {
-        "database": 71
+        "database": 71,
+        "read_kept": 1,
+        "readings": 1
+      },
+      "compared": {
+        "open-hadith-data": 67,
+        "hisn-al-muslim": 21,
+        "dorar": 30
       },
       "words": [
         {
@@ -4131,7 +4346,20 @@
         {
           "text": "صَلِّ",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "readings": {
+            "dorar": {
+              "same": 26,
+              "صلَّ": 1
+            },
+            "hisn-al-muslim": {
+              "same": 2
+            },
+            "open-hadith-data": {
+              "same": 1
+            }
+          },
+          "read": "kept"
         },
         {
           "text": "عَلَى",
@@ -4273,8 +4501,14 @@
       "counts": {
         "database": 52,
         "near_difference": 2,
+        "no_match": 1,
         "none": 1,
-        "no_match": 1
+        "read_kept": 2
+      },
+      "compared": {
+        "open-hadith-data": 51,
+        "hisn-al-muslim": 10,
+        "dorar": 28
       },
       "words": [
         {
@@ -4535,7 +4769,8 @@
         {
           "text": "مُحَمَّدٍ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "وآل",
@@ -4545,7 +4780,8 @@
         {
           "text": "مُحَمَّدٍ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "كَمَا",
@@ -4596,6 +4832,10 @@
       "text": "حَدَّثَنَا يَحْيَى بْنُ أَيُّوبَ وَقُتَيْبَةُ وَابْنُ حُجْرٍ قَالُوا : حَدَّثَنَا إِسْمَاعِيلُ وَهُوَ ابْنُ جَعْفَرٍ عَنِ الْعَلاَءِ عَنْ أَبِيهِ **عَنْ أَبِي هُرَيْرَةَ أَنَّ رَسُولَ اللَّهِ ﷺ قَالَ : « مَنْ صَلَّى عَلَيَّ وَاحِدَةً صَلَّى اللَّهُ عَلَيْهِ عَشْرًا » .**",
       "counts": {
         "database": 32
+      },
+      "compared": {
+        "open-hadith-data": 31,
+        "dorar": 9
       },
       "words": [
         {
@@ -4798,8 +5038,14 @@
       "counts": {
         "database": 108,
         "near_difference": 16,
+        "no_match": 5,
         "none": 5,
-        "no_match": 5
+        "read_kept": 18,
+        "readings": 3
+      },
+      "compared": {
+        "open-hadith-data": 108,
+        "dorar": 73
       },
       "words": [
         {
@@ -4810,7 +5056,8 @@
         {
           "text": "هَنَّادٌ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "أخبرنا",
@@ -4820,7 +5067,8 @@
         {
           "text": "قَبِيصَةُ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "عَنْ",
@@ -5085,7 +5333,8 @@
         {
           "text": "أُبَيٌّ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "فقلت",
@@ -5100,7 +5349,8 @@
         {
           "text": "يَا",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "رَسُولَ",
@@ -5115,7 +5365,17 @@
         {
           "text": "إِنِّي",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "readings": {
+            "dorar": {
+              "same": 18,
+              "إِنَّي": 1
+            },
+            "open-hadith-data": {
+              "same": 1
+            }
+          },
+          "read": "kept"
         },
         {
           "text": "أُكْثِرُ",
@@ -5155,7 +5415,8 @@
         {
           "text": "صَلاَتِي",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "؟",
@@ -5180,12 +5441,14 @@
         {
           "text": "مَا",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "شِئْتَ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "»",
@@ -5200,7 +5463,8 @@
         {
           "text": "قُلْتُ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": ":",
@@ -5280,7 +5544,8 @@
         {
           "text": "قُلْتُ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": ":",
@@ -5300,7 +5565,8 @@
         {
           "text": "قَالَ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": ":",
@@ -5320,7 +5586,8 @@
         {
           "text": "شِئْتَ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "وإن",
@@ -5330,7 +5597,8 @@
         {
           "text": "زِدْتَ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "فَهُوَ",
@@ -5345,7 +5613,8 @@
         {
           "text": "لَكَ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "»",
@@ -5360,7 +5629,8 @@
         {
           "text": "قُلْتُ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": ":",
@@ -5505,7 +5775,17 @@
         {
           "text": "وَيُغْفَرُ",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "readings": {
+            "dorar": {
+              "same": 12,
+              "ويُغفرَ": 1
+            },
+            "open-hadith-data": {
+              "same": 1
+            }
+          },
+          "read": "kept"
         },
         {
           "text": "لَكَ",
@@ -5515,7 +5795,17 @@
         {
           "text": "ذَنْبُكَ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "readings": {
+            "dorar": {
+              "same": 15,
+              "ذنبَك": 1
+            },
+            "open-hadith-data": {
+              "same": 1
+            }
+          },
+          "read": "kept"
         },
         {
           "text": "»",
@@ -5525,7 +5815,8 @@
         {
           "text": "هَذَا",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "حَدِيثٌ",
@@ -5551,10 +5842,17 @@
       "text": "حَدَّثَنَا مُحَمَّدُ بْنُ عَوْفٍ حَدَّثَنَا المقريء حَدَّثَنَا حَيْوَةُ عَنْ أَبِي صَخْرٍ حُمَيْدِ بْنِ زِيَادٍ عَنْ يَزِيدَ بْنِ عبدالله بْنِ قُسَيْطٍ **عَنْ أَبِي هُرَيْرَةَ أَنَّ رَسُولَ اللَّهِ ﷺ قَالَ : « مَا مِنْ أَحَدٍ يُسَلِّمُ عَلَيَّ إِلاَّ رَدَّ اللَّهُ عَلَيَّ رُوحِي حَتَّى أَرُدَّ عَلَيْهِ السَّلاَمَ » .**",
       "counts": {
         "database": 39,
-        "none": 2,
         "letters_differ": 1,
         "near_difference": 2,
-        "no_match": 1
+        "no_match": 1,
+        "none": 2,
+        "read_kept": 5,
+        "readings": 3
+      },
+      "compared": {
+        "open-hadith-data": 39,
+        "hisn-al-muslim": 13,
+        "dorar": 13
       },
       "words": [
         {
@@ -5640,7 +5938,8 @@
         {
           "text": "بْنِ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "عبدالله",
@@ -5650,7 +5949,8 @@
         {
           "text": "بْنِ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "قُسَيْطٍ",
@@ -5720,7 +6020,20 @@
         {
           "text": "أَحَدٍ",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "readings": {
+            "dorar": {
+              "same": 8,
+              "أحدٌ": 1
+            },
+            "hisn-al-muslim": {
+              "same": 1
+            },
+            "open-hadith-data": {
+              "same": 1
+            }
+          },
+          "read": "kept"
         },
         {
           "text": "يُسَلِّمُ",
@@ -5730,7 +6043,20 @@
         {
           "text": "عَلَيَّ",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "readings": {
+            "dorar": {
+              "same": 12,
+              "عليِّ": 1
+            },
+            "hisn-al-muslim": {
+              "same": 1
+            },
+            "open-hadith-data": {
+              "same": 1
+            }
+          },
+          "read": "kept"
         },
         {
           "text": "إِلاَّ",
@@ -5775,7 +6101,20 @@
         {
           "text": "السَّلاَمَ",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "readings": {
+            "dorar": {
+              "same": 14,
+              "السَّلامُ": 1
+            },
+            "hisn-al-muslim": {
+              "same": 1
+            },
+            "open-hadith-data": {
+              "same": 1
+            }
+          },
+          "read": "kept"
         },
         {
           "text": "»",

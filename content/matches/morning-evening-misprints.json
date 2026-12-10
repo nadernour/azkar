@@ -40,6 +40,48 @@
     "evidence": "Kept: a different transmission verb, a usual difference between editions."
   },
   {
+    "entry": 142,
+    "kind": "substitution",
+    "tokens": [
+      35,
+      36
+    ],
+    "printed_words": [
+      "يقول"
+    ],
+    "alternative_words": [
+      "تقول"
+    ],
+    "alternative_tokens": [
+      "تقول"
+    ],
+    "left": [
+      "سيد",
+      "الاستغفار",
+      "ان"
+    ],
+    "right": [
+      "اللهم",
+      "انت",
+      "ربي"
+    ],
+    "cited_wins": true,
+    "nonword": false,
+    "evidence_counts": {
+      "printed_in_collections": 0,
+      "context_words": 3,
+      "alternative_in_collections": 1,
+      "printed_on_dorar": 0,
+      "alternative_on_dorar": 4,
+      "ocr_confirms_printed": true
+    },
+    "decision": "owner-decided",
+    "confidence": 0.9,
+    "evidence": "Substitution: the printed wording occurs nowhere (with 3 word(s) of context); the alternative is attested 1 time(s) in the collections and 4 on dorar.net; the OCR confirms the page prints it; in the hadith text the wording of the cited source (bukhari 6306) is used.",
+    "printed": "يقول",
+    "corrected": "تقول"
+  },
+  {
     "entry": 147,
     "kind": "substitution",
     "tokens": [

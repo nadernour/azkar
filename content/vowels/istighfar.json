@@ -1,0 +1,313 @@
+{
+  "chapter": "istighfar",
+  "readings": [
+    {
+      "entry": 535,
+      "word": 48,
+      "vocalized": "إِنِّي",
+      "reading": "إِنِّي",
+      "reason": "the other source's different reading is a typo."
+    },
+    {
+      "entry": 535,
+      "word": 112,
+      "vocalized": "ضَرِّي",
+      "reading": "ضَرِّي",
+      "reason": "«ضَرّ» and «ضُرّ»: Both readings are known; the database's stays."
+    },
+    {
+      "entry": 535,
+      "word": 123,
+      "vocalized": "أَوَّلَكُمْ",
+      "reading": "أَوَّلَكُمْ",
+      "reason": "the other source's different reading is a typo."
+    },
+    {
+      "entry": 535,
+      "word": 186,
+      "vocalized": "يَنْقُصُ",
+      "reading": "يَنْقُصُ",
+      "reason": "«يَنقُص» (intransitive) is valid; the other is a variant."
+    },
+    {
+      "entry": 535,
+      "word": 187,
+      "vocalized": "الْمِخْيَطُ",
+      "reading": "الْمِخْيَطُ",
+      "reason": "dorar.net's two different readings are variants or typos."
+    },
+    {
+      "entry": 535,
+      "word": 214,
+      "vocalized": "نَفْسَهُ",
+      "reading": "نَفْسَهُ",
+      "reason": "Object of «يلومن»."
+    },
+    {
+      "entry": 536,
+      "word": 9,
+      "vocalized": "عَنْ",
+      "reading": "عَنْ",
+      "reason": "The ending doesn't depend on the difference nearby (book «إسحاق», database «إِسْحَقَ»)."
+    },
+    {
+      "entry": 536,
+      "word": 11,
+      "vocalized": "بْنِ",
+      "reading": "بْنِ",
+      "reason": "The ending doesn't depend on the difference nearby (book «إسحاق», database «إِسْحَقَ»)."
+    },
+    {
+      "entry": 536,
+      "word": 14,
+      "vocalized": "بْنِ",
+      "reading": "بْنِ",
+      "reason": "Genitive, in a chain of names after «عن»."
+    },
+    {
+      "entry": 536,
+      "word": 121,
+      "vocalized": "أَوْ",
+      "reading": "أَوْ",
+      "reason": "The ending doesn't depend on the difference nearby (book «في», database «∅»)."
+    },
+    {
+      "entry": 536,
+      "word": 123,
+      "vocalized": "الرَّابِعَةِ",
+      "reading": "الرَّابِعَةِ",
+      "reason": "The ending doesn't depend on the difference nearby (book «في», database «∅»)."
+    },
+    {
+      "entry": 536,
+      "word": 141,
+      "vocalized": "حَمَّادٍ",
+      "reading": "حَمَّادٍ",
+      "reason": "The ending doesn't depend on the difference nearby (book «∅», database «النَّرْسِيُّ»)."
+    },
+    {
+      "entry": 536,
+      "word": 142,
+      "vocalized": "بِهَذَا",
+      "reading": "بِهَذَا",
+      "reason": "The ending doesn't depend on the difference nearby (book «∅», database «النَّرْسِيُّ»)."
+    },
+    {
+      "entry": 536,
+      "word": 143,
+      "vocalized": "الْإِسْنَادِ",
+      "reading": "الْإِسْنَادِ",
+      "reason": "The ending doesn't depend on the difference nearby (book «ثم قال مسلم», database «∅»)."
+    },
+    {
+      "entry": 536,
+      "word": 148,
+      "vocalized": "حَدَّثَنِي",
+      "reading": "حَدَّثَنِي",
+      "reason": "Unchanged by the book's «ثم قال مسلم»."
+    },
+    {
+      "entry": 536,
+      "word": 157,
+      "vocalized": "حَدَّثَنَا",
+      "reading": "حَدَّثَنَا",
+      "reason": "The ending doesn't depend on the difference nearby (book «إسحاق», database «إِسْحَقُ»)."
+    },
+    {
+      "entry": 536,
+      "word": 159,
+      "vocalized": "بْنُ",
+      "reading": "بْنُ",
+      "reason": "The ending doesn't depend on the difference nearby (book «إسحاق», database «إِسْحَقُ»)."
+    },
+    {
+      "entry": 536,
+      "word": 176,
+      "vocalized": "عَمْرَةَ",
+      "reading": "عَمْرَةَ",
+      "reason": "The ending doesn't depend on the difference nearby (book «∅», database «قَالَ»)."
+    },
+    {
+      "entry": 536,
+      "word": 177,
+      "vocalized": "فَسَمِعْتُهُ",
+      "reading": "فَسَمِعْتُهُ",
+      "reason": "The ending doesn't depend on the difference nearby (book «∅», database «قَالَ»)."
+    },
+    {
+      "entry": 536,
+      "word": 188,
+      "vocalized": "يَقُولُ",
+      "reading": "يَقُولُ",
+      "reason": "Indicative verb after «سمعت»."
+    },
+    {
+      "entry": 537,
+      "word": 47,
+      "vocalized": "مَرَّةٍ",
+      "reading": "مَرَّةٍ",
+      "reason": "Genitive, governed by «مائة»."
+    },
+    {
+      "entry": 538,
+      "word": 39,
+      "vocalized": "مَرَّةً",
+      "reading": "مَرَّةً",
+      "reason": "Specifying accusative after «سبعين»."
+    },
+    {
+      "entry": 539,
+      "word": 26,
+      "vocalized": "يَطْعُنُ",
+      "reading": "يَطْعُنُ",
+      "reason": "«يطعُن» and «يطعَن»: Both readings are known; the database's stays."
+    },
+    {
+      "entry": 539,
+      "word": 36,
+      "vocalized": "بْنِ",
+      "reading": "بْنِ",
+      "reason": "Adjective of «عيسى» (governed by «غير»), genitive."
+    },
+    {
+      "entry": 539,
+      "word": 39,
+      "vocalized": "يَطْعُنُ",
+      "reading": "يَطْعُنُ",
+      "reason": "«يطعُن» and «يطعَن»: Both readings are known; the database's stays."
+    },
+    {
+      "entry": 540,
+      "word": 3,
+      "vocalized": "حَبَّانُ",
+      "reading": "حَبَّانُ",
+      "reason": "The ending doesn't depend on the difference nearby (the database's longer wording)."
+    },
+    {
+      "entry": 540,
+      "word": 4,
+      "vocalized": "حَدَّثَنَا",
+      "reading": "حَدَّثَنَا",
+      "reason": "The ending doesn't depend on the difference nearby (the database's longer wording)."
+    },
+    {
+      "entry": 540,
+      "word": 33,
+      "vocalized": "أَرْضِ",
+      "reading": "أَرْضِ",
+      "reason": "«أرضِ فلاةٍ» and «أرضٍ فلاةٍ»: Both readings are known; the database's stays."
+    },
+    {
+      "entry": 542,
+      "word": 6,
+      "vocalized": "الْمَلِكَ",
+      "reading": "الْمَلِكِ",
+      "reason": "The database's fatha on the last letter («عبدُ الملكَ») is a slip: governed by «عبد», genitive, as Open-Hadith-Data reads it."
+    },
+    {
+      "entry": 542,
+      "word": 53,
+      "vocalized": "وَجَهْلِي",
+      "reading": "وَجَهْلِي",
+      "reason": "The ending doesn't depend on the difference nearby (book «وجِدِّي», database «وَهَزْلِي،»)."
+    },
+    {
+      "entry": 542,
+      "word": 56,
+      "vocalized": "وَكُلُّ",
+      "reading": "وَكُلُّ",
+      "reason": "Subject of a nominal clause, nominative."
+    },
+    {
+      "entry": 542,
+      "word": 89,
+      "vocalized": "مُعَاذٍ",
+      "reading": "مُعَاذٍ",
+      "reason": "The ending doesn't depend on the difference nearby (book «حدثنا», database «وَحَدَّثَنَا»)."
+    },
+    {
+      "entry": 542,
+      "word": 91,
+      "vocalized": "أَبِي",
+      "reading": "أَبِي",
+      "reason": "Subject of the book's «حدثنا», nominative."
+    },
+    {
+      "entry": 543,
+      "word": 45,
+      "vocalized": "حَسَنَةً",
+      "reading": "حَسَنَةً",
+      "reason": "Object of «كتب»."
+    },
+    {
+      "entry": 544,
+      "word": 52,
+      "vocalized": "الْهَمِّ",
+      "reading": "الْهَمِّ",
+      "reason": "Genitive after «حتى»; the other cases are also read."
+    },
+    {
+      "entry": 544,
+      "word": 53,
+      "vocalized": "يُهَمُّهُ",
+      "reading": "يُهَمُّهُ",
+      "reason": "«يُهَمُّه» and «يَهُمُّه»: Both readings are known; the database's stays."
+    },
+    {
+      "entry": 545,
+      "word": 35,
+      "vocalized": "مِنِ",
+      "reading": "مِنِ",
+      "reason": "The helping vowel of «من» before a joining hamza without the article is a kasra."
+    },
+    {
+      "entry": 545,
+      "word": 41,
+      "vocalized": "فَذَكَرَ",
+      "reading": "فَذَكَرَ",
+      "reason": "The ending doesn't depend on the difference nearby (book «∅», database «لَهُ»)."
+    },
+    {
+      "entry": 545,
+      "word": 42,
+      "vocalized": "ذَلِكَ",
+      "reading": "ذَلِكَ",
+      "reason": "The ending doesn't depend on the difference nearby (book «∅», database «لَهُ»)."
+    },
+    {
+      "entry": 545,
+      "word": 44,
+      "vocalized": "قَالَ",
+      "reading": "قَالَ",
+      "reason": "The ending doesn't depend on the difference nearby (book «له», database «∅»)."
+    },
+    {
+      "entry": 546,
+      "word": 30,
+      "vocalized": "لِي",
+      "reading": "لِي",
+      "reason": "The ending doesn't depend on the difference nearby (book «∅», database «اللَّهُمَّ ارْحَمْنِي،»)."
+    },
+    {
+      "entry": 546,
+      "word": 31,
+      "vocalized": "إِنْ",
+      "reading": "إِنْ",
+      "reason": "The ending doesn't depend on the difference nearby (book «∅», database «اللَّهُمَّ ارْحَمْنِي،»)."
+    },
+    {
+      "entry": 546,
+      "word": 36,
+      "vocalized": "لاَ",
+      "reading": "لاَ",
+      "reason": "The ending doesn't depend on the difference nearby (book «مستكره», database «مُكْرِهَ»)."
+    },
+    {
+      "entry": 546,
+      "word": 38,
+      "vocalized": "لَهُ",
+      "reading": "لَهُ",
+      "reason": "The ending doesn't depend on the difference nearby (book «مستكره», database «مُكْرِهَ»)."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "chapter": "barking-dogs",
+  "readings": [
+    {
+      "entry": 25,
+      "word": 33,
+      "vocalized": "نُبَاحَ",
+      "reading": "نُبَاحَ",
+      "reason": "Object of «سمعتم»; unchanged by the book's singular «الكلب»."
+    },
+    {
+      "entry": 25,
+      "word": 35,
+      "vocalized": "وَنَهِيقَ",
+      "reading": "وَنَهِيقَ",
+      "reason": "Joined to the object, accusative."
+    },
+    {
+      "entry": 25,
+      "word": 37,
+      "vocalized": "بِاللَّيْلِ",
+      "reading": "بِاللَّيْلِ",
+      "reason": "Genitive after «ب»; one dorar.net typo."
+    }
+  ]
+}

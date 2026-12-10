@@ -1,0 +1,166 @@
+{
+  "chapter": "supplications",
+  "readings": [
+    {
+      "entry": 292,
+      "word": 3,
+      "vocalized": "بَشَّارٍ",
+      "reading": "بَشَّارٍ",
+      "reason": "The ending doesn't depend on the difference nearby (book «أخبرنا», database «حَدَّثَنَا»)."
+    },
+    {
+      "entry": 292,
+      "word": 5,
+      "vocalized": "ابْنُ",
+      "reading": "ابْنُ",
+      "reason": "The ending doesn't depend on the difference nearby (book «أخبرنا», database «حَدَّثَنَا»)."
+    },
+    {
+      "entry": 292,
+      "word": 44,
+      "vocalized": "خَائِبَتَيْنِ",
+      "reading": "خَائِبَتَيْنِ",
+      "reason": "Circumstantial accusative, dual."
+    },
+    {
+      "entry": 293,
+      "word": 4,
+      "vocalized": "حَدَّثَنَا",
+      "reading": "حَدَّثَنَا",
+      "reason": "The ending doesn't depend on the difference nearby (book «**بسم الله الرحمن الرحيم**», database «∅»)."
+    },
+    {
+      "entry": 293,
+      "word": 53,
+      "vocalized": "دَاخِرِينَ",
+      "reading": "دَاخِرِينَ",
+      "reason": "Circumstantial accusative, in the verse."
+    },
+    {
+      "entry": 294,
+      "word": 0,
+      "vocalized": "قَرَأْتُ",
+      "reading": "قَرَأْتُ",
+      "reason": "The ending doesn't depend on the difference nearby (book «∅», database «قَالَ»)."
+    },
+    {
+      "entry": 294,
+      "word": 6,
+      "vocalized": "بْنِ",
+      "reading": "بْنِ",
+      "reason": "Genitive, in apposition to «أبي قرة»."
+    },
+    {
+      "entry": 295,
+      "word": 12,
+      "vocalized": "بْنِ",
+      "reading": "بْنِ",
+      "reason": "Genitive, adjective of «عطاء» after «عن»."
+    },
+    {
+      "entry": 295,
+      "word": 73,
+      "vocalized": "مِائَةَ",
+      "reading": "مِائَةَ",
+      "reason": "Delayed noun of «إنّ», accusative."
+    },
+    {
+      "entry": 295,
+      "word": 100,
+      "vocalized": "أُرَاهُ",
+      "reading": "أُرَاهُ",
+      "reason": "The ending doesn't depend on the difference nearby (book «قال : « وفوقه», database «فَوْقَهُ»)."
+    },
+    {
+      "entry": 295,
+      "word": 105,
+      "vocalized": "عَرْشُ",
+      "reading": "عَرْشُ",
+      "reason": "The ending doesn't depend on the difference nearby (book «قال : « وفوقه», database «فَوْقَهُ»)."
+    },
+    {
+      "entry": 295,
+      "word": 109,
+      "vocalized": "تَفَجَّرُ",
+      "reading": "تَفَجَّرُ",
+      "reason": "«تَفَجَّرُ» (they gush out) and «تُفَجَّرُ»: Both readings are known; the database's stays."
+    },
+    {
+      "entry": 296,
+      "word": 99,
+      "vocalized": "وَأَفْضَلَ",
+      "reading": "وَأَفْضَلَ",
+      "reason": "Joined to «خيرًا», accusative (diptote)."
+    },
+    {
+      "entry": 298,
+      "word": 15,
+      "vocalized": "حَدِيثِهِ",
+      "reading": "حَدِيثِهِ",
+      "reason": "Unchanged by the difference nearby."
+    },
+    {
+      "entry": 298,
+      "word": 18,
+      "vocalized": "الْجُرَيْرِيُّ",
+      "reading": "الْجُرَيْرِيَّ",
+      "reason": "The book prints «أَن الجريري» (hamza on the alif, PDF page 192 read at 821 dpi) where the database has «أخبرنا الجريريُّ»: after «أنّ» the name is its noun, accusative."
+    },
+    {
+      "entry": 298,
+      "word": 25,
+      "vocalized": "بْنَ",
+      "reading": "بْنَ",
+      "reason": "Adjective of «عبد الله» (noun of «أنّ»), accusative."
+    },
+    {
+      "entry": 298,
+      "word": 26,
+      "vocalized": "مُغَفَّلٍ",
+      "reading": "مُغَفَّلٍ",
+      "reason": "Genitive, governed by «بن»."
+    },
+    {
+      "entry": 298,
+      "word": 66,
+      "vocalized": "يَعْتَدُونَ",
+      "reading": "يَعْتَدُونَ",
+      "reason": "the other source's different reading is a typo."
+    },
+    {
+      "entry": 298,
+      "word": 69,
+      "vocalized": "وَالطَّهُورِ",
+      "reading": "وَالطَّهُورِ",
+      "reason": "«الطَّهور» and «الطُّهور» (purification): Both readings are known; the database's stays."
+    },
+    {
+      "entry": 299,
+      "word": 60,
+      "vocalized": "الآخِرَةِ",
+      "reading": "الآخِرَةِ",
+      "reason": "Genitive after «في»."
+    },
+    {
+      "entry": 299,
+      "word": 88,
+      "vocalized": "الآخِرَةِ",
+      "reading": "الآخِرَةِ",
+      "reason": "the other source's different reading is a typo."
+    },
+    {
+      "entry": 299,
+      "word": 92,
+      "vocalized": "النَّارِ",
+      "reading": "النَّارِ",
+      "reason": "Genitive, governed by «عذاب»."
+    },
+    {
+      "entry": 299,
+      "word": 95,
+      "vocalized": "فَدَعَا",
+      "reading": "فَدَعَا",
+      "reason": "The ending doesn't depend on the difference nearby (book «∅», database «قَالَ»)."
+    }
+  ]
+}

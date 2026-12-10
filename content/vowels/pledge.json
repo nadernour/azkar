@@ -1,0 +1,68 @@
+{
+  "chapter": "pledge",
+  "readings": [
+    {
+      "entry": 606,
+      "word": 19,
+      "vocalized": "بْنَ",
+      "reading": "بْنَ",
+      "reason": "Adjective of «عبادة» (noun of «أنّ»), accusative."
+    },
+    {
+      "entry": 606,
+      "word": 86,
+      "vocalized": "فَعُوقِبَ",
+      "reading": "فَعُوقِبَ",
+      "reason": "The ending doesn't depend on the difference nearby (book «به», database «∅»)."
+    },
+    {
+      "entry": 606,
+      "word": 88,
+      "vocalized": "فِي",
+      "reading": "فِي",
+      "reason": "The ending doesn't depend on the difference nearby (book «به», database «∅»)."
+    },
+    {
+      "entry": 607,
+      "word": 38,
+      "vocalized": "عَلَى",
+      "reading": "عَلَى",
+      "reason": "The ending doesn't depend on the difference nearby (book «أن لا», database «أَلاَ»)."
+    },
+    {
+      "entry": 607,
+      "word": 41,
+      "vocalized": "نَفِرَّ",
+      "reading": "نَفِرَّ",
+      "reason": "The ending doesn't depend on the difference nearby (book «أن لا», database «أَلاَ»)."
+    },
+    {
+      "entry": 609,
+      "word": 5,
+      "vocalized": "عَمْرٍو",
+      "reading": "عَمْرِو",
+      "reason": "The book has «عن عمرو بن مرة» where the database has «عمرٍو» alone: before «بن» between two names the tanween drops."
+    },
+    {
+      "entry": 609,
+      "word": 8,
+      "vocalized": "**سَمِعْتُ",
+      "reading": "**سَمِعْتُ",
+      "reason": "The ending doesn't depend on the difference nearby (book «بن مرة», database «∅»)."
+    },
+    {
+      "entry": 609,
+      "word": 21,
+      "vocalized": "رَجُلٌ",
+      "reading": "رَجُلٌ",
+      "reason": "The ending doesn't depend on the difference nearby (book «بصدقته», database «بِصَدَقَةٍ»)."
+    },
+    {
+      "entry": 609,
+      "word": 23,
+      "vocalized": "قَالَ",
+      "reading": "قَالَ",
+      "reason": "The ending doesn't depend on the difference nearby (book «بصدقته», database «بِصَدَقَةٍ»)."
+    }
+  ]
+}

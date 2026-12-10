@@ -6,7 +6,7 @@ All content comes from the book **الصحيح المسند من أذكار ال
 
 ## Status
 
-The whole book is transcribed: 693 numbered entries in 41 chapters (pp. 5–439) plus the Sheikh's own text, each matched, cross-checked with OCR, vocalized and reviewed. The review of 2026-10-23 settled every open question (`.cache/reports/review-2026-10-23.html`), and a second review, finished on 2026-11-15, read every page again against the scans and judged every earlier decision (`.cache/reports/review-2026-11-15.html`). Nothing is open. On 2026-11-17 the owner reviewed every decision on one page and confirmed them (one heading correction undone, six vowel readings fixed). Next is step 7, preparing the content for the app. No app code yet.
+The whole book is transcribed: 693 numbered entries in 41 chapters (pp. 5–439) plus the Sheikh's own text, each matched, cross-checked with OCR, vocalized and reviewed. The review of 2026-10-23 settled every open question (`.cache/reports/review-2026-10-23.html`), and a second review, finished on 2026-11-15, read every page again against the scans and judged every earlier decision (`.cache/reports/review-2026-11-15.html`). On 2026-11-17 the owner reviewed every decision on one page and confirmed them (one heading correction undone, six vowel readings fixed). A third review (2026-12-04) found one misread Quran word and three Quran misprints in the book, fixed with the owner's answers of 2026-12-09, and showed that the vowel marks taken from the databases have never been read. On 2026-12-10 the owner settled the last loose ends (five of the twelve changes to recited words undone, entry 194 kept with its restored ending, and entry 132's ending restored to match) and chose the sources for the vowel reading, which was finished the same day (2,045 words read, 71 database vowels fixed). Next is step 7, preparing the content for the app. No app code yet.
 
 ## Features
 
@@ -40,14 +40,14 @@ The Sheikh's book is the source of truth for the wording of every hadith. The ha
 Each chapter goes through these steps:
 
 1. **Transcribe exactly as printed:** the hadith with its chain of narrators (bold and regular type marked), the book's own tashkeel marks, the Sheikh's grading, the source references, footnotes about the hadith, and the Sheikh's own text in the main body. General commentary in footnotes is skipped and its pages are logged.
-2. **Cross-check with OCR.** Tesseract reads the same pages. Every word where it disagrees, especially where my reading matches the database but the page shows otherwise, is checked on a zoomed crop. On the pilot this caught all 7 words written from memory.
+2. **Cross-check with OCR.** Tesseract reads the same pages. Every word where it disagrees, especially where my reading matches the database but the page shows otherwise, is checked on a zoomed crop. On the pilot this caught all 7 words written from memory. Where no database stands behind the text (the Sheikh's own words, headings, unmatched entries), a different real word read at low confidence is checked too. Every quoted Quran passage is compared with the Quran text.
 3. **Match** each entry to the collection it cites. hadith-api is searched first; Open-Hadith-Data fills its gaps and adds Musnad Ahmad and Sunan al-Darimi.
 4. **Find the book's misprints.** Every difference between an entry and its matched hadith is checked against all the hadith collections and dorar.net:
    - the printed wording is attested elsewhere, or is a usual narration variant → kept as printed
    - a likely misprint with confidence of 90% or more → corrected automatically (shown on the review page with an Undo box)
    - below 90% → the owner is asked, unless it is a clear grammar mistake the transcriber can judge
    The printed text is always kept next to a correction.
-5. **Add tashkeel** to the book's text. The book's own marks always win. Words identical to the matched hadith take its tashkeel. Words without a match are left without tashkeel rather than risk a wrong one. Words next to a difference are flagged, because their endings can depend on it.
+5. **Add tashkeel** to the book's text. The book's own marks always win. Words identical to the matched hadith take its tashkeel. Words without a match are left without tashkeel rather than risk a wrong one. Words next to a difference are flagged, because their endings can depend on it. Each word's vowels are compared with three other vocalized texts (Open-Hadith-Data, dorar.net and Hisn al-Muslim); where one writes a different vowel, the word is flagged for reading. The readings decided are kept in `content/vowels/<chapter>.json` and applied on every run.
 6. **Review** the chapter page: questions, automatic corrections, kept differences, with dorar.net links for cross-checking.
 
 `tools/pipeline.py <chapter>` runs steps 2–6 after the transcription. The long run (`tools/long_run.sh`) works through the chapters in the order of `content/book/PROGRESS.md`, up to 5 pages per fresh Claude Code session. Transcription rounds run Opus at low effort and review rounds at xhigh: a test on the Adhan chapter found low effort as accurate as xhigh at about a third of the cost. Before each round it reads how much of the 5-hour and weekly usage limits is used, and it waits for a reset rather than start a round the 5-hour window may not leave room to finish. The log shows how much of each limit every round used.
@@ -62,8 +62,12 @@ After all chapters are done:
    - Some quotations open without closing as printed (e.g. entries 152, 248, 312, 605), so « » can't be relied on to find the words to say.
    - An entry without a heading of its own inherits the one before it, which may not describe it (entry 143, «سبحان الله وبحمده», sits under «سيد الاستغفار»); give app titles per entry.
    - A work unit is not always one subject: entries 567–569 (fasting and Laylat al-Qadr, pp. 353–354) sit in the `dreams` unit because the book prints no chapter title before them, and entry 568 stands under entry 567's heading. Assign sections per entry.
-   - Words flagged `near_difference` (about 1,200) or `conflict` (14) in `content/vocalized/` carry a database ending that may not fit the book's wording, or a printed mark the database disagrees with (entry 168: the book reads the verb «قدَّر الله», the database the noun); check their endings when the display text is built.
+   - Every word flagged `near_difference` (1,226) or `conflict` (15) in `content/vocalized/`, and every word another source vowels differently, has been read (2026-12-10): each carries `read: kept` or `read: fixed`, and the readings are in `content/vowels/`. A word flagged after a later change to the text shows up in `tools/vowel_list.py`; read it before the display text is rebuilt.
    - Footnotes and source references were transcribed without an OCR cross-check and only sampled in the reviews; have them read once more before they are shown in the app (not in v1).
+   - Weak entries (the Sheikh grades 348, 530 and 531 «ضعيف») never appear as azkar to recite; in chapter browsing they carry a «ضعيف» label. Entries with no grading say «لم يذكر الشيخ حكمًا» and stay out of the main sections unless the owner places them (owner, 2026-12-09).
+   - When the further narrations in `text` are split apart, match and vocalize each one from its own hadith: the second narration of entries 146 («أمسينا وأمسى الملك لله …»), 152, 553, 119, 32, 174, 182 and 637 is bare today though the database has it (owner, 2026-12-09).
+   - Entry 277 is shown as printed, without the sentence the typesetter dropped on p. 179; entry 535 has the same hadith whole (owner, 2026-12-09).
+   - The vowels were read before step 9, as the owner asked (2026-12-09; sources chosen 2026-12-10): 2,045 words compared with Open-Hadith-Data, dorar.net and Hisn al-Muslim, 71 database vowels fixed, and helping vowels added before a joining hamza (70 words). The results are in `docs/transcription.md`. Bare words (about 9%) stay bare.
 8. **Translate** (after v1). The English translation of the meaning and the transliteration, by a qualified translator, then reviewed.
 9. **Final review.** A person with Arabic and sharia knowledge checks every entry before release.
 
@@ -140,5 +144,6 @@ Each entry record holds:
 
 - Book, selection and gradings: Sheikh Mustafa al-Adawi, <https://mostafaaladwy.com>
 - Vocalized hadith text: [fawazahmed0/hadith-api](https://github.com/fawazahmed0/hadith-api) (public domain, Unlicense) and [mhashim6/Open-Hadith-Data](https://github.com/mhashim6/Open-Hadith-Data) (ODbL; a database we publish that is built from it must also be shared under ODbL)
-- Cross-checking wordings and misprints: [Dorar al-Saniyya hadith encyclopedia](https://dorar.net/hadith) (dorar.net, through its public search API)
-- Quran verses: [Tanzil](https://tanzil.net) (used unmodified, with attribution)
+- Cross-checking wordings, misprints and vowel marks: [Dorar al-Saniyya hadith encyclopedia](https://dorar.net/hadith) (dorar.net, through its public search API)
+- Checking vowel marks: [Hisn al-Muslim](https://www.hisnmuslim.com) (Sa'id al-Qahtani's azkar collection, through the site's public API); its text is only compared with the book's, not shown
+- Quran verses: [Tanzil](https://tanzil.net) (used unmodified, with attribution); also the reference text the Quran check compares the book's quotations with

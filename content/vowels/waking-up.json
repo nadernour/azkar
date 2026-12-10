@@ -1,0 +1,75 @@
+{
+  "chapter": "waking-up",
+  "readings": [
+    {
+      "entry": 20,
+      "word": 41,
+      "vocalized": "النُّشُورُ",
+      "reading": "النُّشُورُ",
+      "reason": "Subject, nominative."
+    },
+    {
+      "entry": 21,
+      "word": 21,
+      "vocalized": "بْنِ",
+      "reading": "بْنِ",
+      "reason": "Genitive after «عن»."
+    },
+    {
+      "entry": 21,
+      "word": 27,
+      "vocalized": "بَاتَ",
+      "reading": "بَاتَ",
+      "reason": "the other source's different reading is a typo."
+    },
+    {
+      "entry": 21,
+      "word": 29,
+      "vocalized": "مَيْمُونَةَ",
+      "reading": "مَيْمُونَةَ",
+      "reason": "Genitive after «عند»; a diptote."
+    },
+    {
+      "entry": 21,
+      "word": 31,
+      "vocalized": "وَهْيَ",
+      "reading": "وَهْيَ",
+      "reason": "The ending doesn't depend on the difference nearby (book «∅», database «أُمِّ الْمُؤْمِنِينَ ـ رضى الله عنها»)."
+    },
+    {
+      "entry": 21,
+      "word": 40,
+      "vocalized": "وَاضْطَجَعَ",
+      "reading": "وَاضْطَجَعَ",
+      "reason": "The ending doesn't depend on the difference nearby (book «∅», database «رَسُولُ اللَّهِ صلى الله عليه وسلم وَأَهْلُهُ فِي طُولِهَا، فَنَامَ»)."
+    },
+    {
+      "entry": 21,
+      "word": 41,
+      "vocalized": "رَسُولُ",
+      "reading": "رَسُولُ",
+      "reason": "The ending doesn't depend on the difference nearby (book «∅», database «رَسُولُ اللَّهِ صلى الله عليه وسلم وَأَهْلُهُ فِي طُولِهَا، فَنَامَ»)."
+    },
+    {
+      "entry": 21,
+      "word": 68,
+      "vocalized": "الْعَشْرَ",
+      "reading": "الْعَشْرَ",
+      "reason": "The ending doesn't depend on the difference nearby (book «الآيات», database «آيَاتٍ»)."
+    },
+    {
+      "entry": 21,
+      "word": 70,
+      "vocalized": "خَوَاتِيمَ",
+      "reading": "خَوَاتِيمَ",
+      "reason": "The ending doesn't depend on the difference nearby (book «الآيات», database «آيَاتٍ»)."
+    },
+    {
+      "entry": 21,
+      "word": 78,
+      "vocalized": "شَنٍّ",
+      "reading": "شَنٍّ",
+      "reason": "«شَنّ» (an old water-skin); the other source's different reading is a typo."
+    }
+  ]
+}

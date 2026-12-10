@@ -55,12 +55,16 @@ def parse(result_html: str) -> list[dict]:
     return out
 
 
-def search(query: str) -> list[dict]:
+def search(query: str, cached_only: bool = False) -> list[dict]:
+    """The narrations found for the query. With cached_only, a query not asked before raises
+    LookupError instead of reaching dorar.net."""
     global _last_request
     CACHE.mkdir(parents=True, exist_ok=True)
     path = CACHE / (hashlib.sha1(query.encode("utf-8")).hexdigest() + ".json")
     if path.exists():
         data = json.loads(path.read_text(encoding="utf-8"))
+    elif cached_only:
+        raise LookupError(f"not cached: {query}")
     else:
         wait = PAUSE - (time.time() - _last_request)
         if wait > 0:

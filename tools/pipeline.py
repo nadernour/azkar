@@ -9,7 +9,10 @@ Usage: python tools/pipeline.py adhan [--offline]
                  .cache/ocr/flags/<chapter>/sheet-*.png — look at every one)
   4. misprints   correct the certain slips, propose the rest
   5. check       again (the corrections must be valid)
-  6. vocalize    and build the review page
+  6. quran       compare every quoted Quran passage with the Quran text
+                 (with the corrections applied); check each one it lists
+  7. vocalize    compare the vowels with a second database, and build the
+                 review page
 """
 
 import argparse
@@ -45,6 +48,7 @@ def main() -> None:
     run("tools/ocr_check.py", args.name, "--crops")
     run("tools/misprints.py", args.name, *offline)
     run("tools/check.py", args.name)
+    run("tools/quran_check.py", args.name)
     run("tools/vocalize.py", args.name)
     run("tools/report.py", args.name)
     print(f"\nReview page: file://{ROOT}/.cache/reports/{args.name}.html")

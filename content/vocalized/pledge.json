@@ -9,8 +9,14 @@
       "counts": {
         "database": 103,
         "near_difference": 2,
+        "no_match": 1,
         "none": 1,
-        "no_match": 1
+        "read_kept": 3,
+        "readings": 1
+      },
+      "compared": {
+        "open-hadith-data": 100,
+        "dorar": 71
       },
       "words": [
         {
@@ -111,7 +117,17 @@
         {
           "text": "بْنَ",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "readings": {
+            "dorar": {
+              "same": 3,
+              "بنِ": 2
+            },
+            "open-hadith-data": {
+              "same": 1
+            }
+          },
+          "read": "kept"
         },
         {
           "text": "الصَّامِتِ",
@@ -446,7 +462,8 @@
         {
           "text": "فَعُوقِبَ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "به",
@@ -456,7 +473,8 @@
         {
           "text": "فِي",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "الدُّنْيَا",
@@ -613,8 +631,14 @@
       "counts": {
         "database": 42,
         "near_difference": 2,
+        "no_match": 2,
         "none": 2,
-        "no_match": 2
+        "read_kept": 2,
+        "readings": 1
+      },
+      "compared": {
+        "open-hadith-data": 39,
+        "dorar": 16
       },
       "words": [
         {
@@ -810,7 +834,8 @@
         {
           "text": "عَلَى",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "أن",
@@ -825,7 +850,17 @@
         {
           "text": "نَفِرَّ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "readings": {
+            "dorar": {
+              "نفرُّ": 1,
+              "same": 6
+            },
+            "open-hadith-data": {
+              "same": 1
+            }
+          },
+          "read": "kept"
         },
         {
           "text": "وَلَمْ",
@@ -861,6 +896,9 @@
       "text": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ وَزُهَيْرُ بْنُ حَرْبٍ وَابْنُ نُمَيْرٍ قَالُوا : حَدَّثَنَا سُفْيَانُ عَنْ زِيَادِ بْنِ عِلاَقَةَ **سَمِعَ جَرِيرَ بْنَ عَبْدِ اللَّهِ يَقُولُ : بَايَعْتُ النَّبِيَّ ﷺ عَلَى النُّصْحِ لِكُلِّ مُسْلِمٍ .**",
       "counts": {
         "database": 30
+      },
+      "compared": {
+        "open-hadith-data": 29
       },
       "words": [
         {
@@ -1039,12 +1077,18 @@
       "number": 609,
       "heading": "ما يقال لمن أتى بصدقة",
       "match": "bukhari 6332",
-      "text": "حَدَّثَنَا مُسْلِمٌ حَدَّثَنَا شُعْبَةُ عَنْ عَمْرٍو بن مرة **سَمِعْتُ ابْنَ أَبِي أَوْفَى رضي الله عنهما : كَانَ النَّبِيُّ ﷺ إِذَا أَتَاهُ رَجُلٌ بصدقته قَالَ : اللَّهُمَّ صَلِّ عَلَى آلِ فُلاَنٍ فَأَتَاهُ أَبِي فَقَالَ : اللَّهُمَّ صَلِّ عَلَى آلِ أَبِي أَوْفَى .**",
+      "text": "حَدَّثَنَا مُسْلِمٌ حَدَّثَنَا شُعْبَةُ عَنْ عَمْرِو بن مرة **سَمِعْتُ ابْنَ أَبِي أَوْفَى رضي الله عنهما : كَانَ النَّبِيُّ ﷺ إِذَا أَتَاهُ رَجُلٌ بصدقته قَالَ : اللَّهُمَّ صَلِّ عَلَى آلِ فُلاَنٍ فَأَتَاهُ أَبِي فَقَالَ : اللَّهُمَّ صَلِّ عَلَى آلِ أَبِي أَوْفَى .**",
       "counts": {
         "database": 33,
         "near_difference": 4,
+        "no_match": 3,
         "none": 3,
-        "no_match": 3
+        "read_fixed": 1,
+        "read_kept": 3
+      },
+      "compared": {
+        "open-hadith-data": 30,
+        "dorar": 13
       },
       "words": [
         {
@@ -1073,9 +1117,11 @@
           "flag": null
         },
         {
-          "text": "عَمْرٍو",
+          "text": "عَمْرِو",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "fixed",
+          "vocalized": "عَمْرٍو"
         },
         {
           "text": "بن",
@@ -1090,7 +1136,8 @@
         {
           "text": "**سَمِعْتُ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "ابْنَ",
@@ -1155,7 +1202,8 @@
         {
           "text": "رَجُلٌ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "بصدقته",
@@ -1165,7 +1213,8 @@
         {
           "text": "قَالَ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": ":",

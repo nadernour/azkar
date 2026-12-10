@@ -5,14 +5,16 @@
       "number": 28,
       "heading": "باب ما يقال عند الخروج من الخلاء",
       "match": "ahmad 24063",
-      "text": "ثنا هَاشِمُ بْنُ الْقَاسِمِ ثنا إِسْرَائِيلُ عَنْ يُوسُفَ بْنِ أَبِي بُرْدَةَ عَنْ أَبِيهِ قَالَ **حَدَّثَتْنِي عَائِشَةُ أَنَّ النَّبِيَّ ﷺ كَانَ إِذَا خَرَجَ مِنْ الخلاء قَالَ غُفْرَانَكَ .**",
+      "text": "ثنا هَاشِمُ بْنُ الْقَاسِمِ ثنا إِسْرَائِيلُ عَنْ يُوسُفَ بْنِ أَبِي بُرْدَةَ عَنْ أَبِيهِ قَالَ **حَدَّثَتْنِي عَائِشَةُ أَنَّ النَّبِيَّ ﷺ كَانَ إِذَا خَرَجَ مِنَ الخلاء قَالَ غُفْرَانَكَ .**",
       "counts": {
-        "none": 3,
-        "letters_differ": 2,
         "database": 22,
+        "letters_differ": 2,
         "near_difference": 2,
-        "no_match": 1
+        "no_match": 1,
+        "none": 3,
+        "read_kept": 2
       },
+      "compared": {},
       "words": [
         {
           "text": "ثنا",
@@ -125,9 +127,11 @@
           "flag": null
         },
         {
-          "text": "مِنْ",
+          "text": "مِنَ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "helping_vowel": true,
+          "read": "kept"
         },
         {
           "text": "الخلاء",
@@ -137,7 +141,8 @@
         {
           "text": "قَالَ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "غُفْرَانَكَ",

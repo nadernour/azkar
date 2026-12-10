@@ -1,0 +1,320 @@
+{
+  "chapter": "marriage",
+  "readings": [
+    {
+      "entry": 418,
+      "word": 39,
+      "vocalized": "هَمَّ",
+      "reading": "هَمَّ",
+      "reason": "The ending doesn't depend on the difference nearby (book «أحدكم», database «∅»)."
+    },
+    {
+      "entry": 418,
+      "word": 41,
+      "vocalized": "بِالأَمْرِ",
+      "reading": "بِالأَمْرِ",
+      "reason": "The ending doesn't depend on the difference nearby (book «أحدكم», database «∅»)."
+    },
+    {
+      "entry": 418,
+      "word": 43,
+      "vocalized": "رَكْعَتَيْنِ",
+      "reading": "رَكْعَتَيْنِ",
+      "reason": "The ending doesn't depend on the difference nearby (book «من غير الفريضة», database «∅»)."
+    },
+    {
+      "entry": 418,
+      "word": 48,
+      "vocalized": "ثُمَّ",
+      "reading": "ثُمَّ",
+      "reason": "Unchanged by the book's «من غير الفريضة»."
+    },
+    {
+      "entry": 418,
+      "word": 52,
+      "vocalized": "إِنِّي",
+      "reading": "إِنِّي",
+      "reason": "the other source's different reading is a typo."
+    },
+    {
+      "entry": 418,
+      "word": 92,
+      "vocalized": "قَالَ",
+      "reading": "قَالَ",
+      "reason": "Unchanged by the difference nearby."
+    },
+    {
+      "entry": 418,
+      "word": 95,
+      "vocalized": "عَاجِلِ",
+      "reading": "عَاجِلِ",
+      "reason": "The ending doesn't depend on the difference nearby (book «في», database «∅»)."
+    },
+    {
+      "entry": 418,
+      "word": 97,
+      "vocalized": "وَآجِلِهِ",
+      "reading": "وَآجِلِهِ",
+      "reason": "the other source's different reading is a typo."
+    },
+    {
+      "entry": 418,
+      "word": 99,
+      "vocalized": "فَاقْدُرْهُ",
+      "reading": "فَاقْدُرْهُ",
+      "reason": "«فاقدُره» and «فاقدِره»: Both readings are known; the database's stays."
+    },
+    {
+      "entry": 419,
+      "word": 1,
+      "vocalized": "إِسْحَاقُ",
+      "reading": "إِسْحَاقُ",
+      "reason": "The ending doesn't depend on the difference nearby (book «حدثنا», database «وَحَدَّثَنَا»)."
+    },
+    {
+      "entry": 419,
+      "word": 50,
+      "vocalized": "سُفَهَاءَ",
+      "reading": "سُفَهَاءَ",
+      "reason": "the other source's different reading is a typo."
+    },
+    {
+      "entry": 419,
+      "word": 69,
+      "vocalized": "يَشْفِيهِ",
+      "reading": "يَشْفِيهِ",
+      "reason": "«يَشفي» from «شفى»; the other source's different reading is a typo."
+    },
+    {
+      "entry": 419,
+      "word": 91,
+      "vocalized": "يَدِي",
+      "reading": "يَدِي",
+      "reason": "The singular «يَدِي» and the dual «يَدَيَّ» fit the book's letters: Both readings are known; the database's stays."
+    },
+    {
+      "entry": 419,
+      "word": 128,
+      "vocalized": "وَحْدَهُ",
+      "reading": "وَحْدَهُ",
+      "reason": "the other source's different reading is a typo."
+    },
+    {
+      "entry": 419,
+      "word": 202,
+      "vocalized": "قَوْمِكَ",
+      "reading": "قَوْمِكَ",
+      "reason": "the other source's different reading is a typo."
+    },
+    {
+      "entry": 419,
+      "word": 238,
+      "vocalized": "مِطْهَرَةً",
+      "reading": "مِطْهَرَةً",
+      "reason": "«مِطهرة» and «مَطهرة»: Both readings are known; the database's stays."
+    },
+    {
+      "entry": 420,
+      "word": 32,
+      "vocalized": "الْبِكْرَ",
+      "reading": "الْبِكْرَ",
+      "reason": "The ending doesn't depend on the difference nearby (book «تستحي», database «تَسْتَحْيِي»)."
+    },
+    {
+      "entry": 420,
+      "word": 35,
+      "vocalized": "قَالَ",
+      "reading": "قَالَ",
+      "reason": "Unchanged by the book's «تستحي»."
+    },
+    {
+      "entry": 420,
+      "word": 39,
+      "vocalized": "صُمَاتُهَا",
+      "reading": "صُمَاتُهَا",
+      "reason": "Predicate, nominative."
+    },
+    {
+      "entry": 421,
+      "word": 17,
+      "vocalized": "عَائِشَةَ",
+      "reading": "عَائِشَةَ",
+      "reason": "The ending doesn't depend on the difference nearby (book «رضي الله عنها», database «∅»)."
+    },
+    {
+      "entry": 421,
+      "word": 22,
+      "vocalized": "أَنَّهَا",
+      "reading": "أَنَّهَا",
+      "reason": "Unchanged by the book's «رضي الله عنها»."
+    },
+    {
+      "entry": 422,
+      "word": 15,
+      "vocalized": "مُعَوِّذٍ",
+      "reading": "مُعَوِّذِ",
+      "reason": "The book has «الربيع بنت معوذ بن عفراء» where the database has «معوذٍ» alone: «بن عفراء» describes Mu'awwidh himself (named after his mother), so the tanween drops."
+    },
+    {
+      "entry": 422,
+      "word": 34,
+      "vocalized": "جُوَيْرِيَاتٌ",
+      "reading": "جُوَيْرِيَاتٌ",
+      "reason": "Subject of «جعلت», nominative."
+    },
+    {
+      "entry": 422,
+      "word": 55,
+      "vocalized": "غَدٍ",
+      "reading": "غَدٍ",
+      "reason": "Genitive after «في»."
+    },
+    {
+      "entry": 423,
+      "word": 1,
+      "vocalized": "فَرْوَةُ",
+      "reading": "فَرْوَةُ",
+      "reason": "The ending doesn't depend on the difference nearby (book «حدثنا», database «حَدَّثَنِي»)."
+    },
+    {
+      "entry": 423,
+      "word": 34,
+      "vocalized": "بْنِ",
+      "reading": "بْنِ",
+      "reason": "The ending doesn't depend on the difference nearby (book «الخزرج», database «خَزْرَجٍ،»)."
+    },
+    {
+      "entry": 423,
+      "word": 37,
+      "vocalized": "فَوُعِكْتُ",
+      "reading": "فَوُعِكْتُ",
+      "reason": "Passive past verb."
+    },
+    {
+      "entry": 423,
+      "word": 75,
+      "vocalized": "لأَنْهَجُ",
+      "reading": "لأَنْهَجُ",
+      "reason": "«لأَنْهَج» and «لأُنْهِج»: Both readings are known; the database's stays."
+    },
+    {
+      "entry": 424,
+      "word": 27,
+      "vocalized": "أَنَّ",
+      "reading": "أَنَّ",
+      "reason": "The ending doesn't depend on the difference nearby (book «أحدكم», database «أَحَدَهُمْ»)."
+    },
+    {
+      "entry": 424,
+      "word": 29,
+      "vocalized": "يَقُولُ",
+      "reading": "يَقُولُ",
+      "reason": "The ending doesn't depend on the difference nearby (book «أحدكم», database «أَحَدَهُمْ»)."
+    },
+    {
+      "entry": 424,
+      "word": 32,
+      "vocalized": "أَهْلَهُ",
+      "reading": "أَهْلَهُ",
+      "reason": "Object of «يأتي»."
+    },
+    {
+      "entry": 424,
+      "word": 35,
+      "vocalized": "اللَّهِ",
+      "reading": "اللَّهِ",
+      "reason": "The ending doesn't depend on the difference nearby (book «بسم», database «بِاسْمِ»)."
+    },
+    {
+      "entry": 425,
+      "word": 25,
+      "vocalized": "بِزَيْنَبَ",
+      "reading": "بِزَيْنَبَ",
+      "reason": "The ending doesn't depend on the difference nearby (book «بنت», database «ابْنَةِ»)."
+    },
+    {
+      "entry": 425,
+      "word": 27,
+      "vocalized": "جَحْشٍ",
+      "reading": "جَحْشٍ",
+      "reason": "The ending doesn't depend on the difference nearby (book «بنت», database «ابْنَةِ»)."
+    },
+    {
+      "entry": 425,
+      "word": 97,
+      "vocalized": "الْحِجَابِ",
+      "reading": "الْحِجَابِ",
+      "reason": "Genitive, governed by «آية»."
+    },
+    {
+      "entry": 426,
+      "word": 48,
+      "vocalized": "قُلْتُ",
+      "reading": "قُلْتُ",
+      "reason": "Unchanged by the book's «ثيب»."
+    },
+    {
+      "entry": 426,
+      "word": 51,
+      "vocalized": "قَالَ",
+      "reading": "قَالَ",
+      "reason": "The ending doesn't depend on the difference nearby (book «ثيب», database «ثَيِّبًا‏.‏»)."
+    },
+    {
+      "entry": 426,
+      "word": 87,
+      "vocalized": "عَلَيْكَ",
+      "reading": "عَلَيْكَ",
+      "reason": "Genitive pronoun after «على»."
+    },
+    {
+      "entry": 427,
+      "word": 25,
+      "vocalized": "بْنِ",
+      "reading": "بْنِ",
+      "reason": "Genitive after «على» in the book's wording; dorar.net's accusative goes with another wording."
+    },
+    {
+      "entry": 427,
+      "word": 28,
+      "vocalized": "صُفْرَةٍ",
+      "reading": "صُفْرَةٍ",
+      "reason": "The ending doesn't depend on the difference nearby (book «فقال», database «قَالَ»)."
+    },
+    {
+      "entry": 427,
+      "word": 32,
+      "vocalized": "مَا",
+      "reading": "مَا",
+      "reason": "Indeclinable interrogative."
+    },
+    {
+      "entry": 428,
+      "word": 29,
+      "vocalized": "بَارَكَ",
+      "reading": "بَارَكَ",
+      "reason": "the other source's different reading is a typo."
+    },
+    {
+      "entry": 428,
+      "word": 32,
+      "vocalized": "وَبَارَكَ",
+      "reading": "وَبَارَكَ",
+      "reason": "the other source's different reading is a typo."
+    },
+    {
+      "entry": 429,
+      "word": 69,
+      "vocalized": "بِذِرْوَةِ",
+      "reading": "بِذِرْوَةِ",
+      "reason": "«ذِروة» and «ذُروة»: Both readings are known; the database's stays."
+    },
+    {
+      "entry": 429,
+      "word": 73,
+      "vocalized": "ذَلِكَ",
+      "reading": "ذَلِكَ",
+      "reason": "Genitive, governed by «مثل»."
+    }
+  ]
+}

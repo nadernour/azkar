@@ -37,51 +37,10 @@
   },
   {
     "entry": 301,
-    "kind": "other",
-    "tokens": [
-      55,
-      57
-    ],
-    "printed_words": [
-      "الذين",
-      "امنوا"
-    ],
-    "alternative_words": [
-      "الرسل"
-    ],
-    "alternative_tokens": [
-      "الرسل"
-    ],
-    "left": [
-      "فقال",
-      "يا",
-      "ايها"
-    ],
-    "right": [
-      "كلوا",
-      "من",
-      "الطيبات"
-    ],
-    "cited_wins": false,
-    "nonword": false,
-    "evidence_counts": {
-      "printed_in_collections": 0,
-      "context_words": 3,
-      "alternative_in_collections": 3,
-      "printed_on_dorar": 10,
-      "alternative_on_dorar": 13,
-      "ocr_confirms_printed": true
-    },
-    "decision": "variant",
-    "confidence": 0.05,
-    "evidence": "The printed wording is attested elsewhere (0 in the collections, 10 on dorar.net), so it is a genuine variant."
-  },
-  {
-    "entry": 301,
     "kind": "missing",
     "tokens": [
-      102,
-      102
+      101,
+      101
     ],
     "printed_words": [],
     "alternative_words": [
@@ -1359,6 +1318,46 @@
     "decision": "kept",
     "confidence": 0.15,
     "evidence": "Kept: a spelling-only difference (a long-vowel alif or a doubled waw, or words written joined), a usual difference between editions."
+  },
+  {
+    "entry": 320,
+    "kind": "missing",
+    "tokens": [
+      17,
+      17
+    ],
+    "printed_words": [],
+    "alternative_words": [
+      "اللهم"
+    ],
+    "alternative_tokens": [
+      "اللهم"
+    ],
+    "left": [
+      "الله",
+      "عليه",
+      "وسلم"
+    ],
+    "right": [
+      "ربنا",
+      "اتنا",
+      "في"
+    ],
+    "cited_wins": false,
+    "nonword": false,
+    "evidence_counts": {
+      "printed_in_collections": 0,
+      "context_words": 3,
+      "alternative_in_collections": 2,
+      "printed_on_dorar": 0,
+      "alternative_on_dorar": 4,
+      "ocr_confirms_printed": false
+    },
+    "decision": "owner-decided",
+    "confidence": 0.65,
+    "evidence": "Missing: the printed wording occurs nowhere (with 3 word(s) of context); the alternative is attested 2 time(s) in the collections and 4 on dorar.net.",
+    "printed": "ﷺ ﴿",
+    "corrected": "ﷺ اللهم ﴿"
   },
   {
     "entry": 322,

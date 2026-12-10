@@ -1,0 +1,481 @@
+{
+  "chapter": "after-prayer",
+  "readings": [
+    {
+      "entry": 115,
+      "word": 8,
+      "vocalized": "سُفْيَانُ",
+      "reading": "سُفْيَانُ",
+      "reason": "Subject of «حدثنا», nominative."
+    },
+    {
+      "entry": 115,
+      "word": 12,
+      "vocalized": "عَمْرٍو",
+      "reading": "عَمْرٌو",
+      "reason": "The book has «حدثنا» where the database has «عن»: the narrator is the subject, nominative (as Open-Hadith-Data writes it)."
+    },
+    {
+      "entry": 117,
+      "word": 37,
+      "vocalized": "بِالدَّرَجَاتِ",
+      "reading": "بِالدَّرَجَاتِ",
+      "reason": "Unchanged by the book's «العلى»."
+    },
+    {
+      "entry": 117,
+      "word": 39,
+      "vocalized": "وَالنَّعِيمِ",
+      "reading": "وَالنَّعِيمِ",
+      "reason": "Unchanged by the book's «العلى»."
+    },
+    {
+      "entry": 117,
+      "word": 73,
+      "vocalized": "أَحَدٌ",
+      "reading": "أَحَدٌ",
+      "reason": "Subject of «يدرككم», nominative."
+    },
+    {
+      "entry": 117,
+      "word": 75,
+      "vocalized": "بَعْدَكُمْ",
+      "reading": "بَعْدِكُمْ",
+      "reason": "The book has «من بعدكم» where the database has «بعدكم» alone: genitive after «من» (as dorar.net writes it)."
+    },
+    {
+      "entry": 117,
+      "word": 130,
+      "vocalized": "مِنْهُنَّ",
+      "reading": "مِنْهُنَّ",
+      "reason": "Unchanged by the book's «ثلاث وثلاثون»."
+    },
+    {
+      "entry": 118,
+      "word": 4,
+      "vocalized": "الأَعْلَى",
+      "reading": "الأَعْلَى",
+      "reason": "Unchanged by the book's «أخبرنا»."
+    },
+    {
+      "entry": 118,
+      "word": 6,
+      "vocalized": "عَثَّامُ",
+      "reading": "عَثَّامُ",
+      "reason": "Subject of the book's «أخبرنا», nominative."
+    },
+    {
+      "entry": 118,
+      "word": 28,
+      "vocalized": "التَّسْبِيحَ",
+      "reading": "التَّسْبِيحَ",
+      "reason": "Object of «يعقد»; unchanged by the book's «بيده»."
+    },
+    {
+      "entry": 118,
+      "word": 31,
+      "vocalized": "وَقَالَ",
+      "reading": "وَقَالَ",
+      "reason": "Unchanged by the book's «بيده»."
+    },
+    {
+      "entry": 118,
+      "word": 36,
+      "vocalized": "غَرِيبٌ",
+      "reading": "غَرِيبٌ",
+      "reason": "Unchanged by the database's longer remark."
+    },
+    {
+      "entry": 118,
+      "word": 37,
+      "vocalized": "عَنْ",
+      "reading": "عَنْ",
+      "reason": "Unchanged by the database's longer remark."
+    },
+    {
+      "entry": 118,
+      "word": 58,
+      "vocalized": "يَاسِرٍ",
+      "reading": "يَاسِرٍ",
+      "reason": "Genitive, governed by «بنت»."
+    },
+    {
+      "entry": 119,
+      "word": 44,
+      "vocalized": "سَبَّحَ",
+      "reading": "سَبَّحَ",
+      "reason": "Unchanged without the database's «الله»."
+    },
+    {
+      "entry": 119,
+      "word": 45,
+      "vocalized": "فِي",
+      "reading": "فِي",
+      "reason": "Unchanged without the database's «الله»."
+    },
+    {
+      "entry": 119,
+      "word": 46,
+      "vocalized": "دُبُرِ",
+      "reading": "دُبُرِ",
+      "reason": "dorar.net's one different spelling is a typo."
+    },
+    {
+      "entry": 119,
+      "word": 59,
+      "vocalized": "فَتِلْكَ",
+      "reading": "فَتِلْكَ",
+      "reason": "Unchanged by the book's «تسع»."
+    },
+    {
+      "entry": 119,
+      "word": 61,
+      "vocalized": "وَتِسْعُونَ",
+      "reading": "وَتِسْعُونَ",
+      "reason": "Joined to the subject «تسع», nominative."
+    },
+    {
+      "entry": 119,
+      "word": 81,
+      "vocalized": "قَدِيرٌ",
+      "reading": "قَدِيرٌ",
+      "reason": "dorar.net's stray tanween is a typo."
+    },
+    {
+      "entry": 119,
+      "word": 88,
+      "vocalized": "الْبَحْرِ",
+      "reading": "الْبَحْرِ",
+      "reason": "Genitive, governed by «زبد»."
+    },
+    {
+      "entry": 120,
+      "word": 1,
+      "vocalized": "الْحَسَنُ",
+      "reading": "الْحَسَنُ",
+      "reason": "Subject of the book's «حدثنا», nominative."
+    },
+    {
+      "entry": 121,
+      "word": 69,
+      "vocalized": "وَثَلاَثِينَ",
+      "reading": "وَثَلاَثِينَ",
+      "reason": "dorar.net's one different spelling is a typo."
+    },
+    {
+      "entry": 122,
+      "word": 46,
+      "vocalized": "وَحْدَهُ",
+      "reading": "وَحْدَهُ",
+      "reason": "dorar.net's stray tanween is a typo."
+    },
+    {
+      "entry": 122,
+      "word": 70,
+      "vocalized": "يَنْفَعُ",
+      "reading": "يَنْفَعُ",
+      "reason": "Indicative after «لا» of negation; one dorar.net typo."
+    },
+    {
+      "entry": 122,
+      "word": 82,
+      "vocalized": "بِهَذَا",
+      "reading": "بِهَذَا",
+      "reason": "Unchanged by the book's «عن»."
+    },
+    {
+      "entry": 122,
+      "word": 84,
+      "vocalized": "الْحَكَمِ",
+      "reading": "الْحَكَمِ",
+      "reason": "Genitive after the book's «عن» as after the database's «وعن»."
+    },
+    {
+      "entry": 122,
+      "word": 96,
+      "vocalized": "الْجَدُّ",
+      "reading": "الْجَدُّ",
+      "reason": "Subject, nominative."
+    },
+    {
+      "entry": 122,
+      "word": 97,
+      "vocalized": "غِنَى",
+      "reading": "غِنَى",
+      "reason": "The book's own marks, kept as printed."
+    },
+    {
+      "entry": 123,
+      "word": 1,
+      "vocalized": "مُحَمَّدُ",
+      "reading": "مُحَمَّدُ",
+      "reason": "Subject of the book's «حدثنا», nominative."
+    },
+    {
+      "entry": 123,
+      "word": 64,
+      "vocalized": "الْحَسَنُ",
+      "reading": "الْحَسَنُ",
+      "reason": "Adjective of «الثناءُ», nominative; one dorar.net typo."
+    },
+    {
+      "entry": 126,
+      "word": 62,
+      "vocalized": "مُعَاذُ",
+      "reading": "مُعَاذُ",
+      "reason": "Vocative, «يا معاذُ»; one dorar.net typo."
+    },
+    {
+      "entry": 126,
+      "word": 67,
+      "vocalized": "كُلِّ",
+      "reading": "كُلِّ",
+      "reason": "Genitive, governed by «دبر»; one dorar.net typo."
+    },
+    {
+      "entry": 126,
+      "word": 68,
+      "vocalized": "صَلاَةٍ",
+      "reading": "صَلاَةٍ",
+      "reason": "Genitive, governed by «كل»; one dorar.net typo."
+    },
+    {
+      "entry": 126,
+      "word": 76,
+      "vocalized": "وَحُسْنِ",
+      "reading": "وَحُسْنِ",
+      "reason": "Genitive, joined to «ذكرك»; one dorar.net typo."
+    },
+    {
+      "entry": 127,
+      "word": 22,
+      "vocalized": "عُلَيِّ",
+      "reading": "عُلَيِّ",
+      "reason": "The narrator is known as «عُلَيّ» (diminutive) as well as «عَلِيّ»; the database's form is kept."
+    },
+    {
+      "entry": 128,
+      "word": 43,
+      "vocalized": "إِنِّي",
+      "reading": "إِنِّي",
+      "reason": "dorar.net's one different spelling is a typo."
+    },
+    {
+      "entry": 129,
+      "word": 24,
+      "vocalized": "أَنَّهُ",
+      "reading": "أَنَّهُ",
+      "reason": "Unchanged without the database's «كان»."
+    },
+    {
+      "entry": 129,
+      "word": 25,
+      "vocalized": "**سَمِعَ",
+      "reading": "**سَمِعَ",
+      "reason": "Unchanged without the database's «كان»."
+    },
+    {
+      "entry": 131,
+      "word": 60,
+      "vocalized": "طَلَعَتِ",
+      "reading": "طَلَعَتْ",
+      "reason": "The book has «فإذا طلعت قام» without the database's «الشمس» after the verb: the helping kasra goes, the ta keeps its sukun."
+    },
+    {
+      "entry": 131,
+      "word": 61,
+      "vocalized": "قَامَ",
+      "reading": "قَامَ",
+      "reason": "Unchanged without the database's «الشمس»."
+    },
+    {
+      "entry": 131,
+      "word": 70,
+      "vocalized": "وَيَتَبَسَّمُ",
+      "reading": "وَيَتَبَسَّمُ",
+      "reason": "dorar.net's two different spellings are typos."
+    },
+    {
+      "entry": 133,
+      "word": 47,
+      "vocalized": "لَمَّا",
+      "reading": "لَمَّا",
+      "reason": "Unchanged by the book's «كُسفت»."
+    },
+    {
+      "entry": 133,
+      "word": 48,
+      "vocalized": "كُسفت",
+      "reading": "كُسِفَتِ",
+      "reason": "The book prints a damma on the kaf (passive, where the database has the active «كَسَفَتِ»); the passive's other vowels added, with the helping kasra before «الشمس»."
+    },
+    {
+      "entry": 133,
+      "word": 49,
+      "vocalized": "الشَّمْسُ",
+      "reading": "الشَّمْسُ",
+      "reason": "Subject of the passive, nominative."
+    },
+    {
+      "entry": 134,
+      "word": 46,
+      "vocalized": "الآيَاتُ",
+      "reading": "الآيَاتُ",
+      "reason": "In apposition to «هذه», nominative, as Open-Hadith-Data; dorar.net's «الآياتِ» comes from a wording with «إن»."
+    },
+    {
+      "entry": 134,
+      "word": 48,
+      "vocalized": "يُرْسِلُ",
+      "reading": "يُرْسِلُ",
+      "reason": "One dorar.net typo."
+    },
+    {
+      "entry": 134,
+      "word": 52,
+      "vocalized": "لِمَوْتِ",
+      "reading": "لِمَوْتِ",
+      "reason": "One dorar.net typo."
+    },
+    {
+      "entry": 134,
+      "word": 59,
+      "vocalized": "اللَّهُ",
+      "reading": "اللَّهُ",
+      "reason": "Subject of «يخوِّف», nominative."
+    },
+    {
+      "entry": 134,
+      "word": 61,
+      "vocalized": "عِبَادَهُ",
+      "reading": "عِبَادَهُ",
+      "reason": "Object of «يخوِّف»."
+    },
+    {
+      "entry": 134,
+      "word": 69,
+      "vocalized": "إِلَى",
+      "reading": "إِلَى",
+      "reason": "Unchanged by the book's «ذكر الله»."
+    },
+    {
+      "entry": 134,
+      "word": 72,
+      "vocalized": "وَدُعَائِهِ",
+      "reading": "وَدُعَائِهِ",
+      "reason": "Genitive, joined to the book's «ذكر الله»."
+    },
+    {
+      "entry": 136,
+      "word": 110,
+      "vocalized": "يَخْسِفَانِ",
+      "reading": "يَخْسِفَانِ",
+      "reason": "Active «يَخسِفان», as Open-Hadith-Data; one dorar.net narration has the passive."
+    },
+    {
+      "entry": 137,
+      "word": 28,
+      "vocalized": "بْنَ",
+      "reading": "بْنَ",
+      "reason": "Accusative after «أنَّ عبدَ الله»; the other sources' genitives come from other wordings."
+    },
+    {
+      "entry": 138,
+      "word": 11,
+      "vocalized": "بْنُ",
+      "reading": "بْنُ",
+      "reason": "In apposition to the subject «موسى», nominative."
+    },
+    {
+      "entry": 138,
+      "word": 49,
+      "vocalized": "عَشْرَ",
+      "reading": "عَشْرَ",
+      "reason": "Object of «أفعل»."
+    },
+    {
+      "entry": 138,
+      "word": 58,
+      "vocalized": "ذَنْبَكَ",
+      "reading": "ذَنْبَكَ",
+      "reason": "Object of «غفر»."
+    },
+    {
+      "entry": 138,
+      "word": 59,
+      "vocalized": "أَوَّلَهُ",
+      "reading": "أَوَّلَهُ",
+      "reason": "In apposition to «ذنبك», accusative."
+    },
+    {
+      "entry": 138,
+      "word": 64,
+      "vocalized": "وَعَمْدَهُ",
+      "reading": "وَعَمْدَهُ",
+      "reason": "In apposition to «ذنبك», accusative."
+    },
+    {
+      "entry": 138,
+      "word": 65,
+      "vocalized": "صَغِيرَهُ",
+      "reading": "صَغِيرَهُ",
+      "reason": "In apposition to «ذنبك», accusative."
+    },
+    {
+      "entry": 138,
+      "word": 66,
+      "vocalized": "وَكَبِيرَهُ",
+      "reading": "وَكَبِيرَهُ",
+      "reason": "In apposition to «ذنبك», accusative."
+    },
+    {
+      "entry": 138,
+      "word": 67,
+      "vocalized": "سِرَّهُ",
+      "reading": "سِرَّهُ",
+      "reason": "In apposition to «ذنبك», accusative."
+    },
+    {
+      "entry": 138,
+      "word": 69,
+      "vocalized": "عَشْرَ",
+      "reading": "عَشْرَ",
+      "reason": "Accusative, as Open-Hadith-Data; dorar.net's nominative («هي عشرُ خصال») is also correct."
+    },
+    {
+      "entry": 138,
+      "word": 81,
+      "vocalized": "وَسُورَةً",
+      "reading": "وَسُورَةً",
+      "reason": "Joined to the object «فاتحةَ الكتاب», accusative; dorar.net's genitive follows «بفاتحة» in its wording."
+    },
+    {
+      "entry": 138,
+      "word": 91,
+      "vocalized": "قُلْتَ",
+      "reading": "قُلْتَ",
+      "reason": "Addressed to «you»; one dorar.net typo."
+    },
+    {
+      "entry": 138,
+      "word": 164,
+      "vocalized": "يَوْمٍ",
+      "reading": "يَوْمٍ",
+      "reason": "Unchanged without the database's «مرة»."
+    },
+    {
+      "entry": 138,
+      "word": 165,
+      "vocalized": "فَافْعَلْ",
+      "reading": "فَافْعَلْ",
+      "reason": "Unchanged without the database's «مرة»."
+    },
+    {
+      "entry": 138,
+      "word": 193,
+      "vocalized": "مَرَّةً",
+      "reading": "مَرَّةً",
+      "reason": "Adverbial accusative; dorar.net writes «مرةَ» without tanween only at a line's end."
+    }
+  ]
+}

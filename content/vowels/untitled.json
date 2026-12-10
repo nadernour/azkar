@@ -1,0 +1,33 @@
+{
+  "chapter": "untitled",
+  "readings": [
+    {
+      "entry": 662,
+      "word": 35,
+      "vocalized": "ثُمَّ",
+      "reading": "ثُمَّ",
+      "reason": "The ending doesn't depend on the difference nearby (book «ما», database «∅»)."
+    },
+    {
+      "entry": 662,
+      "word": 37,
+      "vocalized": "شَاءَ",
+      "reading": "شَاءَ",
+      "reason": "The ending doesn't depend on the difference nearby (book «ما», database «∅»)."
+    },
+    {
+      "entry": 663,
+      "word": 31,
+      "vocalized": "يَقُولَنَّ",
+      "reading": "يَقُولَنَّ",
+      "reason": "Prohibition with the emphatic «ن», fatha before it; the other source's different reading is a typo."
+    },
+    {
+      "entry": 664,
+      "word": 1,
+      "vocalized": "مُحَمَّدُ",
+      "reading": "مُحَمَّدُ",
+      "reason": "The ending doesn't depend on the difference nearby (book «حدثنا», database «وَحَدَّثَنَا»)."
+    }
+  ]
+}

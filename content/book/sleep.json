@@ -166,9 +166,9 @@
           "printed": "واحمدا الله ثلاثا",
           "corrected": "واحمدا ثلاثا",
           "confidence": 0.66,
-          "status": "approved",
+          "status": "rejected",
           "decided_by": "owner",
-          "reason": "Owner's review 2026-10-23 (decided by Claude at the owner's request): The cited Bukhari 3113 reads «واحمدا ثلاثا وثلاثين»; the added «الله» occurs in no narration. The dhikr itself is unchanged. Earlier evidence: Extra: the printed wording occurs nowhere (with 3 word(s) of context); the alternative is attested 1 time(s) in the collections and 7 on dorar.net; the OCR confirms the page prints it."
+          "reason": "Owner's answer of 2026-12-10 to the review of the 12 changes to recited words: keep the book's words. Earlier: Owner's review 2026-10-23 (decided by Claude at the owner's request): The cited Bukhari 3113 reads «واحمدا ثلاثا وثلاثين»; the added «الله» occurs in no narration. The dhikr itself is unchanged. Earlier evidence: Extra: the printed wording occurs nowhere (with 3 word(s) of context); the alternative is attested 1 time(s) in the collections and 7 on dorar.net; the OCR confirms the page prints it."
         }
       ],
       "transcriber_notes": [

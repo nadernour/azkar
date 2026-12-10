@@ -1,0 +1,355 @@
+{
+  "chapter": "morning-evening",
+  "readings": [
+    {
+      "entry": 141,
+      "word": 34,
+      "vocalized": "وَظُلْمَةٍ",
+      "reading": "وَظُلْمَةٍ",
+      "reason": "One dorar.net narration writes a stray tanween; the others and Open-Hadith-Data agree."
+    },
+    {
+      "entry": 141,
+      "word": 83,
+      "vocalized": "وَالْمُعَوِّذَتَيْنِ",
+      "reading": "وَالْمُعَوِّذَتَيْنِ",
+      "reason": "Object of «قل», dual accusative; dorar.net's one different spelling («المَعُوذتين», fatha on the mim) is a typo."
+    },
+    {
+      "entry": 141,
+      "word": 89,
+      "vocalized": "تَكْفِيكَ",
+      "reading": "تَكْفِيكَ",
+      "reason": "Same vowels; dorar.net only leaves marks out."
+    },
+    {
+      "entry": 141,
+      "word": 92,
+      "vocalized": "شَيْءٍ",
+      "reading": "شَيْءٍ",
+      "reason": "Genitive after «كل»; the difference nearby is punctuation."
+    },
+    {
+      "entry": 142,
+      "word": 12,
+      "vocalized": "بُرَيْدَةَ",
+      "reading": "بُرَيْدَةَ",
+      "reason": "«بريدة» is a diptote: fatha in the genitive."
+    },
+    {
+      "entry": 142,
+      "word": 14,
+      "vocalized": "بُشَيْرِ",
+      "reading": "بُشَيْرُ",
+      "reason": "The book has «حدثني» where the database has «عن»: the narrator is the subject, nominative (as Open-Hadith-Data writes it)."
+    },
+    {
+      "entry": 142,
+      "word": 15,
+      "vocalized": "بْنِ",
+      "reading": "بْنُ",
+      "reason": "In apposition to the subject «بشير», nominative (Open-Hadith-Data)."
+    },
+    {
+      "entry": 142,
+      "word": 17,
+      "vocalized": "الْعَدَوِيِّ",
+      "reading": "الْعَدَوِيُّ",
+      "reason": "Adjective of the subject «بشير», nominative (Open-Hadith-Data)."
+    },
+    {
+      "entry": 142,
+      "word": 34,
+      "vocalized": "أَنْ",
+      "reading": "أَنْ",
+      "reason": "«أن» is unchanged by the book's «يقول»."
+    },
+    {
+      "entry": 142,
+      "word": 35,
+      "vocalized": "يقول",
+      "reading": "يَقُولَ",
+      "reason": "The owner kept the book's «يقول» (2026-12-10), which had no vowels: subjunctive after «أن», as the database's «تَقُولَ»."
+    },
+    {
+      "entry": 142,
+      "word": 37,
+      "vocalized": "اللَّهُمَّ",
+      "reading": "اللَّهُمَّ",
+      "reason": "Unchanged by the book's «يقول»."
+    },
+    {
+      "entry": 142,
+      "word": 57,
+      "vocalized": "بِكَ",
+      "reading": "بِكَ",
+      "reason": "dorar.net's «بِكُ» is a typo; all other texts agree."
+    },
+    {
+      "entry": 142,
+      "word": 107,
+      "vocalized": "مُوقِنٌ",
+      "reading": "مُوقِنٌ",
+      "reason": "Predicate of «وهو», nominative; dorar.net's one different spelling is a typo."
+    },
+    {
+      "entry": 144,
+      "word": 41,
+      "vocalized": "كَلِّ",
+      "reading": "كُلِّ",
+      "reason": "«كَلِّ» is a slip: «كُلّ» takes a damma (Open-Hadith-Data and dorar.net)."
+    },
+    {
+      "entry": 144,
+      "word": 63,
+      "vocalized": "فَيَضُرَّهُ",
+      "reading": "فَيَضُرَّهُ",
+      "reason": "Subjunctive after the «فاء» that answers a negation («ما من عبد … فيضرَّه»); Open-Hadith-Data agrees."
+    },
+    {
+      "entry": 144,
+      "word": 64,
+      "vocalized": "شَيْءٌ",
+      "reading": "شَيْءٌ",
+      "reason": "Subject of «يضره», nominative."
+    },
+    {
+      "entry": 146,
+      "word": 51,
+      "vocalized": "وَحْدَهُ",
+      "reading": "وَحْدَهُ",
+      "reason": "dorar.net's stray tanween is a typo; all other texts agree."
+    },
+    {
+      "entry": 146,
+      "word": 112,
+      "vocalized": "الْقَبْرِ",
+      "reading": "الْقَبْرِ",
+      "reason": "Genitive after «في»."
+    },
+    {
+      "entry": 147,
+      "word": 3,
+      "vocalized": "غَيْلاَنَ",
+      "reading": "غَيْلاَنَ",
+      "reason": "«غيلان» is a diptote: fatha in the genitive."
+    },
+    {
+      "entry": 147,
+      "word": 5,
+      "vocalized": "أَبُو",
+      "reading": "أَبُو",
+      "reason": "Subject of the book's «أخبرنا» as of the database's «حدثنا»: nominative."
+    },
+    {
+      "entry": 147,
+      "word": 25,
+      "vocalized": "هُرَيْرَةَ",
+      "reading": "هُرَيْرَةَ",
+      "reason": "The difference is the database's «رضى الله عنه», which doesn't change the name's case."
+    },
+    {
+      "entry": 147,
+      "word": 26,
+      "vocalized": "قَالَ",
+      "reading": "قَالَ",
+      "reason": "Unchanged by the database's «رضى الله عنه»."
+    },
+    {
+      "entry": 147,
+      "word": 86,
+      "vocalized": "مَضْجَعَكَ",
+      "reading": "مَضْجَعَكَ",
+      "reason": "Object of «أخذت»."
+    },
+    {
+      "entry": 147,
+      "word": 89,
+      "vocalized": "هَذَا",
+      "reading": "هَذَا",
+      "reason": "Subject; the database's «قال أبو عيسى» before it doesn't change it."
+    },
+    {
+      "entry": 149,
+      "word": 88,
+      "vocalized": "بَيْنِ",
+      "reading": "بَيْنِ",
+      "reason": "Genitive after «من» («من بينِ يديَّ»); the database, Open-Hadith-Data and Hisn al-Muslim agree."
+    },
+    {
+      "entry": 149,
+      "word": 103,
+      "vocalized": "تَحْتِي",
+      "reading": "تَحْتِي",
+      "reason": "Genitive after «من»."
+    },
+    {
+      "entry": 150,
+      "word": 39,
+      "vocalized": "وَحْدَهُ",
+      "reading": "وَحْدَهُ",
+      "reason": "dorar.net's stray tanween is a typo."
+    },
+    {
+      "entry": 150,
+      "word": 68,
+      "vocalized": "عَشْرَ",
+      "reading": "عَشْرَ",
+      "reason": "Object of the active «حطَّ الله», accusative."
+    },
+    {
+      "entry": 150,
+      "word": 73,
+      "vocalized": "عَشْرَ",
+      "reading": "عَشْرَ",
+      "reason": "Object of «رفعه الله», accusative."
+    },
+    {
+      "entry": 150,
+      "word": 91,
+      "vocalized": "يَقْهَرُهُنَّ",
+      "reading": "يَقْهَرُهُنَّ",
+      "reason": "«قَهَرَ يَقْهَرُ»: fatha on the ha."
+    },
+    {
+      "entry": 151,
+      "word": 54,
+      "vocalized": "قَدِيرٌ",
+      "reading": "قَدِيرٌ",
+      "reason": "Predicate, nominative."
+    },
+    {
+      "entry": 151,
+      "word": 57,
+      "vocalized": "عِدْلُ",
+      "reading": "عِدْلُ",
+      "reason": "Subject of «كان» (Open-Hadith-Data's «عِدْلَ» makes it the predicate; both are grammatical, and «عِدْل» or «عَدْل» are both said)."
+    },
+    {
+      "entry": 151,
+      "word": 64,
+      "vocalized": "عَشْرُ",
+      "reading": "عَشْرُ",
+      "reason": "Subject of the passive «كُتِب», nominative."
+    },
+    {
+      "entry": 151,
+      "word": 66,
+      "vocalized": "وَحُطَّ",
+      "reading": "وَحُطَّ",
+      "reason": "Passive «حُطَّ», as Open-Hadith-Data writes it."
+    },
+    {
+      "entry": 151,
+      "word": 68,
+      "vocalized": "عَشْرُ",
+      "reading": "عَشْرُ",
+      "reason": "Subject of the passive «حُطَّ», nominative."
+    },
+    {
+      "entry": 151,
+      "word": 71,
+      "vocalized": "وَرُفِعَ",
+      "reading": "وَرُفِعَ",
+      "reason": "Passive «رُفِع», as Open-Hadith-Data writes it."
+    },
+    {
+      "entry": 151,
+      "word": 73,
+      "vocalized": "عَشْرُ",
+      "reading": "عَشْرُ",
+      "reason": "Subject of the passive «رُفِع», nominative."
+    },
+    {
+      "entry": 151,
+      "word": 91,
+      "vocalized": "يُصْبِحَ",
+      "reading": "يُصْبِحَ",
+      "reason": "Subjunctive after «حتى»."
+    },
+    {
+      "entry": 152,
+      "word": 54,
+      "vocalized": "فَقَالَ",
+      "reading": "فَقَالَ",
+      "reason": "Unchanged by the book's «مازلت» further on."
+    },
+    {
+      "entry": 152,
+      "word": 58,
+      "vocalized": "عَلَى",
+      "reading": "عَلَى",
+      "reason": "Unchanged by the book's joined «مازلت»."
+    },
+    {
+      "entry": 152,
+      "word": 85,
+      "vocalized": "الْيَوْمِ",
+      "reading": "الْيَوْمِ",
+      "reason": "Genitive after «منذ» used as a preposition; Open-Hadith-Data agrees."
+    },
+    {
+      "entry": 152,
+      "word": 95,
+      "vocalized": "وَزِنَةَ",
+      "reading": "وَزِنَةَ",
+      "reason": "Accusative like «عددَ» before it; Open-Hadith-Data and Hisn al-Muslim agree."
+    },
+    {
+      "entry": 152,
+      "word": 98,
+      "vocalized": "كَلِمَاتِهِ",
+      "reading": "كَلِمَاتِهِ",
+      "reason": "Genitive, governed by «مداد»."
+    },
+    {
+      "entry": 153,
+      "word": 1,
+      "vocalized": "هَارُونُ",
+      "reading": "هَارُونُ",
+      "reason": "Subject of the book's «حدثنا» as of the database's «وحدثنا»."
+    },
+    {
+      "entry": 153,
+      "word": 55,
+      "vocalized": "بِنْتِ",
+      "reading": "بِنْتِ",
+      "reason": "Genitive, in apposition to «خولة» after «عن»."
+    },
+    {
+      "entry": 153,
+      "word": 87,
+      "vocalized": "مِنْهُ",
+      "reading": "مِنْهُ",
+      "reason": "Genitive after «من»."
+    },
+    {
+      "entry": 153,
+      "word": 90,
+      "vocalized": "وَقَالَ",
+      "reading": "وَقَالَ",
+      "reason": "Unchanged by the database's other wording after it."
+    },
+    {
+      "entry": 153,
+      "word": 92,
+      "vocalized": "بْنُ",
+      "reading": "بْنُ",
+      "reason": "In apposition to the subject «يعقوب», nominative."
+    },
+    {
+      "entry": 153,
+      "word": 138,
+      "vocalized": "تَضُرُّكَ",
+      "reading": "تَضُرُّكَ",
+      "reason": "After «لم», a doubled verb may take the damma that follows its middle letter («لم تضرُّك»), as hadith-api writes it here and in «لم يضرُّه» above; dorar.net's fatha is the other correct form."
+    },
+    {
+      "entry": 154,
+      "word": 32,
+      "vocalized": "تِسْعَةً",
+      "reading": "تِسْعَةً",
+      "reason": "Object of «بايع», accusative."
+    }
+  ]
+}

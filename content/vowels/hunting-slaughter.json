@@ -1,0 +1,159 @@
+{
+  "chapter": "hunting-slaughter",
+  "readings": [
+    {
+      "entry": 583,
+      "word": 14,
+      "vocalized": "بْنِ",
+      "reading": "بْنِ",
+      "reason": "The ending doesn't depend on the difference nearby (book «رفاعة», database «رَافِعٍ،»)."
+    },
+    {
+      "entry": 583,
+      "word": 16,
+      "vocalized": "**عَنْ",
+      "reading": "**عَنْ",
+      "reason": "The ending doesn't depend on the difference nearby (book «رفاعة», database «رَافِعٍ،»)."
+    },
+    {
+      "entry": 583,
+      "word": 44,
+      "vocalized": "فَمُدَى",
+      "reading": "فَمُدَى",
+      "reason": "the other source's different reading is a typo."
+    },
+    {
+      "entry": 583,
+      "word": 62,
+      "vocalized": "غَلَبَكُمْ",
+      "reading": "غَلَبَكُمْ",
+      "reason": "the other source's different reading is a typo."
+    },
+    {
+      "entry": 583,
+      "word": 64,
+      "vocalized": "فَاصْنَعُوا",
+      "reading": "فَاصْنَعُوا",
+      "reason": "The ending doesn't depend on the difference nearby (book «به», database «∅»)."
+    },
+    {
+      "entry": 583,
+      "word": 66,
+      "vocalized": "هَكَذَا",
+      "reading": "هَكَذَا",
+      "reason": "The ending doesn't depend on the difference nearby (book «به», database «∅»)."
+    },
+    {
+      "entry": 584,
+      "word": 1,
+      "vocalized": "قُتَيْبَةُ",
+      "reading": "قُتَيْبَةُ",
+      "reason": "The ending doesn't depend on the difference nearby (book «قال», database «∅»)."
+    },
+    {
+      "entry": 584,
+      "word": 4,
+      "vocalized": "حَدَّثَنَا",
+      "reading": "حَدَّثَنَا",
+      "reason": "Unchanged by the book's «قال»."
+    },
+    {
+      "entry": 584,
+      "word": 23,
+      "vocalized": "أُضْحِيَّةً",
+      "reading": "أُضْحِيَّةً",
+      "reason": "«أُضحيّة» and «أُضحِية»: Both readings are known; the database's stays."
+    },
+    {
+      "entry": 584,
+      "word": 39,
+      "vocalized": "قَدْ",
+      "reading": "قَدْ",
+      "reason": "The ending doesn't depend on the difference nearby (book «∅», database «أَنَّهُمْ»)."
+    },
+    {
+      "entry": 586,
+      "word": 16,
+      "vocalized": "اللَّهِ",
+      "reading": "اللَّهِ",
+      "reason": "the other source's different reading is a typo."
+    },
+    {
+      "entry": 587,
+      "word": 1,
+      "vocalized": "أَحْمَدُ",
+      "reading": "أَحْمَدُ",
+      "reason": "The ending doesn't depend on the difference nearby (book «حدثنا», database «حَدَّثَنِي»)."
+    },
+    {
+      "entry": 587,
+      "word": 39,
+      "vocalized": "لاَ",
+      "reading": "لاَ",
+      "reason": "the other source's different reading is a typo."
+    },
+    {
+      "entry": 588,
+      "word": 4,
+      "vocalized": "حَيْوَةَ",
+      "reading": "حَيْوَةَ",
+      "reason": "The ending doesn't depend on the difference nearby (book «بن شريح», database «∅»)."
+    },
+    {
+      "entry": 588,
+      "word": 7,
+      "vocalized": "وَحَدَّثَنِي",
+      "reading": "وَحَدَّثَنِي",
+      "reason": "The ending doesn't depend on the difference nearby (book «بن شريح», database «∅»)."
+    },
+    {
+      "entry": 588,
+      "word": 59,
+      "vocalized": "قَوْمٍ",
+      "reading": "قَوْمٍ",
+      "reason": "the other source's different reading is a typo."
+    },
+    {
+      "entry": 588,
+      "word": 60,
+      "vocalized": "أَهْلِ",
+      "reading": "أَهْلِ",
+      "reason": "The ending doesn't depend on the difference nearby (book «كتاب», database «الْكِتَابِ،»)."
+    },
+    {
+      "entry": 588,
+      "word": 62,
+      "vocalized": "نَأْكُلُ",
+      "reading": "نَأْكُلُ",
+      "reason": "The ending doesn't depend on the difference nearby (book «كتاب», database «الْكِتَابِ،»)."
+    },
+    {
+      "entry": 588,
+      "word": 92,
+      "vocalized": "أَهْلِ",
+      "reading": "أَهْلِ",
+      "reason": "The ending doesn't depend on the difference nearby (book «كتاب», database «الْكِتَابِ،»)."
+    },
+    {
+      "entry": 588,
+      "word": 94,
+      "vocalized": "تَأْكُلُ",
+      "reading": "تَأْكُلُ",
+      "reason": "The ending doesn't depend on the difference nearby (book «كتاب», database «الْكِتَابِ،»)."
+    },
+    {
+      "entry": 589,
+      "word": 18,
+      "vocalized": "بْنَ",
+      "reading": "بْنَ",
+      "reason": "Adjective of «عديّ» (object), accusative."
+    },
+    {
+      "entry": 589,
+      "word": 106,
+      "vocalized": "عَلَى",
+      "reading": "عَلَى",
+      "reason": "Unchanged by the difference nearby."
+    }
+  ]
+}

@@ -500,5 +500,45 @@
     "evidence": "Order: the printed wording occurs nowhere (with 3 word(s) of context); the alternative is attested 4 time(s) in the collections and 8 on dorar.net; the OCR confirms the page prints it; in the hadith text the wording of the cited source (muslim 384) is used.",
     "printed": "بها عليه",
     "corrected": "عليه بها"
+  },
+  {
+    "entry": 48,
+    "kind": "missing",
+    "tokens": [
+      81,
+      81
+    ],
+    "printed_words": [],
+    "alternative_words": [
+      "هو"
+    ],
+    "alternative_tokens": [
+      "هو"
+    ],
+    "left": [
+      "ان",
+      "اكون",
+      "انا"
+    ],
+    "right": [
+      "فمن",
+      "سال",
+      "لي"
+    ],
+    "cited_wins": true,
+    "nonword": false,
+    "evidence_counts": {
+      "printed_in_collections": 0,
+      "context_words": 3,
+      "alternative_in_collections": 3,
+      "printed_on_dorar": 0,
+      "alternative_on_dorar": 12,
+      "ocr_confirms_printed": false
+    },
+    "decision": "owner-decided",
+    "confidence": 0.9,
+    "evidence": "Missing: the printed wording occurs nowhere (with 3 word(s) of context); the alternative is attested 3 time(s) in the collections and 12 on dorar.net; in the hadith text the wording of the cited source (muslim 384) is used.",
+    "printed": "أنا ،",
+    "corrected": "أنا هو ،"
   }
 ]

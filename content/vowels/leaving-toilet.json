@@ -1,0 +1,19 @@
+{
+  "chapter": "leaving-toilet",
+  "readings": [
+    {
+      "entry": 28,
+      "word": 22,
+      "vocalized": "مِنَ",
+      "reading": "مِنَ",
+      "reason": "The helping fatha of «من» before the article («مِنَ الخلاء»); unchanged by the difference."
+    },
+    {
+      "entry": 28,
+      "word": 24,
+      "vocalized": "قَالَ",
+      "reading": "قَالَ",
+      "reason": "The ending doesn't depend on the difference nearby (book «الخلاء», database «الْغَائِطِ»)."
+    }
+  ]
+}

@@ -16,11 +16,21 @@ the matched database hadith (footnotes are not checked):
               differs too).
   order       my word has no OCR word at its place, but the OCR has it one or
               two words away: words may be swapped.
+  low-conf    OCR reads a different real word (one found in the hadith
+              collections or the Quran) at low confidence, where no database
+              word stands behind mine: the Sheikh's own text, headings,
+              gradings, and words of the hadith text the matched hadith
+              doesn't have (every word, when the entry is unmatched). Quran
+              passages are left to tools/quran_check.py, and numbers to the
+              eye, since the OCR misreads Arabic-Indic digits.
 
 "memory" and "ocr-only" are listed only when the OCR is confident (OCR misreads
 are common at low confidence; the real errors in the pilot were all read at 81+).
+Below that a difference is "ocr-noise" where the database agrees with my word,
+and "low-conf" where nothing else checks it: al-An'am 121 on p. 363 had been
+transcribed «أطعمتموهم», and the OCR read the printed «أطعتموهم» at 58%.
 
-The last three must be checked on a zoomed scan. --crops saves a zoomed image
+All but "confirmed" and "ocr-noise" must be checked on a zoomed scan. --crops saves a zoomed image
 of each one's line to .cache/ocr/flags/<chapter>/. Results go to
 .cache/reports/<chapter>-ocr.json.
 """
@@ -34,12 +44,17 @@ import pymupdf
 
 from arabic import normalize_word
 from book import BOOK_DIR, load_chapter
+from corpus import CACHE as CORPUS_CACHE, Corpus
 from ocr import DPI, PDF, main_words
+from quran_check import verses
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SALUTATION = "ﷺ"
 CONFIDENT = 80  # Tesseract word confidence above which an OCR difference is listed
 WINDOW = 2      # how far to look for a swapped word
+KNOWN = 3       # times a word must occur in the hadith collections to count as a real word
+SIMILAR = 0.5   # how alike my word and a low-confidence OCR word must be to be a likely misreading
+DIGITS = set("٠١٢٣٤٥٦٧٨٩")
 
 
 def my_tokens(book: dict) -> list[dict]:
@@ -63,11 +78,21 @@ def my_tokens(book: dict) -> list[dict]:
             fields.insert(0, ("heading", item["heading"]))
             heading = item["heading"]
         for field, value in fields:
+            quran = False
             for i, tok in enumerate(value.split()):
+                quran = quran or "﴿" in tok
                 n = normalize_word(tok)
                 if n and tok != SALUTATION:
-                    out.append({"entry": number, "field": field, "index": i, "text": tok, "norm": n})
+                    out.append({"entry": number, "field": field, "index": i, "text": tok, "norm": n, "quran": quran})
+                quran = quran and "﴾" not in tok
     return out
+
+
+def real_words() -> set[str]:
+    """Normalized words of the hadith collections (seen at least KNOWN times) and of the Quran."""
+    path = CORPUS_CACHE / "freq.json"
+    freqs = json.loads(path.read_text(encoding="utf-8")) if path.exists() else Corpus().freqs
+    return {w for w, n in freqs.items() if n >= KNOWN} | {normalize_word(w) for _, _, t in verses() for w in t.split()}
 
 
 def db_words(book: dict, matches: dict) -> dict:
@@ -113,7 +138,14 @@ def align(mine: list[dict], ocr: list[dict]) -> None:
             t["ocr"], t["swapped"] = ocr[near[0]], True
 
 
-def classify(t: dict, db: str | None) -> str:
+def likely_misreading(t: dict, real: set[str]) -> bool:
+    """A low-confidence OCR word worth a look: a real word, like mine, outside Quran passages and numbers."""
+    o = t["ocr"]["norm"]
+    return (not t["quran"] and not DIGITS & set(t["text"]) and o in real
+            and difflib.SequenceMatcher(None, t["norm"], o).ratio() >= SIMILAR)
+
+
+def classify(t: dict, db: str | None, real: set[str]) -> str:
     o = t.get("ocr")
     if o is None:
         return "no-ocr"
@@ -124,7 +156,7 @@ def classify(t: dict, db: str | None) -> str:
     if db is not None and db == o["norm"]:
         return "mine"
     if o["conf"] < CONFIDENT:
-        return "ocr-noise"
+        return "low-conf" if db is None and likely_misreading(t, real) else "ocr-noise"
     if db is not None and db == t["norm"]:
         return "memory"
     return "ocr-only"
@@ -183,17 +215,18 @@ def main() -> None:
     mine = my_tokens(book)
     align(mine, ocr)
     db = db_words(book, matches)
+    real = real_words()
     flagged, counts = [], {}
     for t in mine:
-        kind = classify(t, db.get((t["entry"], t["index"])) if t["field"] == "text" else None)
+        kind = classify(t, db.get((t["entry"], t["index"])) if t["field"] == "text" else None, real)
         counts[kind] = counts.get(kind, 0) + 1
-        if kind in ("memory", "mine", "ocr-only", "order"):
+        if kind in ("memory", "mine", "ocr-only", "order", "low-conf"):
             flagged.append({"kind": kind, "entry": t["entry"], "field": t["field"], "index": t["index"],
                             "mine": t["text"], "ocr": t["ocr"]["text"], "ocr_conf": t["ocr"]["conf"],
                             "database": db.get((t["entry"], t["index"])) if t["field"] == "text" else None, "page": t["ocr"]["page"],
                             "_t": t})
 
-    order = {"memory": 0, "mine": 1, "order": 2, "ocr-only": 3}
+    order = {"memory": 0, "mine": 1, "order": 2, "ocr-only": 3, "low-conf": 4}
     flagged.sort(key=lambda f: (order[f["kind"]], f["entry"], f["index"]))
     if args.crops:
         out_dir = ROOT / ".cache" / "ocr" / "flags" / args.name

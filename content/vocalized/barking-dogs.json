@@ -9,8 +9,15 @@
       "counts": {
         "database": 39,
         "near_difference": 3,
+        "no_match": 2,
         "none": 2,
-        "no_match": 2
+        "read_kept": 3,
+        "readings": 1
+      },
+      "compared": {
+        "open-hadith-data": 37,
+        "hisn-al-muslim": 7,
+        "dorar": 8
       },
       "words": [
         {
@@ -181,7 +188,8 @@
         {
           "text": "نُبَاحَ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "الكلب",
@@ -191,7 +199,8 @@
         {
           "text": "وَنَهِيقَ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "الحمار",
@@ -201,7 +210,17 @@
         {
           "text": "بِاللَّيْلِ",
           "tashkeel": "database",
-          "flag": "near_difference"
+          "flag": "near_difference",
+          "readings": {
+            "dorar": {
+              "بًالليل": 1,
+              "same": 1
+            },
+            "open-hadith-data": {
+              "same": 1
+            }
+          },
+          "read": "kept"
         },
         {
           "text": "فَتَعَوَّذُوا",
@@ -257,6 +276,10 @@
       "text": "حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ عَنْ صَالِحِ بْنِ كَيْسَانَ عَنْ عُبَيْدِ اللَّهِ ابْنِ عَبْدِ اللَّهِ بْنِ عُتْبَةَ **عَنْ زَيْدِ بْنِ خَالِدٍ قَالَ : قَالَ رَسُولُ اللَّهِ ﷺ : « لاَ تَسُبُّوا الدِّيكَ فَإِنَّهُ يُوقِظُ لِلصَّلاَةِ » .**",
       "counts": {
         "database": 35
+      },
+      "compared": {
+        "open-hadith-data": 34,
+        "dorar": 5
       },
       "words": [
         {

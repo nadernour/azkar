@@ -365,9 +365,9 @@
           "printed": "أنا ،",
           "corrected": "أنا هو ،",
           "confidence": 0.68,
-          "status": "approved",
+          "status": "rejected",
           "decided_by": "owner",
-          "reason": "Missing: the printed wording occurs nowhere (with 3 word(s) of context); the alternative is attested 3 time(s) in the collections and 12 on dorar.net. Approved by the owner on 2026-10-09."
+          "reason": "Owner's answer of 2026-12-10 to the review of the 12 changes to recited words: keep the book's words. Earlier: Missing: the printed wording occurs nowhere (with 3 word(s) of context); the alternative is attested 3 time(s) in the collections and 12 on dorar.net. Approved by the owner on 2026-10-09."
         },
         {
           "id": 14,
