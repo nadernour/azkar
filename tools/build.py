@@ -1,0 +1,241 @@
+"""Build the app's content from the checked chapter files (step 7, first part).
+
+Usage: python tools/build.py
+
+Writes two files, made fresh on every run:
+
+    content/app/entries.json      one record per numbered entry (693), in the book's page order
+    content/app/author_text.json  the Sheikh's own text (preface, verses, notes, essays …), in book order
+
+Everything comes from content/book (the source of truth, with its approved
+corrections applied), content/vocalized (the tashkeel, with the vowel readings
+applied) and content/matches (the matched hadith). Nothing in content/book changes.
+
+An entry's text is split by the book's type: the regular type before the bold
+is the chain of narrators, the bold is the hadith, and regular type after it
+(further chains, a narrator's remark) is "after". Entries whose type mixes
+more than that (a second narration, the Sheikh's remarks between bold parts,
+a chain printed in bold) keep their regular and bold parts in order and are
+marked "needs_split": they are separated by reading them, in the next part of
+step 7.
+
+Status: "accepted" for every grading the Sheikh gives as sahih or hasan (with
+«لغيره», «لشواهده» …), "weak" for «ضعيف», "none" when no grading is printed.
+The grading itself is kept as printed.
+
+Reference: the matched collection and standard hadith number, only for a firm
+match ("matched") in hadith-api with a standard number (match.py links only
+those). Open-Hadith-Data's numbers (Musnad Ahmad, al-Darimi and the gaps of
+hadith-api) follow its own numbering, and weak matches are uncertain, so those
+entries show the book's citation alone.
+
+The build stops, writing nothing, when:
+- an approved correction's printed words don't occur exactly once in its field,
+  or it corrects a field the build doesn't output
+- a vocalized text no longer matches the corrected book text without its
+  tashkeel (rerun tools/vocalize.py), or an entry has no vocalized text or match
+- a word still waits for its vowels to be read (tools/vowel_list.py)
+- an entry number is missing or repeated, or a grading is unknown
+"""
+
+import csv
+import json
+import pathlib
+import re
+import sys
+from collections import Counter
+
+from book import corrected
+from vowel_list import bold_flags, to_read
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+BOOK = ROOT / "content" / "book"
+VOCALIZED = ROOT / "content" / "vocalized"
+MATCHES = ROOT / "content" / "matches"
+OUT = ROOT / "content" / "app"
+
+TASHKEEL = re.compile("[ؐ-ًؚ-ٰٟـ]")
+LETTERS = re.compile("[ء-ي]")
+ENTRY_FIELDS = {"text", "heading", "grading", "takhrij", "footnotes"}
+AUTHOR_FIELDS = {"text", "heading", "footnotes"}
+
+
+class BuildError(Exception):
+    pass
+
+
+def plain(text: str) -> str:
+    """The text without tashkeel, its spacing made single (the vocalized text
+    joins entry 6's one paragraph break)."""
+    return " ".join(TASHKEEL.sub("", text).split())
+
+
+def search_copy(text: str) -> str:
+    """No tashkeel or punctuation; أ إ آ ٱ → ا, ة → ه, ى → ي."""
+    t = plain(text)
+    t = re.sub("[أإآٱ]", "ا", t).replace("ة", "ه").replace("ى", "ي")
+    t = re.sub("[^ء-ي٠-٩0-9]+", " ", t)
+    return " ".join(t.split())
+
+
+def runs(text: str) -> list[list]:
+    """[bold, text] runs of the text, split at the «**» marks. Neighbouring runs
+    of the same type are joined, and punctuation alone joins the run before it."""
+    out: list[list] = []
+    for i, piece in enumerate(text.split("**")):
+        piece = " ".join(piece.split())
+        if not piece:
+            continue
+        bold = i % 2 == 1
+        if out and (out[-1][0] == bold or not LETTERS.search(piece)):
+            out[-1][1] += " " + piece
+        else:
+            out.append([bold, piece])
+    return out
+
+
+def parts(text: str) -> tuple[list[dict], bool]:
+    """The entry's parts and whether it still needs to be split by reading."""
+    r = runs(text)
+    layout = "".join("B" if bold else "R" for bold, _ in r)
+    if layout in ("RB", "RBR"):
+        kinds = ["chain", "hadith", "after"]
+        return [{"kind": kinds[i], "text": t} for i, (_, t) in enumerate(r)], False
+    return [{"kind": "bold" if bold else "regular", "text": t} for bold, t in r], True
+
+
+def status(grading: str | None) -> str:
+    if not grading:
+        return "none"
+    if grading == "ضعيف":
+        return "weak"
+    # «لغيره» alone is printed so in entry 516 (kept as printed): sahih or hasan
+    # «لغيره», accepted either way.
+    if grading.startswith(("صحيح", "حسن")) or grading == "لغيره":
+        return "accepted"
+    raise BuildError(f"unknown grading «{grading}»")
+
+
+def reference(result: dict) -> dict | None:
+    m = result.get("match")
+    if result["status"] != "matched" or not m or m["source"] != "hadith-api" or not m.get("url"):
+        return None
+    return {"collection": m["collection"], "number": m["number"].split(".")[0], "url": m["url"]}
+
+
+def check_corrections(item: dict, fields: set[str], where: str) -> None:
+    for c in item.get("corrections") or []:
+        if c["status"] == "approved" and c["field"].split(".")[0] not in fields:
+            raise BuildError(f"{where}: correction {c['id']} is to «{c['field']}», which the build doesn't output")
+
+
+def later(item: dict) -> dict:
+    notes = item.get("footnotes") or []
+    return {
+        "takhrij": corrected(item, "takhrij") if item.get("takhrij") else None,
+        "footnotes": [corrected(item, f"footnotes.{i}") for i in range(len(notes))],
+    }
+
+
+def build_entry(e: dict, v: dict, m: dict, slug: str, title: str) -> dict:
+    where = f"{slug} entry {e['number']}"
+    check_corrections(e, ENTRY_FIELDS, where)
+    text = corrected(e, "text")
+    # vocalize.py writes a final «ى» that takes a vowel as «ي» («علي», «نودي»).
+    if plain(v["text"]).replace("ى", "ي") != plain(text).replace("ى", "ي"):
+        raise BuildError(f"{where}: the vocalized text differs from the book's corrected text; "
+                         f"run tools/vocalize.py {slug}")
+    unread = [w["text"] for w in v["words"] if to_read(w)]
+    if unread:
+        raise BuildError(f"{where}: {len(unread)} word(s) wait for their vowels to be read "
+                         f"(tools/vowel_list.py {slug} --entry {e['number']})")
+    p, needs_split = parts(v["text"])
+    bold = [x["text"] for x in p if x["kind"] in ("hadith", "bold")]
+    grading = corrected(e, "grading") if e.get("grading") else None
+    return {
+        "number": e["number"],
+        "item": e.get("label"),
+        "chapter": slug,
+        "chapter_title": title,
+        "book_page": e["book_page"],
+        "heading": corrected(e, "heading") if e.get("heading") else None,
+        "parts": p,
+        "needs_split": needs_split,
+        "grading": grading,
+        "status": status(grading),
+        "citation": e["citation"],
+        "reference": reference(m),
+        "search": search_copy(" ".join(bold) if bold else text),
+        "later": later(e),
+    }
+
+
+def build_author(a: dict, slug: str, title: str) -> dict:
+    where = f"{slug} author text p.{a['book_page']}"
+    check_corrections(a, AUTHOR_FIELDS, where)
+    a = {**a, "number": where}  # corrected() names the item in its errors
+    return {
+        "chapter": slug,
+        "chapter_title": title,
+        "book_page": a["book_page"],
+        "after_entry": a.get("after_entry"),
+        "heading": corrected(a, "heading") if a.get("heading") else None,
+        "kind": a["kind"],
+        "text": corrected(a, "text") if a.get("text") else "",
+        "later": {"footnotes": [corrected(a, f"footnotes.{i}") for i in range(len(a.get("footnotes") or []))]},
+    }
+
+
+def build() -> tuple[list[dict], list[dict], Counter]:
+    units = list(csv.DictReader((BOOK / "chapters.tsv").open(encoding="utf-8"), delimiter="\t"))
+    units.sort(key=lambda u: int(u["from_page"]))
+    entries, authors, bare = [], [], Counter()
+    for u in units:
+        slug, title = u["slug"], u["title"]
+        book = json.loads((BOOK / f"{slug}.json").read_text(encoding="utf-8"))
+        voc = {x["number"]: x for x in json.loads((VOCALIZED / f"{slug}.json").read_text(encoding="utf-8"))["entries"]}
+        mat = {x["number"]: x for x in json.loads((MATCHES / f"{slug}.json").read_text(encoding="utf-8"))["results"]}
+        for e in book["entries"]:
+            if e["number"] not in voc or e["number"] not in mat:
+                raise BuildError(f"{slug} entry {e['number']}: no vocalized text or match; run tools/pipeline.py {slug}")
+            v = voc[e["number"]]
+            entries.append(build_entry(e, v, mat[e["number"]], slug, title))
+            for w, b in zip(v["words"], bold_flags(v["words"])):
+                if b and w["tashkeel"] in ("database", "book", "none"):
+                    bare[w["tashkeel"] == "none"] += 1
+        authors += [build_author(a, slug, title) for a in book.get("author_text") or []]
+    numbers = [e["number"] for e in entries]
+    if len(set(numbers)) != len(numbers) or set(numbers) != set(range(1, len(numbers) + 1)):
+        raise BuildError("entry numbers are missing or repeated")
+    return entries, authors, bare
+
+
+def write(path: pathlib.Path, data: list) -> None:
+    path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def main() -> None:
+    try:
+        entries, authors, bare = build()
+    except (BuildError, ValueError) as err:
+        sys.exit(f"build stopped: {err}")
+    OUT.mkdir(parents=True, exist_ok=True)
+    write(OUT / "entries.json", entries)
+    write(OUT / "author_text.json", authors)
+
+    statuses = Counter(e["status"] for e in entries)
+    split = sum(e["needs_split"] for e in entries)
+    refs = sum(e["reference"] is not None for e in entries)
+    print(f"{len(entries)} entries: {statuses['accepted']} accepted, {statuses['weak']} weak, "
+          f"{statuses['none']} with no grading")
+    print(f"  {len(entries) - split} split into chain and hadith; {split} need splitting by reading: "
+          + " ".join(str(e["number"]) for e in entries if e["needs_split"]))
+    print(f"  {refs} with a standard hadith number; {len(entries) - refs} with the book's citation alone")
+    print(f"  hadith words without tashkeel: {bare[True]} of {bare[True] + bare[False]}")
+    print(f"{len(authors)} passages of the Sheikh's own text: "
+          + ", ".join(f"{n} {k}" for k, n in Counter(a["kind"] for a in authors).most_common()))
+    print(f"Wrote {(OUT / 'entries.json').relative_to(ROOT)} and {(OUT / 'author_text.json').relative_to(ROOT)}")
+
+
+if __name__ == "__main__":
+    main()

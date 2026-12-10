@@ -50,10 +50,14 @@ def load_hadith_api() -> list[dict]:
             if not p:
                 continue
             # arabicnumber is the standard numbering (Fuad Abd al-Baqi for
-            # Muslim); sub-narrations look like "447.01".
-            number = str(h.get("arabicnumber", h["hadithnumber"])).removesuffix(".0")
+            # Muslim); sub-narrations look like "447.01". 344 narrations of
+            # Muslim have none, only hadith-api's own running number, which is
+            # not a standard one: they get no link, and tools/build.py shows
+            # no number for them.
+            standard = "arabicnumber" in h
+            number = str(h["arabicnumber"] if standard else h["hadithnumber"]).removesuffix(".0")
             url = None
-            if name in SUNNAH_LINKS:
+            if standard and name in SUNNAH_LINKS:
                 url = f"https://sunnah.com/{name}:{number.split('.')[0]}"
             rows.append({
                 "source": "hadith-api", "collection": name, "number": number,

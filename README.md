@@ -6,7 +6,7 @@ All content comes from the book **الصحيح المسند من أذكار ال
 
 ## Status
 
-The whole book is transcribed: 693 numbered entries in 41 chapters (pp. 5–439) plus the Sheikh's own text, each matched, cross-checked with OCR, vocalized and reviewed. The review of 2026-10-23 settled every open question (`.cache/reports/review-2026-10-23.html`), and a second review, finished on 2026-11-15, read every page again against the scans and judged every earlier decision (`.cache/reports/review-2026-11-15.html`). On 2026-11-17 the owner reviewed every decision on one page and confirmed them (one heading correction undone, six vowel readings fixed). A third review (2026-12-04) found one misread Quran word and three Quran misprints in the book, fixed with the owner's answers of 2026-12-09, and showed that the vowel marks taken from the databases have never been read. On 2026-12-10 the owner settled the last loose ends (five of the twelve changes to recited words undone, entry 194 kept with its restored ending, and entry 132's ending restored to match) and chose the sources for the vowel reading, which was finished the same day (2,045 words read, 71 database vowels fixed). Next is step 7, preparing the content for the app. No app code yet.
+The whole book is transcribed: 693 numbered entries in 41 chapters (pp. 5–439) plus the Sheikh's own text, each matched, cross-checked with OCR, vocalized and reviewed. The review of 2026-10-23 settled every open question (`.cache/reports/review-2026-10-23.html`), and a second review, finished on 2026-11-15, read every page again against the scans and judged every earlier decision (`.cache/reports/review-2026-11-15.html`). On 2026-11-17 the owner reviewed every decision on one page and confirmed them (one heading correction undone, six vowel readings fixed). A third review (2026-12-04) found one misread Quran word and three Quran misprints in the book, fixed with the owner's answers of 2026-12-09, and showed that the vowel marks taken from the databases have never been read. On 2026-12-10 the owner settled the last loose ends (five of the twelve changes to recited words undone, entry 194 kept with its restored ending, and entry 132's ending restored to match) and chose the sources for the vowel reading, which was finished the same day (2,045 words read, 71 database vowels fixed). Step 7, preparing the content for the app, started on 2026-12-10 with the build script (`tools/build.py`). No app code yet.
 
 ## Features
 
@@ -55,6 +55,13 @@ Each chapter goes through these steps:
 After all chapters are done:
 
 7. **Prepare for the app.** Pull out the exact words to say, repeat counts and virtues. Assign sections and tags. Mark entries that are supporting hadith (virtues, rulings) rather than azkar to recite. Points the build must handle, found in the reviews of 2026-10-23 and 2026-11-15:
+   - **The build script** (`tools/build.py`, 2026-12-10) gathers what the book and the checked data already say into `content/app/entries.json` (one record per entry, in page order) and `content/app/author_text.json` (the Sheikh's own text), with every approved correction applied. It changes nothing in `content/book/`, and stops if a correction no longer fits, a vocalized text is stale or a word still waits for its vowels. Rerun it after any change to the content. Its rules (the status, the hadith numbers and the chapter key agreed with the owner on 2026-12-10):
+     - The text is split by the book's type: the regular type before the bold is the chain, the bold is the hadith, regular type after it is `after` (further chains, a narrator's remark). The 42 entries whose type mixes more than that are marked `needs_split` and are separated by reading them.
+     - `status` is `accepted` for every sahih or hasan grading (with «لغيره», «لشواهده» …; entry 516's «لغيره» alone too), `weak` for «ضعيف», `none` when no grading is printed. The grading itself stays as printed.
+     - A standard hadith number is given only for a firm match in hadith-api (576 entries). Open-Hadith-Data numbers its hadith its own way (Musnad Ahmad, al-Darimi, hadith-api's gaps), weak matches are uncertain, and 344 narrations of Muslim in hadith-api have only its running number (entries 6, 153, 344, 346, 523), so those entries show the book's citation alone.
+     - The chapter key (e.g. `morning-evening`) is internal and never shown; the app shows the printed chapter title.
+     - The search copy covers the hadith (the bold type), with no tashkeel or punctuation and the letters made plain (أ/إ/آ → ا, ة → ه, ى → ي).
+     - Footnotes and the source references are carried under `later`, not shown in v1.
    - Apply every approved correction, to all fields (`text`, `heading`, `grading`, `takhrij`, `footnotes.N`) and to the Sheikh's own text, with `corrected()` in `tools/book.py`.
    - `text` also holds further narrations and the Sheikh's remarks («قلت : …», «وقال الطبراني …»); separate them from the hadith, which can also improve matching (entry 132's three Tabarani narrations keep it unmatched and unvocalized).
    - About 9% of hadith-text words have no tashkeel, mostly in the 41 entries whose source isn't in the databases or whose match is weak (`content/vocalized/`, `tashkeel: none`). They stay bare in v1, including in the words to say (owner, 2026-11-17).
@@ -82,6 +89,7 @@ content/book/PROGRESS.md   the long run's order and status
 content/book/              transcribed book entries and corrections, one file per chapter (source of truth)
 content/matches/           matched hadith for each entry (generated)
 content/vocalized/         the book's text with tashkeel added, word by word (generated)
+content/app/               the content prepared for the app: entries and the Sheikh's own text (generated by build.py)
 tools/                     Python scripts for the content pipeline
 .cache/                    downloads, page images and review pages (not in git)
 ```
@@ -94,6 +102,7 @@ tools/fetch_ocr.sh                                         # Tesseract OCR into 
 .venv/bin/python tools/zoom.py 41 0.30 0.35                # a closer look at part of a page
 .venv/bin/python tools/pipeline.py adhan                   # check, match, OCR cross-check, misprints, tashkeel, review page
 tools/long_run.sh                                          # the long run: up to 5 pages per session until all are done
+.venv/bin/python tools/build.py                            # content/app/ from the checked chapters (step 7)
 ```
 
 The pipeline's steps can also be run one by one: `check.py`, `match.py`, `ocr.py FIRST LAST`, `ocr_check.py --crops`, `misprints.py`, `vocalize.py`, `report.py`. Review pages are in `.cache/reports/` (`index.html` lists every chapter).
