@@ -84,7 +84,19 @@
       "grading": "صحيح",
       "takhrij": "ورواه أبو داود ج٢ ص١٨٧ ، والنسائيّ ج٦ ص٨٠ ، والترمذي ج٢ ص٥٩١ تحفة وقال : حسن صحيح غريب . وابن السني في عمل اليوم والليلة رقم ٦٠١ ، وانظر حديث رقم ٣٢٦ .",
       "footnotes": [],
-      "corrections": [],
+      "corrections": [
+        {
+          "id": 17,
+          "field": "text",
+          "printed": "واستقدرك",
+          "corrected": "وأستقدرك",
+          "confidence": 0.95,
+          "status": "approved",
+          "decided_by": "auto",
+          "source": "transcriber",
+          "reason": "Transcriber's judgment: the page prints the verb without its hamza, which would make it a joining alif and change how it is read; «أستقدرك» follows «أستخيرك» and entry 338 prints it with its hamza. (Review of 2026-12-23.)"
+        }
+      ],
       "transcriber_notes": [
         "«واستقدرك» is printed without hamza on the alif; kept as printed."
       ]

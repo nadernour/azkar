@@ -31,6 +31,13 @@
     },
     {
       "entry": 293,
+      "word": 41,
+      "vocalized": "وقَالَ",
+      "reading": "وَقَالَ",
+      "reason": "The database leaves out the first fatha; Ghafir 60 reads «وَقَالَ رَبُّكُمُ»."
+    },
+    {
+      "entry": 293,
       "word": 53,
       "vocalized": "دَاخِرِينَ",
       "reading": "دَاخِرِينَ",

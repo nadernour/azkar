@@ -28,7 +28,19 @@
       "kind": "verses",
       "text": "وقال سبحانه : **﴿ قال الذين يظنون أنهم ملاقوا الله كم من فئة قليلة غلبت فئة كثيرة بإذن الله والله مع الصابرين . ولما برزوا لجالوت وجنوده قالوا ربنا افرغ علينا صبرا وثبت أقدامنا وانصرنا على القوم الكافرين ﴾** البقرة ٢٤٩ ، ٢٥٠ .",
       "footnotes": [],
-      "corrections": [],
+      "corrections": [
+        {
+          "id": 11,
+          "field": "text",
+          "printed": "ربنا افرغ علينا",
+          "corrected": "ربنا أفرغ علينا",
+          "confidence": 0.95,
+          "status": "approved",
+          "decided_by": "auto",
+          "source": "transcriber",
+          "reason": "Transcriber's judgment: a misprint in a Quran quotation, corrected like the ones the owner approved on 2026-12-09. Al-Baqara 250 reads «ربنا أفرغ علينا صبرا». Found by the strict Quran check of 2026-12-23; the page checked at 900 dpi or more."
+        }
+      ],
       "transcriber_notes": []
     },
     {
@@ -254,6 +266,17 @@
           "decided_by": "auto",
           "source": "transcriber",
           "reason": "Transcriber's judgment (review of 2026-11-15 by Claude Fable): hamza printed on the wrong side of the alif (the OCR check ignores hamza forms, so it was never compared): «وإنك ستبتلى» opens a new sentence, as in the cited Muslim hadith."
+        },
+        {
+          "id": 12,
+          "field": "text",
+          "printed": "فاحموه",
+          "corrected": "فأحموه",
+          "confidence": 0.95,
+          "status": "approved",
+          "decided_by": "auto",
+          "source": "transcriber",
+          "reason": "Transcriber's judgment: the page prints the verb without its hamza, which would make it a joining alif and change how it is read; «أحموه» is the command form of «أحمى» (the cited Muslim 3005 has it so). (Review of 2026-12-23.)"
         },
         {
           "id": 3,

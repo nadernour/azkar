@@ -36,7 +36,7 @@ def run(*args: str) -> None:
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("name")
-    parser.add_argument("--offline", action="store_true", help="don't query dorar.net")
+    parser.add_argument("--offline", action="store_true", help="use only dorar.net answers already cached")
     args = parser.parse_args()
     book = json.loads((ROOT / "content" / "book" / f"{args.name}.json").read_text(encoding="utf-8"))
     first, last = book["book_pages"]
@@ -49,7 +49,7 @@ def main() -> None:
     run("tools/misprints.py", args.name, *offline)
     run("tools/check.py", args.name)
     run("tools/quran_check.py", args.name)
-    run("tools/vocalize.py", args.name)
+    run("tools/vocalize.py", args.name, *offline)
     run("tools/report.py", args.name)
     print(f"\nReview page: file://{ROOT}/.cache/reports/{args.name}.html")
 

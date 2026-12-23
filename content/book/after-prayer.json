@@ -326,12 +326,12 @@
       "grading": "صحيح",
       "takhrij": "وأخرجه مسلم ج٥ ص٨٩ نووي ، والنسائيّ ج٣ ص٦٨ ، والترمذي تحفة ج٢ ص١٩٥ ، وأبو عوانة ج٢ ص٢٦٤ ، وأبو داود في الصلاة ٣٦١ .",
       "footnotes": [
-        "(**) [على «والإكرام»] وهناك زيادة تفسيرية من قول التابعي .. وهي ( قال الوليد للأُوزاعي : كيف الاستغفار ؟ قال : تقول : استغفر الله ، استغفر الله ) ."
+        "(**) [على «والإكرام»] وهناك زيادة تفسيرية من قول التابعي .. وهي ( قال الوليد للأوزاعي : كيف الاستغفار ؟ قال : تقول : استغفر الله ، استغفر الله ) ."
       ],
       "corrections": [],
       "transcriber_notes": [
         "The heading is printed «٨ -حديث ثوبان», the dash attached to «حديث»; written with spaces.",
-        "«الأُوزاعي» has a damma over the hamza both times in the chain, and «للأُوزاعي» in the footnote too (checked at 1100–1600 dpi).",
+        "«للأوزاعي» in the footnote carries no mark on the alif (review of 2026-12-23), like «الأوزاعي» in the chain (see the note of 2026-11-18).",
         "«عبد الرحمن ابن إبراهيم»: «ابن» is printed at the start of a line; kept as printed. «ثلاث مرات ثم يقول» checked at 730 dpi.",
         "The footnote marker is (**), since (*) on the same page belongs to entry 123. In it «استغفر» is printed with a plain alef both times; kept as printed.",
         "2026-11-18 (owner, on the scan): «الأوزاعي» carries no mark on the alif in either place; the damma-like mark recorded on 2026-10-23 was a misreading, so the text is bare and corrections 17 and 18 are gone."
@@ -371,7 +371,7 @@
         "volume": 2,
         "page": 180
       },
-      "text": "حدثنا عبيد الله بن عمر بن ميسرة ، حدثنا عبد الله بن يزيد المقرئ ، حدثنا حيوة ابن شريح ، قال : سمعت عقبة بن مسلم يقول : حدثني أبو عبد الرحمن الحبلي عن الصنابحى **عن معاذ بن جبل أن رسول الله ﷺ أخذ بيده وقال : « يا معاذ والله إني لأحبك والله إني لأحبك » فقال : « أوصيك يا معاذ لا تدعن في دبر كل صلاة تقول : اللهم أعني على ذكرك وشكرك وحسن عبادتك » .** وأوصى بذلك معاذٌ الصنابحىّ وأوصى به الصنابحىّ أبا عبد الرحمن .",
+      "text": "حدثنا عبيد الله بن عمر بن ميسرة ، حدثنا عبد الله بن يزيد المقرئ ، حدثنا حيوة ابن شريح ، قال : سمعت عقبة بن مسلم يقول : حدثني أبو عبد الرحمن الحبلي عن الصنابحي **عن معاذ بن جبل أن رسول الله ﷺ أخذ بيده وقال : « يا معاذ والله إني لأحبك والله إني لأحبك » فقال : « أوصيك يا معاذ لا تدعن في دبر كل صلاة تقول : اللهم أعني على ذكرك وشكرك وحسن عبادتك » .** وأوصى بذلك معاذٌ الصنابحيّ وأوصى به الصنابحيّ أبا عبد الرحمن .",
       "grading": "صحيح",
       "takhrij": "وأخرجه النسائيّ ج٣ ص٥٣ ، وابن السني رقم ١١٦ ، وأحمد ٥ / ٢٤٥ ، ٢٤٧ ، وابن حبان رقم ٢٣٤٥ .",
       "footnotes": [],
@@ -379,10 +379,10 @@
       "transcriber_notes": [
         "The heading is printed «١٠ -حديث معاذ», the dash attached to «حديث»; written with spaces.",
         "«المقرئ» ends in a «ي»-shaped letter with the hamza above its tail and no dots (checked at 1600 dpi); written «ئ».",
-        "«الصنابحى» is printed without dots under the final letter all three times (checked at 1600 dpi); kept as printed.",
-        "The closing sentence «وأوصى بذلك معاذٌ الصنابحىّ وأوصى به الصنابحىّ أبا عبد الرحمن .» is in regular type. At 1600 dpi «معاذ» carries a damma whose tail curls up, read as tanween damm. Review of 2026-11-15: the small mark after both «الصنابحى» is the book's nisba mark (the same mark as on «النسائيّ»), written as a shadda by the rule; it had been read as a damma, which gave the first one (the object of «أوصى») a wrong ending.",
+        "«الصنابحي» is printed with its dots, merged into one mark under the ya, all three times (zoomed at 2000 dpi, review of 2026-12-23); it had been read as dotless.",
+        "The closing sentence «وأوصى بذلك معاذٌ الصنابحيّ وأوصى به الصنابحيّ أبا عبد الرحمن .» is in regular type. At 1600 dpi «معاذ» carries a damma whose tail curls up, read as tanween damm. Review of 2026-11-15: the small mark after both «الصنابحي» is the book's nisba mark (the same mark as on «النسائيّ»), written as a shadda by the rule; it had been read as a damma, which gave the first one (the object of «أوصى») a wrong ending.",
         "«حيوة ابن شريح»: «ابن» is printed at the start of a line; kept as printed.",
-        "2026-11-18 (owner): the mark on both «الصنابحىّ» is the book's nisba mark, recorded as a bare shadda. It looks like a shadda with a damma, but the same mark stands on the object («أوصى بذلك معاذٌ الصنابحيَّ») and on the subject, so it is no vowel; the vowels come from Abu Dawud 1522."
+        "2026-11-18 (owner): the mark on both «الصنابحيّ» is the book's nisba mark, recorded as a bare shadda. It looks like a shadda with a damma, but the same mark stands on the object («أوصى بذلك معاذٌ الصنابحيَّ») and on the subject, so it is no vowel; the vowels come from Abu Dawud 1522."
       ]
     },
     {
@@ -491,13 +491,13 @@
       "grading": "حسن",
       "takhrij": "وللحديث شاهد عزاه ابن القيم للنسائيّ في السنن الكبير وقال : هذا الحديث تفرد به محمد بن حمير عن محمد بن زياد الألهاني عن أبي أمامة ، ورواه النسائيّ عن الحسين ابن بشر عن محمد بن حمير . ( زاد المعاد . تحقيق شعيب ج١ ص٣٠٣ ) وذكره ابن كثير بإسناد ابن مردويه ج١ ص٤٥٥ تفسير آية الكرسي .",
       "footnotes": [
-        "(*) [على «وأحمد بن هارون»] محمد بن عبيد الكلاعي ، ذكر الشيخ ناصر الألباني أن له ترجمة جيدة في تاريخ ابن عساكر ٥ / ٣٢٣ / ٢ . يمان بن سعيد ، قال في الميزان : ضعفه الدارقطني ولم يترك . وقد تعامل معه الشيخ ناصر على أنه يمان بن يزيد لروايته عن محمد بن حمير . ويمان بن يزيد ، قال الدارقطني : لا اعرفه . ولكن كما ترى فقد فرق بينهما صاحب الميزان . أحمد بن هارون ، يقال له : أحمد المصيصي . صاحب مناكير عن الثقات . قاله ابن عدي - كما في اللسان - ومن ذلك روايته عن حجاج عن ابن جريج عن الزهري عن عروة عن عائشة وزيد ابن خالد مرفوعا : من مس ذكره فليتوضأ . انتهى . وذكره ابن حبان في الثقات فقال : أحمد بن هارون بن آدم من أهل المصيصة وروى عن محمد بن حمير حدثنا عنه مكحول البيروتي . وقال ابن كثير في تفسير آية الكرسي بعد أن ذكره : وهكذا رواه النسائيّ في « اليوم والليلة » عن الحسين بن بشر به وأخرجه ابن حبان في صحيحه من حديث محمد بن حمير وهو الحمصي - من رجال البخاري أيضا فهو إسناد على شرط البخاري . وقد زعم أبو الفرج بن الجوزي أنه حديث موضوع . فالله أعلم . وقد روى مردويه من حديث علي والمغيرة بن شعبة وجابر بن عبد الله نحو هذا الحديث ولكن في إسناد كل منهما ضعف ."
+        "(*) [على «وأحمد بن هارون»] محمد بن عبيد الكلاعي ، ذكر الشيخ ناصر الألباني أن له ترجمة جيدة في تاريخ ابن عساكر ٥ / ٣٢٣ / ٢ . يمان بن سعيد ، قال في الميزان : ضعفه الدارقطني ولم يترك . وقد تعامل معه الشيخ ناصر على أنه يمان بن يزيد لروايته عن محمد بن حمير . ويمان بن يزيد ، قال الدارقطني : لا أعرفه . ولكن كما ترى فقد فرق بينهما صاحب الميزان . أحمد بن هارون ، يقال له : أحمد المصيصي . صاحب مناكير عن الثقات . قاله ابن عدي - كما في اللسان - ومن ذلك روايته عن حجاج عن ابن جريج عن الزهري عن عروة عن عائشة وزيد ابن خالد مرفوعا : من مس ذكره فليتوضأ . انتهى . وذكره ابن حبان في الثقات فقال : أحمد بن هارون بن آدم من أهل المصيصة وروى عن محمد بن حمير حدثنا عنه مكحول البيروتي . وقال ابن كثير في تفسير آية الكرسي بعد أن ذكره : وهكذا رواه النسائيّ في « اليوم والليلة » عن الحسين بن بشر به وأخرجه ابن حبان في صحيحه من حديث محمد بن حمير وهو الحمصي - من رجال البخاري أيضا فهو إسناد على شرط البخاري . وقد زعم أبو الفرج بن الجوزي أنه حديث موضوع . فالله أعلم . وقد روى مردويه من حديث علي والمغيرة بن شعبة وجابر بن عبد الله نحو هذا الحديث ولكن في إسناد كل منهما ضعف ."
       ],
       "corrections": [],
       "transcriber_notes": [
         "The chain has «اليمان بن سعيد» (with the article) while the (*) footnote names him «يمان بن سعيد»; both as printed.",
         "The (*) marker is on «هارون»; the footnote covers all three narrators of the chain. After the marked paragraph it goes on in unmarked paragraphs (on «يمان بن سعيد», «أحمد بن هارون», Ibn Hibban, and Ibn Kathir's remark on the hadith); they are kept in this footnote in the printed order, joined into one paragraph. Its last paragraph breaks off at the bottom of p. 86 after «وهو الحمصي -» and goes on at the top of p. 87 («= من رجال البخاري …»); joined, keeping the printed dash.",
-        "In the (*) footnote the Ibn Asakir reference is printed «٥/٣٢٣/٢» with «٥» on the right (checked at 1200 dpi), written right to left as «٥ / ٣٢٣ / ٢»; «لا اعرفه» has a bare alef with no hamza (checked at 650 dpi); «-كما في اللسان-» is printed with the dashes attached, written with spaces; «وقد روى مردويه» has no «ابن»; «كل منهما» as printed. All kept as printed.",
+        "In the (*) footnote the Ibn Asakir reference is printed «٥/٣٢٣/٢» with «٥» on the right (checked at 1200 dpi), written right to left as «٥ / ٣٢٣ / ٢»; «-كما في اللسان-» is printed with the dashes attached, written with spaces; «وقد روى مردويه» has no «ابن»; «كل منهما» as printed. All kept as printed.",
         "In the takhrij «الحسين ابن بشر»: «ابن» is printed at the start of a line; kept as printed. The takhrij and the footnote look heavier than the body's regular type, as footnotes do throughout; no bold is marked in them."
       ]
     },
@@ -538,7 +538,7 @@
       "grading": null,
       "takhrij": "قال أبو عيسى : هذا حديث حسن غريب . وسألت محمد بن إسماعيل عن أبي ظلال فقال : هو مقارب الحديث ، قال محمد : واسمه هلال .",
       "footnotes": [
-        "(*) [على «هذا حديث حسن» في التخريج] قال المباركفوري : حسنه الترمذي ، في إسناده أبو ظلال متكلم فيه لكن له شواهد ، فمنها حديث أبي أمامة قال : قال رسول الله ﷺ : « من صلى الغداة في جماعة ثم جلس يذكر الله حتى تطلع الشمس ثم قام فصلى ركعتين انقلب بأجر حجة وعمرة » . أخرجه الطبراني ، قال المنذري في الترغيب : إسناده جيد . ومنها حديث أبي أمامة وعتبة بن عبد مرفوعا : « من صلى الصبح في جماعة ثم ثبت حتى يسبح الله سبحة الضحى كان له كأجر حاج ومعتمر تاما له حجة وعمرة » . أخرجه الطبراني ، قال المنذري : وبعض رواته مختلف فيه ، قال : وللحديث شواهد كثيرة . انتهى ، وفي الباب أحاديث عديدة ذكرها المنذري في الترغيب ."
+        "(*) [على «هذا حديث حسن» في التخريج] قال المباركفوري : حسنه الترمذي ، في إسناده أبو ظلال متكلم فيه لكن له شواهد ، فمنها حديث أبي أمامة قال : قال رسول الله ﷺ : « من صلى الغداة في جماعة ثم جلس يذكر الله حتى تطلع الشمس ثم قام فصلى ركعتين انقلب بأجر حجة وعمرة » . أخرجه الطبراني ، قال المنذري في الترغيب : إسناده جيد . ومنها حديث أبي أمامة وعتبة بن عبد مرفوعا : « من صلى صلاة الصبح في جماعة ثم ثبت حتى يسبح الله سبحة الضحى كان له كأجر حاج ومعتمر تاما له حجة وعمرة » . أخرجه الطبراني ، قال المنذري : وبعض رواته مختلف فيه ، قال : وللحديث شواهد كثيرة . انتهى ، وفي الباب أحاديث عديدة ذكرها المنذري في الترغيب ."
       ],
       "corrections": [
         {

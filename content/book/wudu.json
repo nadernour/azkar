@@ -182,6 +182,17 @@
       ],
       "corrections": [
         {
+          "id": 10,
+          "field": "text",
+          "printed": "عن سلمه عن",
+          "corrected": "عن سلمة عن",
+          "confidence": 0.95,
+          "status": "approved",
+          "decided_by": "auto",
+          "source": "transcriber",
+          "reason": "Transcriber's judgment: a narrator's name: Salama ibn Kuhayl; the two dots of the final letter are missing on the page. (Review of 2026-12-23.)"
+        },
+        {
           "id": 3,
           "field": "text",
           "printed": "يراني",

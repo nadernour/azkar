@@ -22,6 +22,11 @@ accepted («فنزلت : ﴿ أقم الصلاة ﴾» for «وأقم الصلا
   skipped   Quran words missing inside the passage. Often the Sheikh's own
             abridgment (marked with «...»), but it can be a line the
             typesetter dropped.
+  hamza     a word whose opening alif has another hamza than the Quran's («أنه» for
+            «إنه», «افرغ» for «أفرغ»): a misprint, or a hamza read wrongly.
+  mark      a vowel or shadda the book prints where the Quran has another («عِدل» for
+            «عَدل»). The hadith database's vowels aren't in the chapter files, so
+            these are the book's own marks.
   unfound   a passage with no clear match in the Quran: check it by hand.
 
 Results go to .cache/reports/<chapter>-quran.json.
@@ -39,11 +44,16 @@ from book import BOOK_DIR, corrected, load_chapter
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 QURAN = ROOT / ".cache" / "quran" / "quran-simple-clean.txt"
+QURAN_MARKS = ROOT / ".cache" / "quran" / "quran-simple.txt"  # the same text with its vowels
 URL = "https://tanzil.net/pub/download/index.php?quranType=simple-clean&outType=txt-2&agree=true"
 BASMALA = "بسم الله الرحمن الرحيم"
 PASSAGE = re.compile(r"﴿([^﴾]*)﴾")
 ELLIPSIS = re.compile(r"\.{2,}|…")
 HAMZA = str.maketrans({c: "ا" for c in "أإآٱءئؤ"})
+VOCATIVE = re.compile("ي[\u064b-\u0652\u0670]*ا[\u064b-\u0652\u0670]*(?=[اأإآ])")
+OPENING = re.compile("[وف]?[بلكس]?([اأإآ])")
+TANWEEN = str.maketrans("\u064b\u064c\u064d", "\u064e\u064f\u0650")
+LOOSE = "\u0652\u0670"  # sukun and the small alif: written by some prints, not by others
 MIN_MATCH = 0.6  # share of a passage's words that must match its place in the Quran
 
 
@@ -60,9 +70,9 @@ def tokens(text: str) -> list[str]:
     for t in text.split():
         if not skeleton(t):
             continue
-        n = normalize_word(t)
-        if n.startswith("يا") and len(n) > 4 and t[2] in "أإآا":  # «ياأيها» → «يا أيها»
-            out += [t[:2], t[2:]]
+        ya = VOCATIVE.match(t)
+        if ya and len(normalize_word(t)) > 4:  # «ياأيها» → «يا أيها»
+            out += [t[:ya.end()], t[ya.end():]]
         else:
             out.append(t)
     return out
@@ -78,19 +88,42 @@ def same_spelling(mine: str, quran: str) -> bool:
     return quran.endswith("ت") and mine.endswith("ه") and mine[:-1] == quran[:-1]
 
 
-def verses() -> list[tuple[int, int, str]]:
-    """(surah, verse, text) for every verse, downloading the Quran text the first time."""
-    if not QURAN.exists():
-        QURAN.parent.mkdir(parents=True, exist_ok=True)
-        urllib.request.urlretrieve(URL, QURAN)
+def letter_marks(word: str) -> list[tuple[str, set[str]]]:
+    """[(letter, its marks)], a tanween counted as its vowel."""
     out = []
-    for line in QURAN.read_text(encoding="utf-8").splitlines():
+    for m in re.finditer(r"([ء-غف-ي])([\u064b-\u0652\u0670]*)", word):
+        out.append((m[1], {c for c in m[2].translate(TANWEEN) if c not in LOOSE}))
+    return out
+
+
+def spelling_findings(printed: str, quran: str) -> str | None:
+    """"hamza" or "mark" when the printed word, the same as the Quran's but for its spelling, opens
+    with another hamza, or carries a mark the vocalized Quran word doesn't have there."""
+    mine, theirs = letter_marks(printed), letter_marks(quran)
+    a, b = (OPENING.match("".join(c for c, _ in w)) for w in (mine, theirs))
+    if a and b and a[1] != b[1]:
+        return "hamza"
+    if [c for c, _ in mine] == [c for c, _ in theirs] and any(x - y for (_, x), (_, y) in zip(mine, theirs)):
+        return "mark"
+    return None
+
+
+def verses(vocalized: bool = False) -> list[tuple[int, int, str]]:
+    """(surah, verse, text) for every verse, downloading the Quran text the first time."""
+    path, url = (QURAN_MARKS, URL.replace("simple-clean", "simple")) if vocalized else (QURAN, URL)
+    if not path.exists():
+        path.parent.mkdir(parents=True, exist_ok=True)
+        urllib.request.urlretrieve(url, path)
+    out = []
+    for line in path.read_text(encoding="utf-8").splitlines():
         if not line or line.startswith("#"):
             continue
         s, v, text = line.split("|", 2)
         s, v = int(s), int(v)
-        if v == 1 and s != 1 and text.startswith(BASMALA):  # Tanzil prints the basmala in each surah's first verse
-            text = text[len(BASMALA):]
+        if v == 1 and s != 1:  # Tanzil prints the basmala in each surah's first verse
+            head, rest = text.split()[:4], text.split()[4:]
+            if [normalize_word(w) for w in head] == [normalize_word(w) for w in BASMALA.split()]:
+                text = " ".join(rest)
         out.append((s, v, text))
     return out
 
@@ -119,6 +152,9 @@ class Quran:
     def __init__(self) -> None:
         self.words = load_quran()
         self.keys = [w for w, _, _ in self.words]
+        self.marked = [w for _, _, text in verses(vocalized=True) for w in tokens(text)]
+        if [skeleton(w) for w in self.marked] != self.keys:
+            raise SystemExit("the two Quran texts in .cache/quran differ: delete them, they are downloaded again")
         self.index: dict[tuple, list[int]] = {}
         for i in range(len(self.keys) - 2):
             self.index.setdefault(tuple(self.keys[i:i + 3]), []).append(i)
@@ -160,6 +196,11 @@ def compare(quran: Quran, piece: list[str]) -> dict | None:
            "matched": sum(b.size for b in sm.get_matching_blocks())}
     for tag, i1, i2, j1, j2 in sm.get_opcodes():
         if tag == "equal":
+            for k in range(i2 - i1):
+                kind = spelling_findings(piece[i1 + k], quran.marked[lo + j1 + k])
+                if kind:
+                    out["findings"].append({"kind": kind, "printed": piece[i1 + k],
+                                            "quran": quran.marked[lo + j1 + k], "at": quran.ref(lo + j1 + k)})
             continue
         if tag == "replace" and (joined(mine[i1:i2]) == joined(quran.keys[lo + j1:lo + j2]) or i2 - i1 == j2 - j1 and all(
                 same_spelling(mine[i1 + k], quran.keys[lo + j1 + k]) for k in range(i2 - i1))):
@@ -195,8 +236,8 @@ def check(quran: Quran, p: dict) -> dict:
         result["findings"] += best["findings"]
     result["quran"] = ", ".join(result["quran"])
     if result.get("status") != "unfound":
-        result["status"] = "wrong" if any(f["kind"] == "wrong" for f in result["findings"]) else \
-            "skipped" if result["findings"] else "ok"
+        kinds = [f["kind"] for f in result["findings"]]
+        result["status"] = next((k for k in ("wrong", "skipped", "hamza", "mark") if k in kinds), "ok")
     return result
 
 
@@ -221,7 +262,7 @@ def main() -> None:
             if r["status"] == "unfound":
                 print(f"         ﴿ {r['text']} ﴾")
             for f in r["findings"]:
-                if f["kind"] == "wrong":
+                if f["kind"] != "skipped":
                     print(f"         {f['at']}: printed «{f['printed']}», Quran {f['quran'] or '(nothing)'}")
                 else:
                     print(f"         {f['at']}: after «{f['after']}» the Quran has {f['quran']}")

@@ -153,18 +153,20 @@ class Evidence:
 
     def dorar(self, left: list[str], middle: list[str], right: list[str], query_words: list[str]) -> int | None:
         """How many dorar.net narrations contain the middle words with two context words each side,
-        or None if dorar.net isn't searched (--offline, or it can't be reached)."""
-        if self.offline:
-            return None
+        or None if the answer isn't cached and dorar.net isn't searched (--offline, or it can't
+        be reached). Cached answers always count: without them, a rerun would turn corrections
+        decided earlier back into questions."""
         if not query_words:
             return 0
         from dorar import search
         phrase = " ".join(left[-2:] + middle + right[:2])
         for attempt in (1, 2):
             try:
-                results = search(" ".join(query_words))
+                results = search(" ".join(query_words), cached_only=self.offline)
                 break
             except Exception as error:  # network trouble shouldn't stop the run
+                if self.offline:
+                    return None
                 if attempt == 2:
                     print(f"  dorar.net unavailable ({error}); continuing without it")
                     self.offline = True
@@ -492,7 +494,7 @@ def correction_strings(c: dict, toks: list[str], text: str) -> tuple[str, str]:
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("name")
-    parser.add_argument("--offline", action="store_true", help="don't query dorar.net")
+    parser.add_argument("--offline", action="store_true", help="use only dorar.net answers already cached")
     args = parser.parse_args()
 
     book = load_chapter(args.name)

@@ -127,7 +127,7 @@
       "grading": "صحيح",
       "takhrij": "ورواه مسلم ج١٧ ص٤٥ ، وأبو داود ج٣ ص٣٩٤ ، ج٥ ص٣٠٧ ، والترمذي ج٩ ص٣٥٣ وقال : حسن غريب . وأحمد ١ / ٨٠ .",
       "footnotes": [
-        "(*) [على «سألتماه»] قال الحافظ في الفتح ج٩ ص٥٠٦ : ويستفاد من قوله ألا أدلكما على خير مما سألتماني أن الذي يلازم ذكر الله يعطى قوة أعظم من القوة التي يعملها له الخادم أو تسهل الأمور عليه بحيث يكون تعاطيه أموره أسهل من تعاطي الخادم لها هكذا استنبطه بعضهم من الحديث والذي يظهر أن المراد أن نفع التسبيح مختص بالدار الآخرة ونفع الخادم مختص بالدار الدنيا والآخرة خير وأبقى ."
+        "(*) [على «سألتماه»] قال الحافط في الفتح ج٩ ص٥٠٦ : ويستفاد من قوله ألا أدلكما على خير مما سألتماني أن الذي يلازم ذكر الله يعطى قوة أعظم من القوة التي يعملها له الخادم أو تسهل الأمور عليه بحيث يكون تعاطيه أموره أسهل من تعاطي الخادم لها هكذا استنبطه بعضهم من الحديث والذي يظهر أن المراد أن نفع التسبيح مختص بالدار الآخرة ونفع الخادم مختص بالدار الدنيا والآخرة خير وأبقى ."
       ],
       "corrections": [
         {
@@ -169,10 +169,22 @@
           "status": "rejected",
           "decided_by": "owner",
           "reason": "Owner's answer of 2026-12-10 to the review of the 12 changes to recited words: keep the book's words. Earlier: Owner's review 2026-10-23 (decided by Claude at the owner's request): The cited Bukhari 3113 reads «واحمدا ثلاثا وثلاثين»; the added «الله» occurs in no narration. The dhikr itself is unchanged. Earlier evidence: Extra: the printed wording occurs nowhere (with 3 word(s) of context); the alternative is attested 1 time(s) in the collections and 7 on dorar.net; the OCR confirms the page prints it."
+        },
+        {
+          "id": 9,
+          "field": "footnotes.0",
+          "printed": "الحافط",
+          "corrected": "الحافظ",
+          "confidence": 0.95,
+          "status": "approved",
+          "decided_by": "auto",
+          "source": "transcriber",
+          "reason": "Transcriber's judgment: Ibn Hajar's title «الحافظ»; the dot of the last letter is missing."
         }
       ],
       "transcriber_notes": [
-        "The bold run starts at «أخبرنا علي», at the end of the chain's line."
+        "The bold run starts at «أخبرنا علي», at the end of the chain's line.",
+        "The citation is printed «ج٦ ص١٢٥» (zoomed), but this is hadith 3113 of Sahih al-Bukhari, which stands between hadith 3087 (Fath vol. 6 p. 193, entry 633) and hadith 3276 (vol. 6 p. 336, entry 204). Probably a misprint for «ص٢١٥». No correction proposed: the app shows the hadith number from the match. (Review of 2026-12-23.)"
       ]
     },
     {
@@ -213,7 +225,19 @@
       "grading": "حسن",
       "takhrij": "وأخرجه أبو داود ج٥ ص٣٠١ ، وابن ماجه ٣٨٣١ مصحوبا بقصة فاطمة رضي الله عنها وبدونها ٣٨٧٣ ، والترمذي ج٩ ص٣٤٣ وقال : حسن صحيح . والترمذي ج٩ ص٤٥٢ مصحوبا بقصة فاطمة رضي الله عنها ، وأحمد ٢ / ٣٨١ ، وعزاه المزي في الأطراف للنسائيّ .",
       "footnotes": [],
-      "corrections": [],
+      "corrections": [
+        {
+          "id": 10,
+          "field": "text",
+          "printed": "واغننا",
+          "corrected": "وأغننا",
+          "confidence": 0.95,
+          "status": "approved",
+          "decided_by": "auto",
+          "source": "transcriber",
+          "reason": "Transcriber's judgment: the page prints the verb without its hamza, which would make it a joining alif and change how it is read; «أغنِنا» is the command form of «أغنى» (the cited Muslim 2713 has it so). (Review of 2026-12-23.)"
+        }
+      ],
       "transcriber_notes": [
         "The entry runs from p. 344 onto p. 345. The book's own marks: a kasra in «اقضِ» and a shadda with fatha in «الدَّين» (checked at 1200 dpi)."
       ]
@@ -358,7 +382,19 @@
       "grading": "صحيح",
       "takhrij": "أطراف هذا الحديث فتح ج١ ص٣٥٧ ، ورواه مسلم ج١٧ ص٣٢ ، وأبو داود ج٥ ص٢٩٨ ، والترمذي تحفة ج١٠ ص٢٥ وقال : حسن صحيح . وعزاه المزي في الأطراف للنسائيّ في اليوم والليلة . وانظر ما تقدم .",
       "footnotes": [],
-      "corrections": [],
+      "corrections": [
+        {
+          "id": 11,
+          "field": "text",
+          "printed": "استذكرهن",
+          "corrected": "أستذكرهن",
+          "confidence": 0.95,
+          "status": "approved",
+          "decided_by": "auto",
+          "source": "transcriber",
+          "reason": "Transcriber's judgment: the page prints the verb without its hamza, which would make it a joining alif and change how it is read; «أستذكرهن» is first person: al-Bara' repeats the words to memorise them. (Review of 2026-12-23.)"
+        }
+      ],
       "transcriber_notes": [
         "The entry runs from p. 347 onto p. 348. The bold run starts at «حدثني», at the end of the chain's line. The heading is printed «آخر ما يقول …»; the book's index has «آخر ما يقوله …».",
         "«استذكرهن» is printed with a bare alif (checked at 326 dpi)."

@@ -27,11 +27,23 @@
       "book_page": 422,
       "heading": "٥ - وربي",
       "kind": "verses",
-      "text": "قال تعالى : **﴿ ويستنبئونك أحق هو قل إى وربى أنه لحق وما أنتم بمعجزين ﴾** يونس ٥٣ . **﴿ وقال الذين كفروا لا تاتينا الساعة قل بلى وربى لتأتينكم ﴾** سبأ .",
+      "text": "قال تعالى : **﴿ ويستنبئونك أحق هو قل إى وربى أنه لحق وما أنتم بمعجزين ﴾** يونس ٥٣ . **﴿ وقال الذين كفروا لا تأتينا الساعة قل بلى وربى لتأتينكم ﴾** سبأ .",
       "footnotes": [],
-      "corrections": [],
+      "corrections": [
+        {
+          "id": 21,
+          "field": "text",
+          "printed": "أنه لحق",
+          "corrected": "إنه لحق",
+          "confidence": 0.95,
+          "status": "approved",
+          "decided_by": "auto",
+          "source": "transcriber",
+          "reason": "Transcriber's judgment: a misprint in a Quran quotation, corrected like the ones the owner approved on 2026-12-09. Yunus 53 reads «قل إي وربي إنه لحق». Found by the strict Quran check of 2026-12-23; the page checked at 900 dpi or more."
+        }
+      ],
       "transcriber_notes": [
-        "Zoomed: «إى وربى أنه» (for «إي وربي إنه») and «تاتينا» without hamza are printed so; kept as printed. The sub-heading «٥ - وربي» has no numbered entry of its own."
+        "Zoomed: «إى وربى أنه» (for «إي وربي إنه») is printed so; kept as printed. «تأتينا» is printed with its hamza (zoomed at 2000 dpi, review of 2026-12-23; it had been read «تاتينا»). The sub-heading «٥ - وربي» has no numbered entry of its own."
       ]
     },
     {
@@ -39,7 +51,7 @@
       "book_page": 424,
       "heading": "من حلف فقال إن شاء الله",
       "kind": "verses",
-      "text": "قال تعالى : **﴿ ولا تقولن لشيء إنى فاعل ذلك غدا . إلا أن يشاء الله واذكر ربك إذا نسيت ﴾** الكهف .",
+      "text": "قال تعالى : **﴿ ولا تقولن لشىء إنى فاعل ذلك غدا . إلا أن يشاء الله واذكر ربك إذا نسيت ﴾** الكهف .",
       "footnotes": [],
       "corrections": [],
       "transcriber_notes": [
@@ -53,7 +65,19 @@
       "kind": "verses",
       "text": "وقال تعالى : **﴿ يا أيها الذين آمنوا شهادة بينكم إذا حضر أحدكم الموت حين الوصية اثنان ذوا عِدل منكم أو آخران من غيركم إن أنتم ضربتم فى الأرض فأصابتكم مصيبة الموت تحبسونهما من بعد الصلاة فيقسمان بالله إن ارتبتم لا نشترى به ثمنا ولو كان ذا قربى ولا نكتم شهادة الله إنا إذا لمن الآثمين . فإن عثر على أنهما استحقا إثما فآخران يقومان مقامهما من الذين استحق عليهم الأوليان فيقسمان بالله لشهادتنا أحق من شهادتهما وما اعتدينا إنا إذا لمن الظالمين ﴾** المائدة .",
       "footnotes": [],
-      "corrections": [],
+      "corrections": [
+        {
+          "id": 22,
+          "field": "text",
+          "printed": "ذوا عِدل منكم",
+          "corrected": "ذوا عدل منكم",
+          "confidence": 0.95,
+          "status": "approved",
+          "decided_by": "auto",
+          "source": "transcriber",
+          "reason": "Transcriber's judgment: a misprint in a Quran quotation, corrected like the ones the owner approved on 2026-12-09. Al-Ma'ida 106 reads «ذوا عَدل»; the page prints a kasra under the first letter, which is left out. Found by the strict Quran check of 2026-12-23; the page checked at 900 dpi or more."
+        }
+      ],
       "transcriber_notes": [
         "Printed from the foot of p. 425 to p. 426. A small verse-end circle is printed after «الآثمين»; written « . ». Zoomed: the kasra in «عِدل», «فى» and «نشترى» as printed. P. 426 ends with a row of stars."
       ]

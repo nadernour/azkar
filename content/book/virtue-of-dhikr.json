@@ -21,7 +21,19 @@
         "(*) [على «يبعثون»] من المعلوم أن تسبيح ذي النون في بطن الحوت كما جاء في قوله تعالى : ﴿ **وذا النون إذ ذهب مغاضبا فظن أن لن نقدر عليه فنادى فى الظلمات أن لا إله إلا أنت سبحانك إنى كنت من الظالمين** ﴾ الأنبياء ٧٨ .",
         "(**) [على «فكبِّر»] ذكر بعض المفسرين أن التكبير هنا هو اعتقاد أن الله أكبر فالخوف منه وحده إذ أن السورة مكية ومن أوائل السور التي تحث على الدعوة وتأمر بها لكن لا مانع أن تحمل على المعنيين والله أعلم ."
       ],
-      "corrections": [],
+      "corrections": [
+        {
+          "id": 13,
+          "field": "footnotes.0",
+          "printed": "الأنبياء ٧٨",
+          "corrected": "الأنبياء ٨٧",
+          "confidence": 0.95,
+          "status": "approved",
+          "decided_by": "auto",
+          "source": "transcriber",
+          "reason": "Transcriber's judgment: the verse quoted, «لا إله إلا أنت سبحانك إني كنت من الظالمين», is al-Anbiya 87, as p. 210 has it («الأنبياء ٨٧-٨٨»); the page prints the two digits swapped. Found by comparing every verse reference with the verse quoted (review of 2026-12-23)."
+        }
+      ],
       "transcriber_notes": [
         "The footnote cites «الأنبياء ٧٨» for the verse of Dhu al-Nun, as printed (it is verse 87)."
       ]
@@ -231,7 +243,7 @@
       "footnotes": [],
       "corrections": [],
       "transcriber_notes": [
-        "«سُمَيّ»: zoomed, the mark after the ya is a shadda.",
+        "«سُمَيّ»: the mark after the ya is a shadda with a stroke under it, a kasra or a tanween; it can't be told which (review of 2026-12-23).",
         "Takhrij: a small stroke over the nun of «وابن ماجه», likely a speck; not written."
       ]
     },

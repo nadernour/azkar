@@ -59,11 +59,23 @@
       "book_page": 161,
       "heading": "آداب قراءة القرآن",
       "kind": "verses",
-      "text": "قال الله عز وجل : ﴿ **وإذا قرئ القرآن فاستمعوا له وأنصتوا لعلكم ترحمون** ﴾ . وقال سبحانه : ﴿ **فإذا قرأت القرآن فاستعذ بالله من الشيطان الرجيم** ﴾ . وقال سبحانه : ﴿ **الله نزَّل أحسن الحديث كتابا متشابها مثانى تقشعُّر منه جلود الذين يخشون ربهم ثم تلين جلودهم وقلوبهم إلى ذكر الله ذلك هدى الله يهدى به من يشاء ومن يضلل الله فما له من هاد** ﴾ . وقال عز وجل : ﴿ **وإذا سمعوا ما أنزل إلى الرسول ترى أعينهم تفيض من الدمع مما عرفوا من الحق يقولون ربنا آمنا فاكتبنا مع الشاهدين** ﴾ .",
+      "text": "قال الله عز وجل : ﴿ **وإذا قرئ القرآن فاستمعوا له وأنصتوا لعلكم ترحمون** ﴾ . وقال سبحانه : ﴿ **فإذا قرأت القرآن فاستعذ بالله من الشيطان الرجيم** ﴾ . وقال سبحانه : ﴿ **الله نزَّل أحسن الحديث كتابا متشابها مثانى تقشعِّر منه جلود الذين يخشون ربهم ثم تلين جلودهم وقلوبهم إلى ذكر الله ذلك هدى الله يهدى به من يشاء ومن يضلل الله فما له من هاد** ﴾ . وقال عز وجل : ﴿ **وإذا سمعوا ما أنزل إلى الرسول ترى أعينهم تفيض من الدمع مما عرفوا من الحق يقولون ربنا آمنا فاكتبنا مع الشاهدين** ﴾ .",
       "footnotes": [],
-      "corrections": [],
+      "corrections": [
+        {
+          "id": 46,
+          "field": "text",
+          "printed": "تقشعِّر",
+          "corrected": "تقشعرُّ",
+          "confidence": 0.95,
+          "status": "approved",
+          "decided_by": "auto",
+          "source": "transcriber",
+          "reason": "Transcriber's judgment: a misprint in a Quran quotation, corrected like the ones the owner approved on 2026-12-09. Al-Zumar 23 reads «تَقشعِرُّ»: the ain has the kasra and the ra the shadda and damma; the page prints a shadda with a kasra together over the ain and nothing over the ra. Found by the strict Quran check of 2026-12-23; the page checked at 900 dpi or more."
+        }
+      ],
       "transcriber_notes": [
-        "Section heading with verses, before entry 249's sub-heading «النهي عن قراءة القرآن عند الاختلاف». The verse texts are bold. Printed so (zoomed): «قرئ» (ya seat without dots), «نزَّل», «تقشعُّر» (shadda and damma), «مثانى», «هدى», «يهدى»."
+        "Section heading with verses, before entry 249's sub-heading «النهي عن قراءة القرآن عند الاختلاف». The verse texts are bold. Printed so (zoomed): «قرئ» (ya seat without dots), «نزَّل», «تقشعِّر» (shadda and kasra, review of 2026-12-23), «مثانى», «هدى», «يهدى»."
       ]
     },
     {
@@ -999,6 +1011,17 @@
       "footnotes": [],
       "corrections": [
         {
+          "id": 48,
+          "field": "text",
+          "printed": "رجعوإ",
+          "corrected": "رجعوا",
+          "confidence": 0.95,
+          "status": "approved",
+          "decided_by": "auto",
+          "source": "transcriber",
+          "reason": "Transcriber's judgment: «رجعوا» ends in the plural's silent alif; the page prints a hamza on it. (Review of 2026-12-23.)"
+        },
+        {
           "id": 18,
           "field": "text",
           "printed": "على أصحابه",
@@ -1234,6 +1257,17 @@
           "status": "rejected",
           "decided_by": "owner",
           "reason": "Owner's review 2026-10-23 (decided by Claude at the owner's request): «واقرأ القرآن في شهر» is the wording of Bukhari 1978 and Abu Dawud 1388 for this hadith of Abd Allah ibn Amr; attested, so kept. Earlier evidence: Missing: the printed wording occurs nowhere (with 3 word(s) of context); the alternative is attested 2 time(s) in the collections and 3 on dorar.net; in the hadith text the wording of the cited source (bukhari 5052) is used."
+        },
+        {
+          "id": 47,
+          "field": "text",
+          "printed": "ألقني به",
+          "corrected": "القني به",
+          "confidence": 0.95,
+          "status": "approved",
+          "decided_by": "auto",
+          "source": "transcriber",
+          "reason": "Transcriber's judgment: the page prints a hamza on a joining alif; «القَني» is the command form of «لقيَ», answered by «فلقيته»; «ألقني» would mean «throw me». (Review of 2026-12-23.)"
         },
         {
           "id": 24,
@@ -1616,6 +1650,17 @@
         "(*) [على «أبو معمر»] قال الحافظ فتح ج٩ ص٥٤ : قوله : ( وقال أبو معمر : حدثنا عبد الوارث الخ ) أراد بهذا التعليق التصريح بالتحديث من محمد بن سيرين لهشام ومن معبد لمحمد ، فإنه في الإسناد الذي ساقه أولا بالعنعنة في الموضوعين وقد وصله الإسماعيلي من طريق محمد بن يحيى الذهلي عن أبي معمر كذلك ، وذكر أبو علي الجياني أنه وقع عند القابسي عن أبي زيد السند إلى محمد بن سيرين ( وحدثني معبد بن سيرين ) بواو العطف قال : والصواب حذفها ."
       ],
       "corrections": [
+        {
+          "id": 49,
+          "field": "text",
+          "printed": "برقيه",
+          "corrected": "برقية",
+          "confidence": 0.95,
+          "status": "approved",
+          "decided_by": "auto",
+          "source": "transcriber",
+          "reason": "Transcriber's judgment: the two dots of the final letter are missing on the page. (Review of 2026-12-23.)"
+        },
         {
           "id": 36,
           "field": "text",

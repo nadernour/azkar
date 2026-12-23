@@ -10,7 +10,9 @@ of a letter changes, never a word:
 
 - a final «ى» that is a ya is shown as «ي»;
 - a final «ي» that is an alif is shown as «ى»;
-- the old «ىء» is shown as «ئ» («هانىء»), or «يء» after a silent letter («شىء»).
+- the old «ىء» is shown as «ئ» («هانىء»), or «يء» after a silent letter («شىء»);
+- a dotted «يء» for «ئ» («هانيء») is shown as «ئ» where the table lists it; any other
+  «يء» («شيء», «يجيء») is right as it is.
 
 The vowels decide where the word has them: a fatha before the «ى» makes it an
 alif, a kasra a ya. Every other word is looked up in content/spelling.tsv,
@@ -75,8 +77,8 @@ def respell(word: str, shown: str) -> str:
         return word
     if old[:-1] == shown[:-1] and {old[-1], shown[-1]} == {ALIF, YA}:
         return LAST_YA.sub(lambda m: m[1] + shown[-1] + m[2], word)
-    if old.endswith(ALIF + HAMZA) and shown == old[:-2] + HAMZA_YA:
-        return re.sub(f"{ALIF}[{MARKS}]*{HAMZA}", HAMZA_YA, word)
+    if old.endswith((ALIF + HAMZA, YA + HAMZA)) and shown == old[:-2] + HAMZA_YA:
+        return re.sub(f"[{ALIF}{YA}][{MARKS}]*{HAMZA}", HAMZA_YA, word)
     if old.endswith(ALIF + HAMZA) and shown == old[:-2] + YA + HAMZA:
         return word.replace(ALIF, YA)
     raise SpellingError(f"«{old}» → «{shown}» changes more than the shape of a letter")
@@ -99,7 +101,7 @@ def modern(text: str) -> str:
 
     def show(i: int) -> str:
         word, old = found[i][0], plain[i]
-        if ALIF not in old and not old.endswith(YA):
+        if ALIF not in old and not old.endswith((YA, YA + HAMZA)):
             return word
         row = next((r for r in rows().get(old, []) if i >= r[1] and
                     plain[i - r[1]:i - r[1] + len(r[0])] == r[0]), None)
@@ -112,7 +114,7 @@ def modern(text: str) -> str:
                 raise SpellingError(f"the vowels of «{word}» contradict spelling.tsv, in «{context}»")
             used.add(" ".join(row[0]))
             return respell(word, row[2])
-        if old.endswith(YA) and vowels != ALIF:
+        if old.endswith(YA + HAMZA) or old.endswith(YA) and vowels != ALIF:
             return word
         raise SpellingError(f"«{word}» isn't in content/spelling.tsv, in «{context}»: read it there and add it")
 

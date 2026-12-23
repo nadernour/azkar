@@ -248,6 +248,17 @@
           "status": "rejected",
           "decided_by": "owner",
           "reason": "Owner's review 2026-10-23 (decided by Claude at the owner's request): «أبو يحيى الساجي» is Zakariyya ibn Yahya al-Saji, the Basran hafiz from whom Ibn al-Sunni narrates; the tool's «الحساني» is a guess from similar spellings. Ibn al-Sunni isn't in the databases. Earlier evidence: Substitution: the printed wording occurs nowhere (with 1 word(s) of context); the printed word exists nowhere in the collections; the alternative is attested 4 time(s) in the collections; it is part of a name, and the printed spelling is used in no narration; the OCR confirms the page prints it; asked rather than corrected automatically, because the entry's source isn't in the databases, so its wording can't be compared."
+        },
+        {
+          "id": 19,
+          "field": "text",
+          "printed": "استودعك",
+          "corrected": "أستودعك",
+          "confidence": 0.95,
+          "status": "approved",
+          "decided_by": "auto",
+          "source": "transcriber",
+          "reason": "Transcriber's judgment: the page prints the verb without its hamza, which would make it a joining alif and change how it is read; «أستودعك» is first person; entry 636 prints «أستودع» with its hamza. (Review of 2026-12-23.)"
         }
       ],
       "transcriber_notes": [
@@ -306,6 +317,28 @@
           "status": "approved",
           "decided_by": "owner",
           "reason": "Owner's review 2026-10-23 (decided by Claude at the owner's request): Ibn Umar's words are «ادن حتى أودعك كما كان رسول الله ﷺ يودعنا» in the Musnad (4295) and al-Tirmidhi 3443; «أودعك الله» occurs in no narration. Earlier evidence: Extra: the printed wording occurs nowhere (with 3 word(s) of context); the alternative is attested 1 time(s) in the collections and 6 on dorar.net; the OCR confirms the page prints it."
+        },
+        {
+          "id": 20,
+          "field": "text",
+          "printed": "فيقول : « استودع",
+          "corrected": "فيقول : « أستودع",
+          "confidence": 0.95,
+          "status": "approved",
+          "decided_by": "auto",
+          "source": "transcriber",
+          "reason": "Transcriber's judgment: the page prints the verb without its hamza, which would make it a joining alif and change how it is read; «أستودع» is first person; entry 636 prints it with its hamza. (Review of 2026-12-23.)"
+        },
+        {
+          "id": 21,
+          "field": "text",
+          "printed": "قال : « استودع",
+          "corrected": "قال : « أستودع",
+          "confidence": 0.95,
+          "status": "approved",
+          "decided_by": "auto",
+          "source": "transcriber",
+          "reason": "Transcriber's judgment: the page prints the verb without its hamza, which would make it a joining alif and change how it is read; «أستودع» is first person; entry 636 prints it with its hamza. (Review of 2026-12-23.)"
         }
       ],
       "transcriber_notes": [
@@ -326,7 +359,7 @@
         "volume": 10,
         "page": 425
       },
-      "text": "حدثنا حبان أخبرنا عبد الله عن خالد بن سعيد عن أبيه **عن أم خالد بنت خالد ابن سعيد قالت : أتيت رسول الله ﷺ معي أبي وعليّ قميص أصفر ، قال رسول الله ﷺ : « سَنَه سَنَه » . قال عبد الله : وهي بالحبشية حسنة ، قالت : فذهبت ألعب بخاتم النبوة فزبرني أبي قال رسول الله ﷺ : « دعها » ، ثم قال رسول الله ﷺ : « أبلي وأخلقي ، ثم أبلي وأخلقي ، ثم أبلي وأخلقي » قال عبد الله : فبقيت حتى ذكر يعني من بقائها .**",
+      "text": "حدثنا حبان أخبرنا عبد الله عن خالد بن سعيد عن أبيه **عن أم خالد بنت خالد ابن سعيد قالت : أتيت رسول الله ﷺ معي أبي وعليَّ قميص أصفر ، قال رسول الله ﷺ : « سَنَه سَنَه » . قال عبد الله : وهي بالحبشية حسنة ، قالت : فذهبت ألعب بخاتم النبوة فزبرني أبي قال رسول الله ﷺ : « دعها » ، ثم قال رسول الله ﷺ : « أبلي وأخلقي ، ثم أبلي وأخلقي ، ثم أبلي وأخلقي » قال عبد الله : فبقيت حتى ذكر يعني من بقائها .**",
       "grading": "صحيح",
       "takhrij": "وأخرجه أبو داود ج٤ ص٣١١ ، وابن السني رقم ٢٧٠ ، وأحمد ٦ / ٣٦٥ .",
       "footnotes": [
@@ -347,7 +380,7 @@
         }
       ],
       "transcriber_notes": [
-        "«وعليّ» zoomed: a shadda-like mark is printed over the ya. «سَنَه سَنَه» has printed fathas on sin and nun.",
+        "«وعليَّ»: a shadda and a fatha are printed over the ya (review of 2026-12-23). «سَنَه سَنَه» has printed fathas on sin and nun.",
         "In footnote (*), «خالد بن الزبير بن العوام» is as printed."
       ]
     },
@@ -364,7 +397,7 @@
       },
       "text": "حدثنا عمرو بن عون أخبرنا ابن المبارك عن الجريري عن أبي نضرة **عن أبي سعيد الخدري قال : كان رسول الله ﷺ إذا استجد ثوبا سماه باسمه ؛ إما قميصا أو عمامة ثم يقول : « اللهم لك الحمد أنت كسوتنيه أسألك من خيره وخير ما صنع له وأعوذ بك من شره وشر ما صنع له » .**",
       "grading": "صحيح",
-      "takhrij": "والترمذي وقال : حديث حسن ج٥ ص٤٦٠ تحفة ، وذكر هناك متابعة لابن المبارك تابعه القاسم بن مالك المزني عن الجريري ، وابن السني رقم ٢٧١ ، وأحمد ٣ / ٣٠ ، ٥٠ .",
+      "takhrij": "والترمذي وقال : حديث حسن . ج٥ ص٤٦٠ تحفة ، وذكر هناك متابعة لابن المبارك تابعه القاسم بن مالك المزني عن الجريري ، وابن السني رقم ٢٧١ ، وأحمد ٣ / ٣٠ ، ٥٠ .",
       "footnotes": [],
       "corrections": [],
       "transcriber_notes": [
@@ -568,13 +601,14 @@
         "volume": 5,
         "page": 328
       },
-      "text": "حدثنا أحمد بن محمد المروزي وسلمة يعني ابن شبيب قالا : حدثنا عبد الرزاق أخبرنا معمر عن الزهري قال : حدثني ثابت بن قيس **أن أبا هريرة قال : سمعت رسول الله ﷺ يقول : « الريح من روح الله » قال سلمة : « فروح الله تأتي بالرحمة وتأتي بالعذاب فإذا رأيتموها فلا تسبوها وسلوا الله من خيرها واستعيذوا بالله من شرها » .**",
+      "text": "حدثنا أحمد بن محمد المروزي وسلمة يعني ابن شبيب قالا : حدثنا عبد الرزاق أخبرنا معمر عن الزهري قال : حدثني ثابت بن قيس **أن أبا هريرة قال : سمعت رسول الله ﷺ يقول : « الريح من روح الله » - قال سلمة فروح الله - تأتي بالرحمة وتأتي بالعذاب فإذا رأيتموها فلا تسبوها وسلوا الله من خيرها واستعيذوا بالله من شرها » .**",
       "grading": "صحيح",
       "takhrij": "وأخرجه ابن ماجه ٣٧٢٧ ، وعزاه المزي في الأطراف للنسائيّ ، وأخرجه أحمد ٢ / ٢٦٨ ، ٤٠٩ ، ٥١٨ .",
       "footnotes": [],
       "corrections": [],
       "transcriber_notes": [
-        "The scan of p. 405 has heavy mirrored bleed-through; the print was read on zoomed crops. Where bold begins in the chain is hard to see through it; bold is marked from «أن أبا هريرة»."
+        "The scan of p. 405 has heavy mirrored bleed-through; the print was read on zoomed crops. Where bold begins in the chain is hard to see through it; bold is marked from «أن أبا هريرة».",
+        "The page sets the remark on Salama's wording between dashes, «- قال سلمة فروح الله -», with no colon or quotation mark in it (seen after removing the mirrored text of p. 406, review of 2026-12-23); it had been transcribed «قال سلمة : « فروح الله». The quotation marks are as printed: one pair around «الريح من روح الله» and a closing one at the end."
       ]
     },
     {
@@ -741,12 +775,12 @@
       "grading": null,
       "takhrij": "وأبو داود رقم ٥١٠٠ كتاب الأدب باب ما جاء في المطر ، وأخرجه أحمد ٣ / ١٣٣ ، ٢٦٧ .",
       "footnotes": [
-        "(*) [على «تعالى»] هذا الحديث - وإن كان رواه مسلم - إلا أنه من رواية جعفر عن ثابت وفيها ضعف ."
+        "(*) [على «مسلم» في العزو] هذا الحديث - وإن كان رواه مسلم - إلا أنه من رواية جعفر عن ثابت وفيها ضعف ."
       ],
       "corrections": [],
       "transcriber_notes": [
         "No grading is printed after this entry; the next heading follows the text directly.",
-        "The (*) footnote's marker in the text can't be seen through the bleed-through; it is anchored on the end of the hadith."
+        "The (*) footnote's marker is printed after «مسلم» in the citation line (seen after removing the mirrored text of p. 407, review of 2026-12-23); it had been anchored on the end of the hadith."
       ]
     },
     {
@@ -754,11 +788,11 @@
       "book_page": 408,
       "heading": "ما يقال عند رؤية القمر",
       "label": null,
-      "citation": "قال الترمذي ج٩ ص٢٠٣ تحفة",
+      "citation": "قال الترمذي ج٩ ص٣٠٢ تحفة",
       "source": {
         "collection": "tirmidhi",
         "volume": 9,
-        "page": 203
+        "page": 302
       },
       "text": "حدثنا محمد بن المثنى أخبرنا عبد الملك بن عمرو عن ابن أبي ذئب عن الحارث بن عبد الرحمن عن أبي سلمة **عن عائشة أن النبي ﷺ نظر إلى القمر فقال : « يا عائشة استعيذي بالله من شر هذا فإن هذا هو الغاسق إذا وقب » .**",
       "grading": "حسن",
@@ -766,7 +800,7 @@
       "footnotes": [],
       "corrections": [],
       "transcriber_notes": [
-        "Citation digits zoomed: «ج٩ ص٢٠٣»."
+        "The citation reads «ج٩ ص٣٠٢»: the digits were compared with clean ones of the same type after removing the mirrored text of p. 407 (review of 2026-12-23); they had been read «ص٢٠٣». Page 302 also fits the order of the edition: entry 654's hadith, a later one, is on page 394."
       ]
     },
     {
@@ -904,7 +938,7 @@
       },
       "text": "حدثنا عبد الله بن محمد بن يحيى أبو محمد حدثنا علي بن الحسن أخبرني الحسين ابن واقد **حدثنا مروان يعني ابن سالم المقفع - قال - : رأيت ابن عمر يقبض على لحيته فيقطع ما زاد على الكف وقال : كان رسول الله ﷺ إذا أفطر قال : « ذهب الظمأ وابتلت العروق وثبت الأجر إن شاء الله » .**",
       "grading": "حسن",
-      "takhrij": "وأخرجه الدارقطني ص ١٨٥ ج ٢ وقال : تفرد به الحسين بن واقد وإسناده حسن . والبيهقي ٤ / ٢٣٩ ، والحاكم ١ / ٤٢٢ وقال : هذا حديث صحيح على شرط الشيخين فقد احتجا بالحسين بن واقد ومروان بن المقفع . أما الذهبي فقد أشار إلى أنه على شرط البخاري وأشار إلى أنه احتج بمروان ، والحديث عزاه الشيخ ناصر الألباني إلى النسائي في السنن الكبرى ق٦٢/١ ، وأخرجه ابن السني رقم ٤٧٩ .",
+      "takhrij": "وأخرجه الدارقطني ص ١٨٥ ج ٢ وقال : تفرد به الحسين بن واقد وإسناده حسن . والبيهقي ٤ / ٢٣٩ ، والحاكم ١ / ٤٢٢ وقال : هذا حديث صحيح على شرط الشيخين فقد احتجا بالحسين بن واقد ومروان بن المقفع . أما الذهبي فقد أشار إلى أنه على شرط البخاري وأشار إلى أنه احتج بمروان ، والحديث عزاه الشيخ ناصر الألباني إلى النسائي في السنن الكبرى ق٦٦/١ ، وأخرجه ابن السني رقم ٢٤٧٩ .",
       "footnotes": [
         "(****) [على «علي بن الحسن»] هو علي بن الحسن بن شقيق كما في رواية الدارقطني .",
         "(*****) [على «هذا حديث صحيح»] الحديث أخرجه الشيخ ناصر في الإرواء رقم ٩٢٠ وحسنه وتعقب قول الحاكم أن الحديث على شرط الشيخين ورده . قلت : الحديث في سنده مروان بن سالم المقفع قال الحافظ فيه : في التقريب مقبول وفي التهذيب روى عنه الحسين بن واقد وعزرة بن ثابت ذكره ابن حبان في الثقات ، ولكننا في تحسين هذا الحديث عولنا على قول الدارقطني له ."
@@ -913,7 +947,7 @@
       "transcriber_notes": [
         "The takhrij runs from p. 411 onto p. 412 («=») and is joined. Footnote (*****) is printed on «صحيح» inside the takhrij.",
         "The paragraph «قلت : الحديث في سنده مروان …» follows a short rule after footnote (*****) and is joined into it (as in entry 644).",
-        "The scan of p. 412 has heavy mirrored bleed-through; «ق٦٢/١» and «رقم ٤٧٩» were read on zoomed crops through it. A bracket-like mark before «تحسين» is bleed-through.",
+        "The scan of p. 412 has heavy mirrored bleed-through; «ق٦٦/١» and «رقم ٢٤٧٩» were read after removing the mirrored text of p. 411, each digit compared with clean ones of the same type (review of 2026-12-23); they had been read «ق٦٢/١» and «رقم ٤٧٩». «٢٤٧٩» is as printed but can't be right: the book cites no number above ٩٢٢ from Ibn al-Sunni, so it is probably «٤٧٩» with a digit too many. A bracket-like mark before «تحسين» is bleed-through.",
         "«- قال -» between dashes is as printed. Bold is marked from «حدثنا مروان»."
       ]
     },
@@ -932,7 +966,7 @@
       "takhrij": null,
       "footnotes": [
         "(******) [على «سعيد»] الظاهر أنه تصحيف حيث إنه لا يوجد صحابي اسمه سعيد بن حكيم وبمراجعة ترجمة حكيم ابن حزام وجد أن من الرواة عنه هو ولده حزام كما في الإصابة وأسد الغابة والتهذيب بل ولا من الرواة .",
-        "(*******) [على «حسن»] حيث إن له شاهدا في عمل اليوم والليلة رقم ٢٠٤ قال : أخبرنا أبو يعلى ثنا يحيى بن عبد الحميد الحماني ثنا عبد العزيز بن سليمان بن الغسيل ثنا مسلمة بن خالد الأنصاري عن أبي أمامة بن سهل بن حنيف عن أبيه قال : قال رسول الله ﷺ : « ما يمنع أحدكم إذا رأى من أخيه ما يعجبه في نفسه وماله فليبرك عليه فإن العين حق » . وشاهدا آخر رقم ٢٠٥ عمل اليوم والليلة أيضا قال : أخبرنا أبو عبد الرحمن أن إسحاق ابن إبراهيم أنبأنا معاوية بن هشام ثنا عمار بن رزيق عن عبد الله بن عيسى عن أمية بن هند عن عبد الله بن عامر بن ربيعة عن أبيه قال : خرجت أنا وسهل بن حنيف فوجدنا غديرا وكان أحدنا يستحي أن يراه أحد فاستتر مني ونزع جبة عليه ودخل الماء فنظرت إليه نظرة وأعجبني خلقه فأصبته بعيني فأخذته نافضة فدعوته فلم يجبني فأتيت رسول الله ﷺ فأخبرته فقال : « قم بنا » فأتاه فرفع عن ساقه حتى كأني أنظر إلى بياض وضح ساقه وهو يخوض الماء فأتاه فقال : « اللهم اذهب عنه حرها ووصبها » ثم قال : قم فقال رسول الله ﷺ : « إذا رأى أحدكم من نفسه وماله وأخيه ما يعجبه فليدع بالبركة » . وأخرجه ابن ماجه ٣٥٠٩ بزيادة . وشاهدا ثالثا رقم ٢٠٦ أخبرني محمد بن أحمد بن المهاجر وجعفر بن عيسى الحلواني ثنا عياش بن محمد بن محمد بن حجاج بن نصير ثنا أبو بكر الهذلي - عبد الله - عن ثمامة بن عبد الله بن أنس بن مالك أن رسول الله ﷺ قال : « من رأى شيئا فأعجبه فقال : ما شاء الله لا قوة إلا بالله لم تضره العين » ."
+        "(*******) [على «حسن»] حيث إن له شاهدا في عمل اليوم والليلة رقم ٢٠٤ قال : أخبرنا أبو يعلي ثنا يحيى بن عبد الحميد الحماني ثنا عبد العزيز بن سليمان بن الغسيل ثنا مسلمة بن خالد الأنصاري عن أبي أمامة بن سهل بن حنيف عن أبيه قال : قال رسول الله ﷺ : « ما يمنع أحدكم إذا رأى من أخيه ما يعجبه في نفسه وماله فليبرك عليه فإن العين حق » . وشاهدا آخر رقم ٢٠٥ عمل اليوم والليلة أيضا قال : أخبرنا أبو عبد الرحمن أن إسحاق ابن إبراهيم أنبأنا معاوية بن هشام ثنا عمار بن رزيق عن عبد الله بن عيسى عن أمية بن هند عن عبد الله بن عامر بن ربيعة عن أبيه قال : خرجت أنا وسهل بن حنيف فوجدنا غديرا وكان أحدنا يستحي أن يراه أحد فاستتر مني ونزع جبة عليه ودخل الماء فنظرت إليه نظرة وأعجبني خلقه فأصبته بعيني فأخذته نافضة فدعوته فلم يجبني فأتيت رسول الله ﷺ فأخبرته فقال : « قم بنا » فأتاه فرفع عن ساقه حتى كأني أنظر إلى بياض وضح ساقه وهو يخوض الماء فأتاه فقال : « اللهم اذهب عنه حرها ووصبها » ثم قال : قم فقال رسول الله ﷺ : « إذا رأى أحدكم من نفسه وماله وأخيه ما يعجبه فليدع بالبركة » . وأخرجه ابن ماجه ٣٥٠٩ بزيادة . وشاهدا ثالثا رقم ٢٠٦ أخبرني محمد بن أحمد بن المهاجر وجعفر بن عيسى الحلواني ثنا عياش بن محمد بن محمد بن حجاج بن نصير ثنا أبو بكر الهذلي - عبد الله - عن ثمامة بن عبد الله بن أنس بن مالك أن رسول الله ﷺ قال : « من رأى شيئا فأعجبه فقال : ما شاء الله لا قوة إلا بالله لم تصبه العين » ."
       ],
       "corrections": [
         {
@@ -952,7 +986,7 @@
         "«عبد الحميد محمد الحراني» is printed without «بن» (checked on the scan); corrected by hand (correction 16).",
         "No source-reference footnote numbered (٦٦٠) is printed. Footnote (*******) is printed on the grading and runs from p. 412 onto p. 413 («=»); it is joined.",
         "«يقول» before «سمعت سعيد» is printed stretched with a kashida; written without it. «- مسعود -» between dashes is as printed.",
-        "«فليبرك» and «تضره» in footnote (*******) are as printed through the bleed-through."
+        "«فليبرك» in footnote (*******) is as printed through the bleed-through. The footnote ends «لم تصبه العين», and «أبو يعلي» has a dotted ya (read with the mirrored text of p. 411 removed, review of 2026-12-23); they had been transcribed «تضره» and «يعلى»."
       ]
     },
     {

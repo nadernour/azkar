@@ -119,6 +119,17 @@
       "footnotes": [],
       "corrections": [
         {
+          "id": 10,
+          "field": "text",
+          "printed": "أحمرت",
+          "corrected": "احمرت",
+          "confidence": 0.95,
+          "status": "approved",
+          "decided_by": "auto",
+          "source": "transcriber",
+          "reason": "Transcriber's judgment: the page prints a hamza on a joining alif; «احمرّت» is of the form «افعلّ». (Review of 2026-12-23.)"
+        },
+        {
           "id": 1,
           "field": "text",
           "printed": "يهدي",
@@ -197,7 +208,7 @@
     {
       "number": 577,
       "book_page": 359,
-      "heading": "القراءة في صلاة الجمعة",
+      "heading": "ذكر الله بعد الانتهاء من صلاة الجمعة",
       "label": null,
       "citation": "قال الإمام مسلم ج٦ ص١٦٦",
       "source": {
@@ -220,10 +231,22 @@
           "decided_by": "auto",
           "source": "transcriber",
           "reason": "Transcriber's judgment: the narrator is Amr al-Naqid: «عمرو الناقد» in the cited hadith (muslim 878.03), in all 181 narrations and in entries 152, 271, 329 and 463; «بن» was added in print. Found on 2026-12-12, when the entry's narrations were matched one by one; the scan (p. 359) prints it so."
+        },
+        {
+          "id": 8,
+          "field": "heading",
+          "printed": "ذكر الله بعد الانتهاء من صلاة الجمعة",
+          "corrected": "القراءة في صلاة الجمعة",
+          "confidence": 0.9,
+          "status": "approved",
+          "decided_by": "auto",
+          "source": "transcriber",
+          "reason": "Transcriber's judgment: the entry is on what is recited in the Friday prayer and goes with entry 576 under «القراءة في صلاة الجمعة»; the heading «ذكر الله بعد الانتهاء من صلاة الجمعة» is printed between the two, over a verse. The same case as entries 40–43."
         }
       ],
       "transcriber_notes": [
-        "Runs from p. 359 onto p. 360. A further chain without an entry number of its own («وحدثنا عمرو بن الناقد …») is kept in text as printed."
+        "Runs from p. 359 onto p. 360. A further chain without an entry number of its own («وحدثنا عمرو بن الناقد …») is kept in text as printed.",
+        "The heading printed above the entry is «ذكر الله بعد الانتهاء من صلاة الجمعة» (with a verse, p. 359); the transcription had given the entry the heading before it without saying so (review of 2026-12-23)."
       ]
     },
     {
@@ -241,7 +264,19 @@
       "grading": "صحيح بشواهده",
       "takhrij": "وقال : حديث صحيح على شرط مسلم و لم يخرجاه .",
       "footnotes": [],
-      "corrections": [],
+      "corrections": [
+        {
+          "id": 9,
+          "field": "text",
+          "printed": "استغفرك وأتوب",
+          "corrected": "أستغفرك وأتوب",
+          "confidence": 0.95,
+          "status": "approved",
+          "decided_by": "auto",
+          "source": "transcriber",
+          "reason": "Transcriber's judgment: the page prints the verb without its hamza, which would make it a joining alif and change how it is read; «أستغفرك وأتوب إليك» is first person, as entry 692 prints it. (Review of 2026-12-23.)"
+        }
+      ],
       "transcriber_notes": [
         "Zoomed: «المقرىء» is printed with a dotless ya and a hamza after it; «استغفرك» without a hamza on the alif."
       ]

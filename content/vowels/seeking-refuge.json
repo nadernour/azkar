@@ -332,6 +332,13 @@
     },
     {
       "entry": 207,
+      "word": 25,
+      "vocalized": "الآَخَرَانِ",
+      "reading": "الآخَرَانِ",
+      "reason": "The database writes a fatha after the madda, which already holds it."
+    },
+    {
+      "entry": 207,
       "word": 56,
       "vocalized": "يَقُولُ",
       "reading": "يَقُولُ",

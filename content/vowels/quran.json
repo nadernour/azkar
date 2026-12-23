@@ -752,6 +752,13 @@
     },
     {
       "entry": 245,
+      "word": 39,
+      "vocalized": "الْكَهْف",
+      "reading": "الْكَهْفِ",
+      "reason": "The database leaves out the last vowel; «سورة الكهف» is a genitive."
+    },
+    {
+      "entry": 245,
       "word": 42,
       "vocalized": "الدَّجَّالِ",
       "reading": "الدَّجَّالِ",
@@ -791,6 +798,13 @@
       "vocalized": "هَمَّامٌ",
       "reading": "هَمَّامٌ",
       "reason": "The ending doesn't depend on the difference nearby (book «وقال», database «و قَالَ»)."
+    },
+    {
+      "entry": 245,
+      "word": 87,
+      "vocalized": "الْكَهْف",
+      "reading": "الْكَهْفِ",
+      "reason": "The database leaves out the last vowel; the same phrase has it at word 81."
     },
     {
       "entry": 246,
@@ -1046,6 +1060,13 @@
     },
     {
       "entry": 254,
+      "word": 190,
+      "vocalized": "كَرَاهِيةَ",
+      "reading": "كَرَاهِيَةَ",
+      "reason": "The database leaves out the fatha of the ya."
+    },
+    {
+      "entry": 254,
       "word": 208,
       "vocalized": "ثَلاَثٍ",
       "reading": "ثَلاَثٍ",
@@ -1176,6 +1197,13 @@
       "vocalized": "عُبَيْدَةَ",
       "reading": "عَبِيدَةَ",
       "reason": "The narrator between Ibrahim al-Nakha'i and Ibn Mas'ud is 'Abida al-Salmani, «عَبِيدة», as Open-Hadith-Data reads it; the database's «عُبَيْدة» is another name."
+    },
+    {
+      "entry": 260,
+      "word": 34,
+      "vocalized": "أقْرَأُ",
+      "reading": "أَقْرَأُ",
+      "reason": "The database has the question «آقْرَأُ»; the book prints «أقرأ», whose hamza needs its own fatha."
     },
     {
       "entry": 261,
@@ -1379,6 +1407,13 @@
       "vocalized": "مَعْبَدُ",
       "reading": "مَعْبَدُ",
       "reason": "The ending doesn't depend on the difference nearby (book «حدثنا», database «حَدَّثَنِي»)."
+    },
+    {
+      "entry": 267,
+      "word": 37,
+      "vocalized": "أقْرَأُ",
+      "reading": "أَقْرَأُ",
+      "reason": "The database has the question «آقْرَأُ»; the book prints «أقرأ», whose hamza needs its own fatha."
     },
     {
       "entry": 268,

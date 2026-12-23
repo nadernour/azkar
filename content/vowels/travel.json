@@ -261,6 +261,13 @@
       "reason": "The ending doesn't depend on the difference nearby (book «∅», database «حَدَّثَنَا سَعِيدٌ،»)."
     },
     {
+      "entry": 643,
+      "word": 58,
+      "vocalized": "أتَى",
+      "reading": "أَتَى",
+      "reason": "The database has «آتَى»; the book prints «أتى», whose hamza needs its own fatha."
+    },
+    {
       "entry": 644,
       "word": 0,
       "vocalized": "حَدَّثَنَا",

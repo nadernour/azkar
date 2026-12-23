@@ -97,10 +97,22 @@
       "grading": "صحيح لغيره",
       "takhrij": "وأخرج الحاكم الجزء الأول منه « رغم أنف رجل ذكرت عنده فلم يصل علي » . ج١ ص٥٤٩ ، وأحمد ٢ / ٢٥٤ .",
       "footnotes": [
-        "(*) [على «حسن»] قال المباركفوري : وأخرجه ابن حبان في صحيحه والحاكم في مستدركه وقال : صحيح . والبزار في مسنده .",
+        "(*) [على «حسن»] قال المياركفوري : وأخرجه ابن حبان في صحيحه والحاكم في مستدركه وقال : صحيح . والبزار في مسنده .",
         "(**) [على «صحيح لغيره»] حيث إن له شاهدا من حديث كعب بن عجرة أخرجه الحاكم ج٤ ص١٥٣ وقال : صحيح الإسناد . ووافقه على تصحيحه الذهبي . إلا أن فيه إسحاق بن كعب بن عجرة قال فيه الحافظ : مجهول الحال . وقال الذهبي في الميزان : تابعي مستور . فيصلح شاهدا للأول ."
       ],
-      "corrections": [],
+      "corrections": [
+        {
+          "id": 6,
+          "field": "footnotes.0",
+          "printed": "المياركفوري",
+          "corrected": "المباركفوري",
+          "confidence": 0.95,
+          "status": "approved",
+          "decided_by": "auto",
+          "source": "transcriber",
+          "reason": "Transcriber's judgment: the author of Tuhfat al-Ahwadhi is al-Mubarakfuri; the ba is printed with two dots."
+        }
+      ],
       "transcriber_notes": [
         "«قال : رسول الله ﷺ» is printed without a second «قال»; kept as printed.",
         "Al-Tirmidhi's remarks after the hadith («وفي الباب … في ذلك المجلس .») are printed in regular type before the grading and kept in the text; footnote (*) is on «حسن» in them."
@@ -230,7 +242,19 @@
       "footnotes": [
         "(*) [على «وعلى آل إبراهيم»] ذكر ابن القيم في كتابه « جلاء الأفهام في الصلاة على خير الأنام » الفصل السابع ص ١٧١-١٧٢ ما نصه : ( أن أكثر الأحاديث الصحاح والحسان - بل كلها - صريحة بذكر النبي ﷺ وذكر آله وأما في حق المشبه به وهو إبراهيم وآله فإنما جاءت بذكر آل إبراهيم أو بذكره فقط دون ذكر آله ولم يجيء حديث صحيح فيه لفظ إبراهيم وآل إبراهيم كما تظاهرت على ذلك لفظ محمد وآل محمد ) وجعل - رحمه الله - هذا نكتة . قلت : قد رأيت في متن الحديث ذكر إبراهيم وآل إبراهيم فلا وجه لما قاله ابن القيم وسبحان الله الذي لا تخفى عليه خافية ولا يعزب عنه مثقال ذرة في السموات ولا في الأرض !!! ."
       ],
-      "corrections": [],
+      "corrections": [
+        {
+          "id": 7,
+          "field": "text",
+          "printed": "فاهدها",
+          "corrected": "فأهدها",
+          "confidence": 0.95,
+          "status": "approved",
+          "decided_by": "auto",
+          "source": "transcriber",
+          "reason": "Transcriber's judgment: the page prints the verb without its hamza, which would make it a joining alif and change how it is read; «أهدِها» is the command form of «أهدى», said after «ألا أهدي لك هدية». (Review of 2026-12-23.)"
+        }
+      ],
       "transcriber_notes": [
         "Printed under the number «(١)» above the citation.",
         "The grading of this Bukhari entry is printed «حسن»; kept as printed.",

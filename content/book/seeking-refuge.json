@@ -176,7 +176,8 @@
         }
       ],
       "transcriber_notes": [
-        "The text breaks off at the foot of p. 128 («ثم أكثر أن يقول :»); p. 129 opens with a new heading and entry 195. The rest of the hadith, the grading and the source footnote are not printed, so grading and takhrij are null."
+        "The text breaks off at the foot of p. 128 («ثم أكثر أن يقول :»); p. 129 opens with a new heading and entry 195. The rest of the hadith, the grading and the source footnote are not printed, so grading and takhrij are null.",
+        "The citation is printed «ج١١ ص٢١» (zoomed), but this is hadith 540 of Sahih al-Bukhari, which stands between hadith 401 (Fath vol. 1 p. 503, entry 105) and hadith 616 (vol. 2 p. 97, entry 53). Probably a misprint for «ج٢ ص٢١». No correction proposed: the app shows the hadith number from the match. (Review of 2026-12-23.)"
       ]
     },
     {
@@ -215,7 +216,7 @@
       },
       "text": "حدثنا الحميدي حدثنا سفيان حدثنا موسى بن عقبة قال : **سمعت أم خالد بنت خالد ، قال : ولم أسمع أحدًا سمع من النبي ﷺ غيرها ، قالت : سمعت النبي ﷺ يتعوذ من عذاب القبر .**",
       "grading": "صحيح",
-      "takhrij": "وعزاه المزي في الأُطراف للنسائيّ .",
+      "takhrij": "وعزاه المزي في الأطراف للنسائيّ .",
       "footnotes": [],
       "corrections": [],
       "transcriber_notes": []
@@ -374,10 +375,22 @@
       "grading": "صحيح",
       "takhrij": "وأخرجه أحمد ١ / ١٨٣ ، ١٨٦ ، والترمذي في الدعوات باب ٣٧ ، والنسائيّ في الاستعاذة ( ٥ ) .",
       "footnotes": [
-        "(***) [على «البخل» في العنوان] قال محمد فؤاد عبد الباقي في تعليقه على صحيح مسلم ص٢٠٨٠ : أما استعاذته ﷺ من الجبن والبخل فلما فيهما من التقصير عن أداء الواجبات والقيام بحقوق الله وإزالة المنكر والإغلاظ على العصاة ، ولأنه بشجاعة النفس وقوتها المعتدلة تتم العبادات ويقوم بنصر المظلوم والجهاد ، وبالسلامة من البخل يقوم بحقوق المال وينبعث للإنفاق والجهد ومكارم الأخلاق ويمتنع من الطمع فيما ليس له .",
-        "(*) [على «فتنة الدجال»] قال الحافظ فتح ج١١ ص١٧٩ : قوله « وأعوذ بك من فتنة الدنيا » كذا للأكثر وأخرجه أحمد عن روح عن شعبة وزاد في رواية آدم الماضية قريبا عن شعبة « يعني فتنة الدجال » وحكى الكرماني أن هذا التفسير من كلام شعبة وليس كما قال فقد بيّن يحيى بن أبي كثير عن شعبة أنه من كلام عبد الملك بن عمير راوي الخبر . أخرجه الإسماعيلي من طريقه ولفظه قال شعبة : فسألت عبد الملك بن عمير عن فتنة الدنيا ، فقال : الدجال ."
+        "(***) [على «البخل» في العنوان] قال محمد فؤاد عبد الباقي في تعليقه على صحيح مسلم ص٢٠٨٠ : أما استعاذته ﷺ من الجبن والبخل فلما فيهما من التقصير عن آداء الواجبات والقيام بحقوق الله وإزالة المنكر والإغلاظ على العصاة ، ولأنه بشجاعة النفس وقوتها المعتدلة تتم العبادات ويقوم بنصر المظلوم والجهاد ، وبالسلامة من البخل يقوم بحقوق المال وينبعث للإنفاق والجهد ومكارم الأخلاق ويمتنع من الطمع فيما ليس له .",
+        "(*) [على «فتنة الدجال»] قال الحافظ فتح ج١١ ص١٧٩ : قوله « وأعوذ بك من فتنة الدنيا » كذا للأكثر وأخرجه أحمد عن روح عن شعبة وزاد في رواية آدم الماضية قريبا عن شعبة « يعني فتنة الدجال » وحكى الكرماني أن هذا التفسير من كلام شعبة وليس كما قال فقد بيَّن يحيى بن أبي كثير عن شعبة أنه من كلام عبد الملك بن عمير راوي الخبر . أخرجه الإسماعيلي من طريقه ولفظه قال شعبة : فسألت عبد الملك بن عمير عن فتنة الدنيا ، فقال : الدجال ."
       ],
-      "corrections": [],
+      "corrections": [
+        {
+          "id": 8,
+          "field": "footnotes.0",
+          "printed": "آداء",
+          "corrected": "أداء",
+          "confidence": 0.95,
+          "status": "approved",
+          "decided_by": "auto",
+          "source": "transcriber",
+          "reason": "Transcriber's judgment: «أداء الواجبات» is the only word that fits; the page prints a madda for the hamza."
+        }
+      ],
       "transcriber_notes": [
         "The hadith runs from p. 134 onto p. 135 and has no quotation marks. The heading's footnote (***) is on p. 134; the (*) footnote on p. 135. The source footnote starts on p. 134 and ends on p. 135 («=»); joined."
       ]
@@ -397,11 +410,11 @@
       "grading": "صحيح",
       "takhrij": "ورواه مسلم ج٢ ص١٥٤ نووي ، وأبو داود في السنن ، وعزاه المزي في الأطراف للنسائيّ في اليوم والليلة .",
       "footnotes": [
-        "(***) [على «مسلم» في التخريج] في إحدى روايات مسلم بسند صحيح ج٢ ص١٥١ « فمن وجد من ذلك شيئا فليقل : امنت بالله » ."
+        "(***) [على «مسلم» في التخريج] في إحدى روايات مسلم بسند صحيح ج٢ ص١٥١ « فمن وجد من ذلك شيئا فليقل : آمنت بالله » ."
       ],
       "corrections": [],
       "transcriber_notes": [
-        "The citation and chain are on p. 135, the hadith on p. 136. The (***) footnote is on the word «مسلم» inside the source footnote (p. 135). «امنت» is printed without madda (zoomed at 1300 dpi); kept as printed."
+        "The citation and chain are on p. 135, the hadith on p. 136. The (***) footnote is on the word «مسلم» inside the source footnote (p. 135)."
       ]
     },
     {

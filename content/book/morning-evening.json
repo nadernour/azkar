@@ -74,7 +74,19 @@
       "grading": "حسن",
       "takhrij": "وأخرجه أبو داود في الأدب باب ١١٠ حديث رقم ٥٠٩١ ، والترمذي في الدعوات رقم ٣٤٦٩ وقال : حديث حسن صحيح غريب . وعزاه المزي إلى النسائيّ في اليوم والليلة ، وأحمد ٢ / ٣٧١ .",
       "footnotes": [],
-      "corrections": [],
+      "corrections": [
+        {
+          "id": 6,
+          "field": "text",
+          "printed": "مائه مرة",
+          "corrected": "مائة مرة",
+          "confidence": 0.95,
+          "status": "approved",
+          "decided_by": "auto",
+          "source": "transcriber",
+          "reason": "Transcriber's judgment: the two dots of the final letter are missing on the page. (Review of 2026-12-23.)"
+        }
+      ],
       "transcriber_notes": [
         "«مائه» is printed with a final «ه» without dots (compare «مرة» next to it), kept as printed."
       ]
