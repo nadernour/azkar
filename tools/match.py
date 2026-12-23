@@ -14,6 +14,13 @@ holds much more than the book quotes (e.g. extra chains of narrators).
 The cited collection is searched in hadith-api first (standard numbering).
 Open-Hadith-Data is used only when hadith-api has no match, which covers
 hadith-api's gaps and the collections it lacks (Ahmad, al-Darimi).
+
+Narrations. An entry can quote further narrations after its first one, and the
+match above fits only one of them. Where the layer marks an entry's parts
+(content/layer/<name>.json, docs/layer.md), each narration is matched again on
+its own words, without the remarks between them: the first in the cited
+collection, the others in every collection. Only firm matches are kept, in
+"narrations", for tools/vocalize.py and the build.
 """
 
 import argparse
@@ -28,6 +35,7 @@ from fetch_hadith import (HADITH_API_COLLECTIONS, OPEN_HADITH_FILES,
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT_DIR = ROOT / "content" / "matches"
+LAYER_DIR = ROOT / "content" / "layer"
 # Collections whose standard numbers sunnah.com links use.
 SUNNAH_LINKS = {"bukhari", "muslim", "abudawud", "tirmidhi", "nasai", "ibnmajah"}
 
@@ -113,6 +121,32 @@ def decide(ranked: list[dict]) -> tuple[str, dict | None, list[dict]]:
     return "matched", best, duplicates
 
 
+def narration_words(name: str) -> dict[int, dict[int, list[int]]]:
+    """{entry: {narration: its word numbers}} for the entries whose parts the layer marks."""
+    path = LAYER_DIR / f"{name}.json"
+    if not path.exists():
+        return {}
+    out: dict[int, dict[int, list[int]]] = {}
+    for item in json.loads(path.read_text(encoding="utf-8"))["entries"]:
+        for part in item.get("parts") or []:
+            if part["kind"] != "remark":
+                words_ = out.setdefault(item["entry"], {}).setdefault(part["narration"], [])
+                words_ += [i for a, b in part["words"] for i in range(a, b + 1)]
+    return out
+
+
+def match_narrations(entry: dict, narrations: dict[int, list[int]], rows: list[dict]) -> list[dict]:
+    """The firm match of each narration, the same hadith in hadith-api first."""
+    tokens, out = corrected(entry, "text").split(), []
+    for n, indexes in sorted(narrations.items()):
+        own = pairs(words(" ".join(tokens[i] for i in indexes)))
+        where = [r for r in rows if n > 1 or r["collection"] == entry["source"]["collection"]]
+        best = next(iter(rank(own, where)), None) if own else None
+        if best and best["containment"] >= MATCHED:
+            out.append({"narration": n, "match": public(best)})
+    return out
+
+
 def public(c: dict | None) -> dict | None:
     return None if c is None else {k: v for k, v in c.items() if k != "pairs"}
 
@@ -133,6 +167,7 @@ def main() -> None:
     # collections hadith-api lacks, so the same hadith isn't listed twice.
     elsewhere_rows = api_rows + [r for r in open_rows if r["collection"] not in HADITH_API_COLLECTIONS]
 
+    narrations = narration_words(args.name)
     results = []
     for entry in book["entries"]:
         entry_pairs = pairs(words(corrected(entry, "text")))
@@ -157,6 +192,8 @@ def main() -> None:
             "same_text_also_at": [label(c) for c in duplicates],
             "alternatives": [public(c) for c in alternatives],
             "other_collections": [public(c) for c in elsewhere],
+            **({"narrations": match_narrations(entry, narrations[entry["number"]], api_rows + open_rows)}
+               if entry["number"] in narrations else {}),
             "review": {"confirmed": None, "note": None},
         })
         shown = f"{label(best)} ({best['containment']:.0%})" if best else "-"

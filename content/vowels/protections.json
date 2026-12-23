@@ -409,6 +409,41 @@
     },
     {
       "entry": 174,
+      "word": 17,
+      "vocalized": "قَالَ",
+      "reading": "قَالَ",
+      "reason": "The verb."
+    },
+    {
+      "entry": 174,
+      "word": 28,
+      "vocalized": "عَجْوَةً",
+      "reading": "عَجْوَةً",
+      "reason": "Accusative, as in the cited hadith; one text of dorar.net has the genitive construct, whose first word would lose its tanween."
+    },
+    {
+      "entry": 174,
+      "word": 30,
+      "vocalized": "يَضُرُّهُ",
+      "reading": "يَضُرُّهُ",
+      "reason": "The cited hadith as hadith-api prints it; after «لم» both «يضرُّه» and «يضرَّه» are said, as at 174.92 and 175.76."
+    },
+    {
+      "entry": 174,
+      "word": 31,
+      "vocalized": "سَمٌّ",
+      "reading": "سَمٌّ",
+      "reason": "«سم» is said with all three vowels on its first letter, as at 174.95."
+    },
+    {
+      "entry": 174,
+      "word": 37,
+      "vocalized": "اللَّيْلِ",
+      "reading": "اللَّيْلِ",
+      "reason": "Genitive after «إلى»."
+    },
+    {
+      "entry": 174,
       "word": 55,
       "vocalized": "حَدَّثَنَا",
       "reading": "حَدَّثَنَا",

@@ -11125,17 +11125,20 @@
       "number": 690,
       "heading": "كيف يفعل من تثاءب",
       "match": "muslim 2995.01",
-      "text": "حَدَّثَنِي أَبُو غَسَّانَ الْمِسْمَعِيُّ مَالِكُ بْنُ عَبْدِ الْوَاحِدِ حَدَّثَنَا بِشْرُ بْنُ الْمُفَضَّلِ حَدَّثَنَا سُهَيْلُ بْنُ أَبِي صَالِحٍ قَالَ : سَمِعْتُ ابْنًا لأَبِي سَعِيدٍ الْخُدْرِيِّ يُحَدِّثُ أَبِي **عَنْ أَبِيهِ قَالَ : قَالَ رَسُولُ اللَّهِ ﷺ : « إِذَا تثاءب أَحَدُكُمْ فَلْيُمْسِكْ بِيَدِهِ عَلَى فِيهِ فَإِنَّ الشَّيْطَانَ يَدْخُلُ » .** حدثنا قتيبة بن سعيد حدثنا عبد العزيز عن سهيل عن عبد الرحمن بن أبي سعيد **عن أبيه أن رسول الله ﷺ قال : « إذا تثاءب أحدكم فليمسك بيده فإن الشيطان يدخل » .**",
+      "narrations": {
+        "2": "muslim 2995.02"
+      },
+      "text": "حَدَّثَنِي أَبُو غَسَّانَ الْمِسْمَعِيُّ مَالِكُ بْنُ عَبْدِ الْوَاحِدِ حَدَّثَنَا بِشْرُ بْنُ الْمُفَضَّلِ حَدَّثَنَا سُهَيْلُ بْنُ أَبِي صَالِحٍ قَالَ : سَمِعْتُ ابْنًا لأَبِي سَعِيدٍ الْخُدْرِيِّ يُحَدِّثُ أَبِي **عَنْ أَبِيهِ قَالَ : قَالَ رَسُولُ اللَّهِ ﷺ : « إِذَا تثاءب أَحَدُكُمْ فَلْيُمْسِكْ بِيَدِهِ عَلَى فِيهِ فَإِنَّ الشَّيْطَانَ يَدْخُلُ » .** حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ حَدَّثَنَا عَبْدُ الْعَزِيزِ عَنْ سُهَيْلٍ عَنْ عَبْدِ الرَّحْمَنِ بْنِ أَبِي سَعِيدٍ **عَنْ أَبِيهِ أَنَّ رَسُولَ اللَّهِ ﷺ قَالَ : « إِذَا تثاءب أَحَدُكُمْ فَلْيُمْسِكْ بِيَدِهِ فَإِنَّ الشَّيْطَانَ يَدْخُلُ » .**",
       "counts": {
-        "database": 40,
-        "near_difference": 3,
-        "no_match": 30,
-        "none": 30,
-        "read_kept": 3
+        "database": 68,
+        "near_difference": 5,
+        "no_match": 2,
+        "none": 2,
+        "read_kept": 5
       },
       "compared": {
-        "open-hadith-data": 40,
-        "dorar": 7
+        "open-hadith-data": 68,
+        "dorar": 13
       },
       "words": [
         {
@@ -11382,104 +11385,104 @@
           "flag": null
         },
         {
-          "text": "حدثنا",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "حَدَّثَنَا",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "قتيبة",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "قُتَيْبَةُ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "بن",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "بْنُ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "سعيد",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "سَعِيدٍ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "حدثنا",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "حَدَّثَنَا",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "عبد",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "عَبْدُ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "العزيز",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "الْعَزِيزِ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "عن",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "عَنْ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "سهيل",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "سُهَيْلٍ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "عن",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "عَنْ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "عبد",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "عَبْدِ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "الرحمن",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "الرَّحْمَنِ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "بن",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "بْنِ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "أبي",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "أَبِي",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "سعيد",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "سَعِيدٍ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "**عن",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "**عَنْ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "أبيه",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "أَبِيهِ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "أن",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "أَنَّ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "رسول",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "رَسُولَ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "الله",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "اللَّهِ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
           "text": "ﷺ",
@@ -11487,9 +11490,9 @@
           "flag": null
         },
         {
-          "text": "قال",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "قَالَ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
           "text": ":",
@@ -11502,9 +11505,10 @@
           "flag": null
         },
         {
-          "text": "إذا",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "إِذَا",
+          "tashkeel": "database",
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "تثاءب",
@@ -11512,34 +11516,35 @@
           "flag": "no_match"
         },
         {
-          "text": "أحدكم",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "أَحَدُكُمْ",
+          "tashkeel": "database",
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
-          "text": "فليمسك",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "فَلْيُمْسِكْ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "بيده",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "بِيَدِهِ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "فإن",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "فَإِنَّ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "الشيطان",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "الشَّيْطَانَ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "يدخل",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "يَدْخُلُ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
           "text": "»",

@@ -122,6 +122,17 @@
           "decided_by": "auto",
           "source": "transcriber",
           "reason": "Transcriber's judgment: a narrator's name with its first letter missing. The second chain (Zayd ibn al-Hubab from Mu'awiya ibn Salih, from Rabi'a, from Abu Idris al-Khawlani) names the same narrator whom the first chain of this entry names «ربيعة يعني ابن يزيد». Checked on the scan in transcription: the page prints «بن زيد». The database text of Muslim 234 has no chain, so the tool couldn't check it."
+        },
+        {
+          "id": 9,
+          "field": "text",
+          "printed": "أبي أدريس",
+          "corrected": "أبي إدريس",
+          "confidence": 0.95,
+          "status": "approved",
+          "decided_by": "auto",
+          "source": "transcriber",
+          "reason": "Transcriber's judgment: the kunya «أبي إدريس» printed with its hamza above the alif; the first chain of the entry and every other entry print «إدريس». Found on 2026-12-12, when the entry's narrations were matched one by one; the scan (p. 31) prints it so."
         }
       ],
       "transcriber_notes": [

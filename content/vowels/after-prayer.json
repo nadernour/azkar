@@ -296,6 +296,83 @@
       "reason": "dorar.net's two different spellings are typos."
     },
     {
+      "entry": 132,
+      "word": 6,
+      "vocalized": "الْبَصْرِيُّ",
+      "reading": "الْبَصْرِيُّ",
+      "reason": "Nominative, adjective of «عبدُ الله»; «أخبرنا» for «حدثنا» changes nothing."
+    },
+    {
+      "entry": 132,
+      "word": 8,
+      "vocalized": "عَبْدُ",
+      "reading": "عَبْدُ",
+      "reason": "Subject of «أخبرنا», as of the database's «حدثنا»."
+    },
+    {
+      "entry": 132,
+      "word": 11,
+      "vocalized": "مُسْلِمٍ",
+      "reading": "مُسْلِمٍ",
+      "reason": "Genitive after «بن»."
+    },
+    {
+      "entry": 132,
+      "word": 13,
+      "vocalized": "أَبُو",
+      "reading": "أَبُو",
+      "reason": "Subject of «أخبرنا», as of the database's «حدثنا»."
+    },
+    {
+      "entry": 132,
+      "word": 16,
+      "vocalized": "أَنَسِ",
+      "reading": "أَنَسٍ",
+      "reason": "The book stops at «أنس», where the database goes on «بْنِ مَالِكٍ»: without «بن» the name takes the tanween."
+    },
+    {
+      "entry": 132,
+      "word": 17,
+      "vocalized": "قَالَ",
+      "reading": "قَالَ",
+      "reason": "The verb doesn't depend on the name before it."
+    },
+    {
+      "entry": 132,
+      "word": 26,
+      "vocalized": "صَلَّى",
+      "reading": "صَلَّى",
+      "reason": "The verb; its object «الفجر» for «الغداة» changes nothing."
+    },
+    {
+      "entry": 132,
+      "word": 28,
+      "vocalized": "فِي",
+      "reading": "فِي",
+      "reason": "The preposition."
+    },
+    {
+      "entry": 132,
+      "word": 35,
+      "vocalized": "تَطْلُعَ",
+      "reading": "تَطْلُعَ",
+      "reason": "Subjunctive after «حتى»; dorar.net's one different text writes no grammatical reading here."
+    },
+    {
+      "entry": 132,
+      "word": 55,
+      "vocalized": "تَامَّةٍ",
+      "reading": "تَامَّةٍ",
+      "reason": "Genitive, adjective of «حجةٍ وعمرةٍ»; 12 narrations agree."
+    },
+    {
+      "entry": 132,
+      "word": 56,
+      "vocalized": "تَامَّةٍ",
+      "reading": "تَامَّةٍ",
+      "reason": "Genitive, adjective of «حجةٍ وعمرةٍ»; 10 narrations agree."
+    },
+    {
       "entry": 133,
       "word": 47,
       "vocalized": "لَمَّا",

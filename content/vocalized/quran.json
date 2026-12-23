@@ -5335,17 +5335,20 @@
       "number": 226,
       "heading": "حفظ الصبيان القرآن عن ظهر قلب",
       "match": "bukhari 5035",
-      "text": "حَدَّثَنِي مُوسَى بْنُ إِسْمَاعِيلَ حَدَّثَنَا أَبُو عَوَانَةَ عَنْ أَبِي بِشْرٍ عَنْ سَعِيدِ بْنِ جُبَيْرٍ قَالَ : إِنَّ الَّذِي تَدْعُونَهُ بالمفصل هُوَ الْمُحْكَمُ . قَالَ : **وَقَالَ ابْنُ عَبَّاسٍ : تُوُفِّيَ رَسُولُ اللَّهِ ﷺ وَأَنَا ابْنُ عَشْرِ سِنِينَ وَقَدْ قَرَأْتُ الْمُحْكَمَ .** حدثنا يعقوب بن إبراهيم حدثنا هشيم أخبرنا أبو بشر عن سعيد بن جبير **عن ابن عباس رضي الله عنهما : جمعت المحكم في عهد الرسول ﷺ ، فقلت له : وما المحكم ؟ قال : المفصل .**",
+      "narrations": {
+        "2": "bukhari 5036"
+      },
+      "text": "حَدَّثَنِي مُوسَى بْنُ إِسْمَاعِيلَ حَدَّثَنَا أَبُو عَوَانَةَ عَنْ أَبِي بِشْرٍ عَنْ سَعِيدِ بْنِ جُبَيْرٍ قَالَ : إِنَّ الَّذِي تَدْعُونَهُ بالمفصل هُوَ الْمُحْكَمُ . قَالَ : **وَقَالَ ابْنُ عَبَّاسٍ : تُوُفِّيَ رَسُولُ اللَّهِ ﷺ وَأَنَا ابْنُ عَشْرِ سِنِينَ وَقَدْ قَرَأْتُ الْمُحْكَمَ .** حَدَّثَنَا يَعْقُوبُ بْنُ إِبْرَاهِيمَ حَدَّثَنَا هُشَيْمٌ أَخْبَرَنَا أَبُو بِشْرٍ عَنْ سَعِيدِ بْنِ جُبَيْرٍ **عَنِ ابْنِ عَبَّاسٍ رضي الله عنهما : جَمَعْتُ الْمُحْكَمَ فِي عَهْدِ الرسول ﷺ ، فَقُلْتُ لَهُ : وَمَا الْمُحْكَمُ ؟ قَالَ : الْمُفَصَّلُ .**",
       "counts": {
-        "database": 34,
-        "near_difference": 3,
-        "no_match": 31,
-        "none": 31,
-        "read_kept": 3
+        "database": 63,
+        "near_difference": 4,
+        "no_match": 2,
+        "none": 2,
+        "read_kept": 4
       },
       "compared": {
-        "open-hadith-data": 34,
-        "dorar": 18
+        "open-hadith-data": 60,
+        "dorar": 23
       },
       "words": [
         {
@@ -5557,99 +5560,99 @@
           "flag": null
         },
         {
-          "text": "حدثنا",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "حَدَّثَنَا",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "يعقوب",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "يَعْقُوبُ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "بن",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "بْنُ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "إبراهيم",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "إِبْرَاهِيمَ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "حدثنا",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "حَدَّثَنَا",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "هشيم",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "هُشَيْمٌ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "أخبرنا",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "أَخْبَرَنَا",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "أبو",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "أَبُو",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "بشر",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "بِشْرٍ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "عن",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "عَنْ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "سعيد",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "سَعِيدِ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "بن",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "بْنِ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "جبير",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "جُبَيْرٍ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "**عن",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "**عَنِ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "ابن",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "ابْنِ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "عباس",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "عَبَّاسٍ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
           "text": "رضي",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "tashkeel": "database",
+          "flag": null
         },
         {
           "text": "الله",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "tashkeel": "database",
+          "flag": null
         },
         {
           "text": "عنهما",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "tashkeel": "database",
+          "flag": null
         },
         {
           "text": ":",
@@ -5657,24 +5660,25 @@
           "flag": null
         },
         {
-          "text": "جمعت",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "جَمَعْتُ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "المحكم",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "الْمُحْكَمَ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "في",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "فِي",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "عهد",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "عَهْدِ",
+          "tashkeel": "database",
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "الرسول",
@@ -5692,14 +5696,14 @@
           "flag": null
         },
         {
-          "text": "فقلت",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "فَقُلْتُ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "له",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "لَهُ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
           "text": ":",
@@ -5707,14 +5711,14 @@
           "flag": null
         },
         {
-          "text": "وما",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "وَمَا",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "المحكم",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "الْمُحْكَمُ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
           "text": "؟",
@@ -5722,9 +5726,9 @@
           "flag": null
         },
         {
-          "text": "قال",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "قَالَ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
           "text": ":",
@@ -5732,9 +5736,9 @@
           "flag": null
         },
         {
-          "text": "المفصل",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "الْمُفَصَّلُ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
           "text": ".**",
@@ -5747,78 +5751,78 @@
       "number": 227,
       "heading": "القراءة مدًّا",
       "match": "bukhari 5046",
-      "text": "حدثنا مسلم بن إبراهيم حدثنا جرير بن حازم الأسدي حدثنا قتادة **قال : سألت أنس بن مالك عن قراءة النبي ﷺ فقال : كان يمُدُّ مدًّا .** حَدَّثَنَا عَمْرُو بْنُ عَاصِمٍ حَدَّثَنَا هَمَّامٌ عَنْ قَتَادَةَ **قَالَ : سُئِلَ أَنَسٌ : كَيْفَ كَانَتْ قِرَاءَةُ النَّبِيِّ ﷺ ؟ فَقَالَ : كَانَتْ مَدًّا .** ثُمَّ قَرَأَ ﴿ **بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ** ﴾ **يَمُدُّ بِبِسْمِ اللَّهِ ، وَيَمُدُّ بِالرَّحْمَنِ ، وَيَمُدُّ بِالرَّحِيمِ .**",
+      "narrations": {
+        "1": "bukhari 5045"
+      },
+      "text": "حَدَّثَنَا مُسْلِمُ بْنُ إِبْرَاهِيمَ حَدَّثَنَا جَرِيرُ بْنُ حَازِمٍ الأَزْدِيُّ حَدَّثَنَا قَتَادَةُ **قَالَ : سَأَلْتُ أَنَسَ بْنَ مَالِكٍ عَنْ قِرَاءَةِ النَّبِيِّ ﷺ فَقَالَ : كَانَ يَمُدُّ مَدًّا .** حَدَّثَنَا عَمْرُو بْنُ عَاصِمٍ حَدَّثَنَا هَمَّامٌ عَنْ قَتَادَةَ **قَالَ : سُئِلَ أَنَسٌ : كَيْفَ كَانَتْ قِرَاءَةُ النَّبِيِّ ﷺ ؟ فَقَالَ : كَانَتْ مَدًّا .** ثُمَّ قَرَأَ ﴿ **بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ** ﴾ **يَمُدُّ بِبِسْمِ اللَّهِ ، وَيَمُدُّ بِالرَّحْمَنِ ، وَيَمُدُّ بِالرَّحِيمِ .**",
       "counts": {
-        "book": 2,
-        "database": 31,
+        "database": 54,
         "near_difference": 1,
-        "no_match": 23,
-        "none": 21,
         "read_kept": 1
       },
       "compared": {
-        "open-hadith-data": 31
+        "open-hadith-data": 54
       },
       "words": [
         {
-          "text": "حدثنا",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "حَدَّثَنَا",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "مسلم",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "مُسْلِمُ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "بن",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "بْنُ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "إبراهيم",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "إِبْرَاهِيمَ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "حدثنا",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "حَدَّثَنَا",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "جرير",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "جَرِيرُ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "بن",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "بْنُ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "حازم",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "حَازِمٍ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "الأسدي",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "الأَزْدِيُّ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "حدثنا",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "حَدَّثَنَا",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "قتادة",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "قَتَادَةُ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "**قال",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "**قَالَ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
           "text": ":",
@@ -5826,39 +5830,39 @@
           "flag": null
         },
         {
-          "text": "سألت",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "سَأَلْتُ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "أنس",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "أَنَسَ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "بن",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "بْنَ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "مالك",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "مَالِكٍ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "عن",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "عَنْ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "قراءة",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "قِرَاءَةِ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "النبي",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "النَّبِيِّ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
           "text": "ﷺ",
@@ -5866,9 +5870,9 @@
           "flag": null
         },
         {
-          "text": "فقال",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "فَقَالَ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
           "text": ":",
@@ -5876,19 +5880,19 @@
           "flag": null
         },
         {
-          "text": "كان",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "كَانَ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "يمُدُّ",
-          "tashkeel": "book",
-          "flag": "no_match"
+          "text": "يَمُدُّ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "مدًّا",
-          "tashkeel": "book",
-          "flag": "no_match"
+          "text": "مَدًّا",
+          "tashkeel": "database",
+          "flag": null
         },
         {
           "text": ".**",
@@ -10732,18 +10736,21 @@
       "number": 239,
       "heading": "فضيلة الحمد لله رب العالمين",
       "match": "bukhari 4703",
-      "text": "حَدَّثَنِي مُحَمَّدُ بْنُ بَشَّارٍ حَدَّثَنَا غُنْدَرٌ حَدَّثَنَا شُعْبَةُ عَنْ خُبَيْبِ بْنِ عَبْدِ الرَّحْمَنِ عَنْ حَفْصِ ابْنِ عَاصِمٍ عَنْ **أَبِي سَعِيدِ بْنِ الْمُعَلَّى قَالَ : مَرَّ بِيَ النَّبِيُّ ﷺ وَأَنَا أُصَلِّي فَدَعَانِي فَلَمْ آتِهِ حَتَّى صَلَّيْتُ ، ثُمَّ أَتَيْتُ فَقَالَ : « مَا مَنَعَكَ أَنْ تَأْتِيَ ؟ » فَقُلْتُ : كُنْتُ أُصَلِّي : فَقَالَ : « أَلَمْ يَقُلِ اللَّهُ ﴿ يَا أَيُّهَا الَّذِينَ آمَنُوا اسْتَجِيبُوا لِلَّهِ وَلِلرَّسُولِ ﴾ ؟ » ثُمَّ قَالَ : « أَلاَ أُعَلِّمُكَ أَعْظَمَ سُورَةٍ فِي الْقُرْآنِ قَبْلَ أَنْ أَخْرُجَ مِنَ الْمَسْجِدِ ؟ » ، فَذَهَبَ النَّبِيُّ ﷺ لِيَخْرُجَ فَذَكَّرْتُهُ فَقَالَ : « ﴿ الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ ﴾ هِيَ السَّبْعُ الْمَثَانِي وَالْقُرْآنُ الْعَظِيمُ الَّذِي أُوتِيتُهُ » .** وقال حدثنا آدم حدثنا ابن أبي ذئب حدثنا سعيد المقبري **عن أبي هريرة رضي الله عنه قال : قال رسول الله ﷺ : « أم القرآن هي السبع المثاني والقرآن العظيم » .**",
+      "narrations": {
+        "2": "bukhari 4704"
+      },
+      "text": "حَدَّثَنِي مُحَمَّدُ بْنُ بَشَّارٍ حَدَّثَنَا غُنْدَرٌ حَدَّثَنَا شُعْبَةُ عَنْ خُبَيْبِ بْنِ عَبْدِ الرَّحْمَنِ عَنْ حَفْصِ ابْنِ عَاصِمٍ عَنْ **أَبِي سَعِيدِ بْنِ الْمُعَلَّى قَالَ : مَرَّ بِيَ النَّبِيُّ ﷺ وَأَنَا أُصَلِّي فَدَعَانِي فَلَمْ آتِهِ حَتَّى صَلَّيْتُ ، ثُمَّ أَتَيْتُ فَقَالَ : « مَا مَنَعَكَ أَنْ تَأْتِيَ ؟ » فَقُلْتُ : كُنْتُ أُصَلِّي : فَقَالَ : « أَلَمْ يَقُلِ اللَّهُ ﴿ يَا أَيُّهَا الَّذِينَ آمَنُوا اسْتَجِيبُوا لِلَّهِ وَلِلرَّسُولِ ﴾ ؟ » ثُمَّ قَالَ : « أَلاَ أُعَلِّمُكَ أَعْظَمَ سُورَةٍ فِي الْقُرْآنِ قَبْلَ أَنْ أَخْرُجَ مِنَ الْمَسْجِدِ ؟ » ، فَذَهَبَ النَّبِيُّ ﷺ لِيَخْرُجَ فَذَكَّرْتُهُ فَقَالَ : « ﴿ الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ ﴾ هِيَ السَّبْعُ الْمَثَانِي وَالْقُرْآنُ الْعَظِيمُ الَّذِي أُوتِيتُهُ » .** وقال حَدَّثَنَا آدَمُ حَدَّثَنَا ابْنُ أَبِي ذِئْبٍ حَدَّثَنَا سَعِيدٌ الْمَقْبُرِيُّ **عَنْ أَبِي هُرَيْرَةَ رضي الله عنه قَالَ : قَالَ رَسُولُ اللَّهِ ﷺ : « أُمُّ الْقُرْآنِ هِيَ السَّبْعُ الْمَثَانِي وَالْقُرْآنُ الْعَظِيمُ » .**",
       "counts": {
-        "database": 83,
-        "near_difference": 3,
-        "no_match": 27,
-        "none": 27,
-        "read_kept": 4,
-        "readings": 1
+        "database": 109,
+        "near_difference": 4,
+        "no_match": 1,
+        "none": 1,
+        "read_kept": 6,
+        "readings": 2
       },
       "compared": {
-        "open-hadith-data": 81,
-        "dorar": 51
+        "open-hadith-data": 104,
+        "dorar": 57
       },
       "words": [
         {
@@ -11271,7 +11278,17 @@
         {
           "text": "وَالْقُرْآنُ",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "readings": {
+            "dorar": {
+              "same": 28,
+              "والقرآنِ": 1
+            },
+            "open-hadith-data": {
+              "same": 1
+            }
+          },
+          "read": "kept"
         },
         {
           "text": "الْعَظِيمُ",
@@ -11279,8 +11296,8 @@
           "flag": null,
           "readings": {
             "dorar": {
-              "same": 21,
-              "العظيمِ": 1
+              "same": 27,
+              "العظيمِ": 2
             },
             "open-hadith-data": {
               "same": 1
@@ -11315,84 +11332,85 @@
           "flag": "no_match"
         },
         {
-          "text": "حدثنا",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "حَدَّثَنَا",
+          "tashkeel": "database",
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
-          "text": "آدم",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "آدَمُ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "حدثنا",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "حَدَّثَنَا",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "ابن",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "ابْنُ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "أبي",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "أَبِي",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "ذئب",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "ذِئْبٍ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "حدثنا",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "حَدَّثَنَا",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "سعيد",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "سَعِيدٌ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "المقبري",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "الْمَقْبُرِيُّ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "**عن",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "**عَنْ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "أبي",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "أَبِي",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "هريرة",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "هُرَيْرَةَ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
           "text": "رضي",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "tashkeel": "database",
+          "flag": null
         },
         {
           "text": "الله",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "tashkeel": "database",
+          "flag": null
         },
         {
           "text": "عنه",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "قال",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "قَالَ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
           "text": ":",
@@ -11400,19 +11418,19 @@
           "flag": null
         },
         {
-          "text": "قال",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "قَالَ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "رسول",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "رَسُولُ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "الله",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "اللَّهِ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
           "text": "ﷺ",
@@ -11430,39 +11448,39 @@
           "flag": null
         },
         {
-          "text": "أم",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "أُمُّ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "القرآن",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "الْقُرْآنِ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "هي",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "هِيَ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "السبع",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "السَّبْعُ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "المثاني",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "الْمَثَانِي",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "والقرآن",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "وَالْقُرْآنُ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "العظيم",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "الْعَظِيمُ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
           "text": "»",
@@ -16448,19 +16466,22 @@
       "number": 248,
       "heading": "فضيلة المعوذتين",
       "match": "muslim 814.01",
-      "text": "حدثنا قُتَيْبَةُ بْنُ سَعِيدٍ حَدَّثَنَا جَرِيرٌ عَنْ بَيَانٍ عَنْ قَيْسِ بْنِ أَبِي حَازِمٍ عَنْ **عُقْبَةَ بْنِ عَامِرٍ قَالَ : قَالَ رَسُولُ اللَّهِ ﷺ : « أَلَمْ تَرَ آيَاتٍ أُنْزِلَتِ اللَّيْلَةَ لَمْ يُرَ مِثْلُهُنَّ قَطُّ ﴿ قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ ﴾ وَ ﴿ قُلْ أَعُوذُ بِرَبِّ النَّاسِ ﴾ .** وحدثني محمد بن عبد الله بن نمير حدثنا أبي حدثنا إسماعيل عن قيس عن **عقبة بن عامر قال : قال لي رسول الله ﷺ : « أنزل أو أنزلت علي آيات لم ير مثلهن قط المعوذتين**",
+      "narrations": {
+        "2": "muslim 814.02"
+      },
+      "text": "حدثنا قُتَيْبَةُ بْنُ سَعِيدٍ حَدَّثَنَا جَرِيرٌ عَنْ بَيَانٍ عَنْ قَيْسِ بْنِ أَبِي حَازِمٍ عَنْ **عُقْبَةَ بْنِ عَامِرٍ قَالَ : قَالَ رَسُولُ اللَّهِ ﷺ : « أَلَمْ تَرَ آيَاتٍ أُنْزِلَتِ اللَّيْلَةَ لَمْ يُرَ مِثْلُهُنَّ قَطُّ ﴿ قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ ﴾ وَ ﴿ قُلْ أَعُوذُ بِرَبِّ النَّاسِ ﴾ .** وَحَدَّثَنِي مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ حَدَّثَنَا أَبِي حَدَّثَنَا إِسْمَاعِيلُ عَنْ قَيْسٍ عَنْ **عُقْبَةَ بْنِ عَامِرٍ قَالَ : قَالَ لِي رَسُولُ اللَّهِ ﷺ : « أُنْزِلَ أَوْ أُنْزِلَتْ عَلَيَّ آيَاتٌ لَمْ يُرَ مِثْلُهُنَّ قَطُّ الْمُعَوِّذَتَيْنِ**",
       "counts": {
-        "database": 38,
+        "database": 70,
         "near_difference": 2,
-        "no_match": 33,
-        "none": 33,
-        "read_kept": 3,
-        "readings": 1
+        "no_match": 1,
+        "none": 1,
+        "read_kept": 4,
+        "readings": 2
       },
       "compared": {
-        "open-hadith-data": 36,
+        "open-hadith-data": 66,
         "hisn-al-muslim": 4,
-        "dorar": 18
+        "dorar": 29
       },
       "words": [
         {
@@ -16630,8 +16651,8 @@
           "flag": null,
           "readings": {
             "dorar": {
-              "same": 2,
-              "مثلَّهنَّ": 1
+              "مثلَّهنَّ": 1,
+              "same": 2
             },
             "open-hadith-data": {
               "same": 1
@@ -16716,94 +16737,94 @@
           "flag": null
         },
         {
-          "text": "وحدثني",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "وَحَدَّثَنِي",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "محمد",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "مُحَمَّدُ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "بن",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "بْنُ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "عبد",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "عَبْدِ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "الله",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "اللَّهِ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "بن",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "بْنِ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "نمير",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "نُمَيْرٍ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "حدثنا",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "حَدَّثَنَا",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "أبي",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "أَبِي",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "حدثنا",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "حَدَّثَنَا",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "إسماعيل",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "إِسْمَاعِيلُ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "عن",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "عَنْ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "قيس",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "قَيْسٍ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "عن",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "عَنْ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "**عقبة",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "**عُقْبَةَ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "بن",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "بْنِ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "عامر",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "عَامِرٍ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "قال",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "قَالَ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
           "text": ":",
@@ -16811,24 +16832,24 @@
           "flag": null
         },
         {
-          "text": "قال",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "قَالَ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "لي",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "لِي",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "رسول",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "رَسُولُ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "الله",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "اللَّهِ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
           "text": "ﷺ",
@@ -16846,54 +16867,64 @@
           "flag": null
         },
         {
-          "text": "أنزل",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "أُنْزِلَ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "أو",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "أَوْ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "أنزلت",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "أُنْزِلَتْ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "علي",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "عَلَيَّ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "آيات",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "آيَاتٌ",
+          "tashkeel": "database",
+          "flag": null,
+          "readings": {
+            "dorar": {
+              "same": 12,
+              "آياتٍ": 3
+            },
+            "open-hadith-data": {
+              "same": 1
+            }
+          },
+          "read": "kept"
         },
         {
-          "text": "لم",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "لَمْ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "ير",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "يُرَ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "مثلهن",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "مِثْلُهُنَّ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "قط",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "قَطُّ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "المعوذتين**",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "الْمُعَوِّذَتَيْنِ**",
+          "tashkeel": "database",
+          "flag": null
         }
       ]
     },
@@ -27443,17 +27474,21 @@
       "number": 271,
       "heading": "سجدة العلق",
       "match": "muslim 578.04",
-      "text": "حدثنا أبو بكر بن أبي شيبة وعمرو الناقد قالا : حدثنا سفيان بن عيينة عن أيوب ابن موسى عن عطاء بن ميناء **عن أبي هريرة قال : سجدنا مع النبي ﷺ في ﴿ إذا السماء انشقت ﴾ و ﴿ اقرأ باسم ربك ﴾ .** وَحَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ أَخْبَرَنَا اللَّيْثُ عَنْ يَزِيدَ بْنِ أَبِي حَبِيبٍ عَنْ صَفْوَانَ بْنِ سُلَيْمٍ عَنْ عَبْدِ الرَّحْمَنِ الأَعْرَجِ مَوْلَى بَنِي مَخْزُومٍ **عَنْ أَبِي هُرَيْرَةَ أَنَّهُ قَالَ : سَجَدَ رَسُولُ اللَّهِ ﷺ فِي ﴿ إِذَا السَّمَاءُ انْشَقَّتْ ﴾ وَ ﴿ اقْرَأْ بِاسْمِ رَبِّكَ ﴾ .**",
+      "narrations": {
+        "1": "muslim 578.03"
+      },
+      "text": "حدثنا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ وَعَمْرٌو النَّاقِدُ قَالاَ : حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ عَنْ أَيُّوبَ ابْنِ مُوسَى عَنْ عَطَاءِ بْنِ مِينَاءَ **عَنْ أَبِي هُرَيْرَةَ قَالَ : سَجَدْنَا مَعَ النَّبِيِّ ﷺ فِي ﴿ إِذَا السَّمَاءُ انْشَقَّتْ ﴾ وَ ﴿ اقْرَأْ بِاسْمِ رَبِّكَ ﴾ .** وَحَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ أَخْبَرَنَا اللَّيْثُ عَنْ يَزِيدَ بْنِ أَبِي حَبِيبٍ عَنْ صَفْوَانَ بْنِ سُلَيْمٍ عَنْ عَبْدِ الرَّحْمَنِ الأَعْرَجِ مَوْلَى بَنِي مَخْزُومٍ **عَنْ أَبِي هُرَيْرَةَ أَنَّهُ قَالَ : سَجَدَ رَسُولُ اللَّهِ ﷺ فِي ﴿ إِذَا السَّمَاءُ انْشَقَّتْ ﴾ وَ ﴿ اقْرَأْ بِاسْمِ رَبِّكَ ﴾ .**",
       "counts": {
-        "database": 38,
-        "near_difference": 1,
-        "no_match": 36,
-        "none": 36,
-        "read_kept": 1
+        "database": 73,
+        "near_difference": 2,
+        "no_match": 1,
+        "none": 1,
+        "read_kept": 3,
+        "readings": 1
       },
       "compared": {
-        "open-hadith-data": 35,
-        "dorar": 1
+        "open-hadith-data": 67,
+        "dorar": 4
       },
       "words": [
         {
@@ -27462,44 +27497,55 @@
           "flag": "no_match"
         },
         {
-          "text": "أبو",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "أَبُو",
+          "tashkeel": "database",
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
-          "text": "بكر",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "بَكْرِ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "بن",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "بْنُ",
+          "tashkeel": "database",
+          "flag": null,
+          "readings": {
+            "dorar": {
+              "same": 2,
+              "بنِ": 1
+            },
+            "open-hadith-data": {
+              "same": 1
+            }
+          },
+          "read": "kept"
         },
         {
-          "text": "أبي",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "أَبِي",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "شيبة",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "شَيْبَةَ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "وعمرو",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "وَعَمْرٌو",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "الناقد",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "النَّاقِدُ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "قالا",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "قَالاَ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
           "text": ":",
@@ -27507,84 +27553,84 @@
           "flag": null
         },
         {
-          "text": "حدثنا",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "حَدَّثَنَا",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "سفيان",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "سُفْيَانُ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "بن",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "بْنُ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "عيينة",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "عُيَيْنَةَ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "عن",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "عَنْ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "أيوب",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "أَيُّوبَ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "ابن",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "ابْنِ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "موسى",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "مُوسَى",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "عن",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "عَنْ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "عطاء",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "عَطَاءِ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "بن",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "بْنِ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "ميناء",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "مِينَاءَ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "**عن",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "**عَنْ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "أبي",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "أَبِي",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "هريرة",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "هُرَيْرَةَ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "قال",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "قَالَ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
           "text": ":",
@@ -27592,19 +27638,19 @@
           "flag": null
         },
         {
-          "text": "سجدنا",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "سَجَدْنَا",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "مع",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "مَعَ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "النبي",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "النَّبِيِّ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
           "text": "ﷺ",
@@ -27612,9 +27658,9 @@
           "flag": null
         },
         {
-          "text": "في",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "فِي",
+          "tashkeel": "database",
+          "flag": null
         },
         {
           "text": "﴿",
@@ -27622,19 +27668,19 @@
           "flag": null
         },
         {
-          "text": "إذا",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "إِذَا",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "السماء",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "السَّمَاءُ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "انشقت",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "انْشَقَّتْ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
           "text": "﴾",
@@ -27642,9 +27688,9 @@
           "flag": null
         },
         {
-          "text": "و",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "وَ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
           "text": "﴿",
@@ -27652,19 +27698,19 @@
           "flag": null
         },
         {
-          "text": "اقرأ",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "اقْرَأْ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "باسم",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "بِاسْمِ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "ربك",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "رَبِّكَ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
           "text": "﴾",

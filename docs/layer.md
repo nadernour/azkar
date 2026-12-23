@@ -1,0 +1,93 @@
+# The app layer: reading each entry (step 7)
+
+The layer adds what the app needs and the book doesn't mark: a title for every entry, the exact words to say with their count, sections and virtue, links between entries, and the parts of a text whose type doesn't show them. It is written by reading each entry, one chapter at a time, into `content/layer/<chapter>.json`. `tools/build.py` merges it into `content/app/entries.json`.
+
+These rules follow the owner's answers on the decisions desk (2026-11-17 and 11-18: titles, counts, supporting hadith, splitting, the order of a session, the same dhikr in several entries), on the pilot's review page (2026-12-12: the Quran text for a named surah, sections, virtue, one card for entries 150 and 151), on the whole-book review page (2026-12-12: the four added sections, nearest-section placements, instruction cards, one salawat card), in comments on the Arabic explainer (2026-12-12: sub-categories, what to say on instruction cards, cards for the duas for named persons; the results are on the review page as `q-c-*` and wait for a verdict) and the step 7 notes in the README. Change them only with the owner's approval.
+
+## The rule above all
+
+**Every word to recite comes from the book.** Titles, words to say, virtues, parts and wordings are all word spans into the book's text, and `tools/layer.py fill` writes their text from the data. The `note` fields are the only Arabic typed by hand. Don't compose a wording the book doesn't print (a morning form of an evening dhikr, a variant word put into the main wording): say it in a `note` instead.
+
+## How to read a chapter
+
+1. `.venv/bin/python tools/layer.py show FIRST-LAST` prints each entry's words with their numbers (⟦ opens and ⟧ closes the bold type). It cuts the chain before the bold to its last words; `--all` prints it whole.
+2. Write the chapter's records in `content/layer/<chapter>.json` with word numbers only, every entry of the chapter in book order (format below).
+3. `.venv/bin/python tools/layer.py fill <chapter>` writes each span's `text`. Read every `text` against what you meant, and fix the numbers where a span starts or ends one word off.
+4. `.venv/bin/python tools/layer.py check <chapter>`, then `.venv/bin/python tools/build.py`.
+
+## The format
+
+```json
+{"chapter": "morning-evening", "entries": [
+  {"entry": 142,
+   "title": {"words": [[32, 33]], "text": "سيد الاستغفار"},
+   "say": [{"words": [[37, 79]], "text": "…", "count": 1,
+            "sections": ["morning", "evening", "istighfar"],
+            "virtue": {"words": [[85, 116]], "text": "…"},
+            "quran": ["112"], "same_as": 150, "note": "…"}],
+   "parts": [{"kind": "chain", "narration": 1, "words": [[0, 23]], "text": "…"}, …],
+   "supports": [143], "note": "…"}
+]}
+```
+
+An instruction item may also have `"wording": [{"words": [[444, 66, 67], [24, 40, 41]], "count": 33, "text": "…"}]` (see «Words to say»).
+
+Only `entry` and `title` are always there, and a `say` item always has `words` and `count`. `words` is always a list of spans `[first, last]` (word numbers from `show`, both ends included, in order). `text` is written by `fill`, spans joined by « | », in the book's letters; the build turns them into the app's spelling («فى» → «في», `tools/spelling.py`). If it stops on a word of a note that isn't in `content/spelling.tsv`, read the word and add a row.
+
+## Title (every entry)
+
+- A dhikr: its opening words, up to a natural break (about two to seven words): «اللهم عالم الغيب والشهادة», «بسم الله الذي لا يضر مع اسمه شيء». Where the hadith names the dhikr, its name: «سيد الاستغفار».
+- Any other entry: a short phrase of the hadith that states its point: «من علق تميمة فقد أشرك».
+- Where several dhikr open with the same words («اللهم إني أعوذ بك من …»), take the phrase that tells this one apart (entries 122, 123, 207).
+- The book's heading stays the sub-heading in Browse by chapter. Titles go on a review page before they ship.
+
+## Words to say (`say`)
+
+- One item per dhikr the hadith teaches. Mark exactly the words to say, without the quotation marks and without the narrative around them («كان يقول إذا أصبح : …», «قل : …»).
+- Take the main narration's wording, the one the entry prints first. Where a narrator's remark interrupts it («وقال عثمان : …», «قال الحسن : فحدثني …») and the dhikr goes on after it, join the spans across the remark (entries 146, 149). A variant wording goes in the `note`, never into the spans.
+- Two dhikr in one entry (a morning and an evening form, a second hadith) are two items, each with its own count and sections (entries 145, 153).
+- A recitation the hadith names without its words («قل هو الله أحد والمعوذتين») marks the naming words and lists the passages in `quran`: `"112"`, `"2:255"`, `"2:285-286"`. Its text comes from the Quran (entry 141).
+- A dhikr said inside the prayer is a `say` item like any other; its place (opening, ruku, sujud …) goes in the `note`. Surahs recited inside the prayer are not words to say.
+- Entries that teach no words to say (a ruling, a virtue, a story) have no `say`.
+- Where the hadith names a dhikr without printing its words («يتعوذ من …», «وكبر», «فليحمد الله»), the card shows the hadith's own instruction, and the item carries `"instruction": true` so the app can tell it from words to recite (entries 24, 202, 550, 564; owner, 2026-12-12). Mark the instruction with its occasion where they stand together («إذا سمعتم صياح الديكة فاسألوا الله من فضله»). Where the instruction holds several numbers (33, 33 and 34), they stay in the words and the count is 1.
+- Under the instruction, `wording` gives what to say («أعوذ بالله من الشيطان»). The owner suggested it on 2026-12-12; the wordings themselves wait for the answer to `q-c-wording`. It is joined from spans `[entry, first, last]` of accepted entries, one item per phrase in the order said: a phrase another entry prints if there is one, else the hadith's own words after an opening the book prints («اللهم إني أعوذ بك» + «من جهد البلاء …»). `count` only where a phrase has its own number; otherwise the item's count holds. `cut` drops letters from the first word («لأستغفر» → «أستغفر»). Take a word from a place where its vowel fits the new neighbour: the «من» of «منَ العجز» is wrong before «جهد». The app shows it apart from the hadith, never as its text. No `wording` where the hadith leaves the words open (134, 595).
+- No card for a general exhortation to remember Allah or make dua, for a time when dua is answered, or for the takbirs that are part of a prayer's form (the Eid and funeral prayers): these stay in Browse by chapter. Where the hadith only says to mention Allah's name at an occasion another card already covers, the entry is in that card's `supports` (583 and 588 for slaughter and hunting, 587 for food).
+- The Prophet's ﷺ duas for one named person or event have cards too, with the words exactly as printed, name included (owner, 2026-12-12, in place of the earlier «keep as notes»). They go in `prophet-duas` and in the section of their occasion (472 in `bereavement`, 435 in `illness`); the `note` says for whom he made it. Without a card, by my choice until `q-c-named` is answered: the dua against named men of Quraysh (318), «اللهم اجعله منهم» (446) and his words as he died (468).
+
+## Notes
+
+The `note` is shown on the card, so it is written in Arabic for the app's reader: when the dhikr is said, what another narration has, who said it. Short, no chain terms, other entries as «الحديث ١١٧». Anything between « » is a quotation and must be in this entry, in the one it repeats, or in one whose number the note gives: `check` looks each one up, so copy it from `show`, not from memory.
+
+## Count
+
+The number the hadith states for this dhikr («ثلاث مرات» → 3, «عشر مرات» → 10, «مائة مرة» → 100). A dhikr the hadith prints repeated takes the number of times it is printed (entry 35 three times, entry 96 twice). Where it states none, 1. Where the narrations in the entry differ, the main narration's count, with the other in the `note`.
+
+## Sections
+
+The app's categories and their sub-categories, with their Arabic names and order, are in `content/sections.json` (11 and 45; the owner asked for the two levels on 2026-12-12). Each `say` item lists the keys of the sub-categories it belongs in; every dhikr of an accepted entry has at least one.
+
+- Only what the hadith itself ties to the time or occasion: «حين يصبح» → morning, «إذا أمسى» → evening, «إذا أخذت مضجعك» → bedtime. A dhikr with no stated time or occasion goes in `general` if it is a dhikr to repeat (tasbih, tahlil), in `salawat`, in `refuge` if it seeks refuge, and in `duas` if it is any other dua.
+- A dua asking forgiveness with no stated time goes in `istighfar`, and a dhikr with a stated virtue and no time in `general`. The nearest section where none fits exactly (the owner agreed to this on 2026-12-12; the sub-categories below wait for `q-c-tree`): «in a night» in `evening`, the call to the eclipse prayer in `weather`, the first fruits in `joy`.
+- In the prayer: `prayer-opening`, `ruku-sujud` (with rising from ruku and sitting between the sujuds), `tashahhud` (up to the taslim), and `in-prayer` for the rest, also where the hadith names no place. `night-prayer` is added where the hadith ties the dhikr to the night prayer or the witr.
+- A `same_as` item's sections must all be on the card it points to. `check` enforces this too.
+- Only entries the Sheikh grades sahih or hasan (`accepted`). Weak entries are never azkar to recite; entries with no grading stay out unless the owner places them (owner, 2026-12-09). `check` enforces both.
+- A session lists its dhikr in the book's order.
+
+## Virtue
+
+The words of the hadith that state the reward or benefit of this dhikr, as one whole sentence: «تكفيك من كل شيء», «ومن قالها من النهار موقنا بها … فهو من أهل الجنة». When the reward is built around the dhikr («ما من عبد يقول … ثلاث مرات فيضره شيء»), mark the whole statement, dhikr included. No virtue when the hadith states none.
+
+## The same dhikr, supporting hadith
+
+- `same_as`, on a `say` item: this dhikr is the same as another entry's, word for word apart from a word or phrase, and for the same occasion. The session shows one card, the other entry's, and lists this one on it as another narration. Say what differs (the count, a phrase) in the `note`. The other entry must be accepted and have a card of its own; it is usually the earlier one, but may be a later one that gives the dhikr in full (entry 547 points to 548). Clearly different forms keep their own cards (entries 286 and 287).
+- `supports`: this entry has no words to say of its own, and gives the virtue or a ruling of the dhikr in the entries listed. It shows under their cards, and in Browse by chapter.
+
+## Parts
+
+The build splits an entry's text by its type: regular type before the bold is the chain, the bold is the hadith, regular type after it is `after`. Where that doesn't describe the entry (the 42 entries marked `needs_split`, or any other where it is wrong), list `parts` covering every word in order:
+
+- `chain` and `hadith` carry a `narration` number: 1 is the main narration, 2, 3 … the further narrations the entry quotes, in order.
+- `remark`: a narrator's or the Sheikh's remark («قلت : وقد تابع جرير …», «وقال عثمان :», a closing reference «مسلم ج١٧ ص٤٥»).
+- A remark that interrupts a narration splits its hadith into two parts with the same number (entry 146). A text in regular type that is part of the hadith (entry 4: the Bedouin's question) is `hadith`.
+
+The card shows narration 1's hadith; the rest is behind "More". Once parts are marked, each narration is matched and vocalized on its own (owner, 2026-12-09): after changing them, run `tools/match.py` and `tools/vocalize.py` for the chapter again.

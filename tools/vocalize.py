@@ -25,6 +25,12 @@ Rules (see "Content pipeline" in the README):
   vowel of joined speech («مِنْ اللَّهِ» → «مِنَ اللَّهِ», «عَنْ ابْنِ» → «عَنِ ابْنِ»,
   «أَدْرَكْتُمْ الْ» → «أَدْرَكْتُمُ الْ»); such words carry "helping_vowel".
 
+Narrations. An entry can quote further narrations, and its match fits only one
+of them. A narration with a firm match of its own (tools/match.py, "narrations")
+is lined up with that hadith alone, where this gives tashkeel to at least
+MIN_GAIN more of its words. The entry's "narrations" names the hadith each of these took its marks
+from.
+
 Other sources. Every word that took the database's marks is compared with
 three vocalized texts (tools/vowel_sources.py):
 - Open-Hadith-Data: where the matched hadith comes from hadith-api, the same
@@ -65,7 +71,7 @@ import pathlib
 
 from arabic import normalize_word, words as normalized_words
 from book import corrected, load_chapter
-from match import load_open_hadith, pairs
+from match import load_open_hadith, narration_words, pairs
 from vowel_sources import Dorar, HisnAlMuslim
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -85,6 +91,7 @@ SALUTATION = "ﷺ"
 SALUTATION_WORDS = [normalize_word(w) for w in "صلى الله عليه وسلم".split()]
 SUKUN = "ْ"
 SAME_HADITH = 0.6  # share of the matched hadith's word pairs the other database's hadith must have
+MIN_GAIN = 4  # words more that a narration's own match must vocalize to be used instead of the entry's
 MIN_RUN = 3  # agreeing words in a row before a word of another narration is compared
 
 
@@ -204,6 +211,25 @@ def vocalize(text: str, db_text: str | None) -> list[dict]:
                 if words[j]["tashkeel"] == "database" and words[j]["flag"] is None:
                     words[j]["flag"] = "near_difference"
     return words
+
+
+def bare(words: list[dict]) -> int:
+    return sum(w["tashkeel"] in ("none", "book") for w in words)
+
+
+def vocalize_narrations(tokens: list[str], words: list[dict], result: dict,
+                        narrations: dict[int, list[int]]) -> dict[int, dict]:
+    """Give each narration the marks of its own match where that fits better than the entry's.
+    Changes words; returns {narration: match} of those that took theirs."""
+    used = {}
+    for x in result.get("narrations") or []:
+        indexes = narrations[x["narration"]]
+        own = vocalize(" ".join(tokens[i] for i in indexes), x["match"]["text"])
+        if bare(own) + MIN_GAIN <= bare([words[i] for i in indexes]):
+            used[x["narration"]] = x["match"]
+            for i, w in zip(indexes, own):
+                words[i] = w
+    return used
 
 
 PLURAL_MIM = ("هُمْ", "هِمْ", "كُمْ", "تُمْ")
@@ -375,18 +401,29 @@ def main() -> None:
     results = {r["number"]: r for r in matches["results"]}
     readings_path = VOWELS_DIR / f"{args.name}.json"
     readings = json.loads(readings_path.read_text(encoding="utf-8"))["readings"] if readings_path.exists() else []
+    narrations = narration_words(args.name)
     second, hisn, dorar = SecondDatabase(), HisnAlMuslim(), Dorar(args.offline)
     entries = []
     for entry in book["entries"]:
         match = results[entry["number"]]["match"]
-        words = vocalize(corrected(entry, "text"), match["text"] if match else None)
+        text, parts = corrected(entry, "text"), narrations.get(entry["number"], {})
+        words = vocalize(text, match["text"] if match else None)
+        used = vocalize_narrations(text.split(), words, results[entry["number"]], parts)
         helping_vowels(words)
         seen, compared = {}, {}
         if any(w["tashkeel"] == "database" for w in words):
             tokens = [w["text"] for w in words]
-            other_text = second.find(match) if match else None
-            if other_text:
-                compared["open-hadith-data"] = len(compare(words, other_text, "open-hadith-data", 1, seen))
+            elsewhere = {i for n in used for i in parts[n]}
+            groups = [([i for i in range(len(words)) if i not in elsewhere], match)] if match else []
+            groups += [(parts[n], m) for n, m in used.items()]
+            for indexes, m in groups:
+                other_text = second.find(m)
+                if not other_text:
+                    continue
+                part: dict = {}
+                found = compare([words[i] for i in indexes], other_text, "open-hadith-data", 1, part)
+                compared["open-hadith-data"] = compared.get("open-hadith-data", 0) + len(found)
+                seen.update({indexes[k]: counts for k, counts in part.items()})
             keys = [k for k in (normalize_word(t) for t in tokens) if k]
             compared["hisn-al-muslim"] = len(set().union(*(compare(words, t, "hisn-al-muslim", MIN_RUN, seen)
                                                            for t in hisn.find(keys))))
@@ -407,6 +444,7 @@ def main() -> None:
             "number": entry["number"],
             "heading": corrected(entry, "heading"),
             "match": f"{match['collection']} {match['number']}" if match else None,
+            **({"narrations": {n: f"{m['collection']} {m['number']}" for n, m in used.items()}} if used else {}),
             "text": " ".join(w["text"] for w in words),
             "counts": dict(sorted(counts.items())),
             "compared": {k: v for k, v in compared.items() if v},

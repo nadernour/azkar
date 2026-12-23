@@ -128,6 +128,48 @@
       "reason": "Genitive after «في»."
     },
     {
+      "entry": 146,
+      "word": 124,
+      "vocalized": "**كَانَ",
+      "reading": "**كَانَ",
+      "reason": "The verb; only the chain before it is left out in the book."
+    },
+    {
+      "entry": 146,
+      "word": 146,
+      "vocalized": "لَهُ",
+      "reading": "لَهُ",
+      "reason": "The pronoun; its vowel is fixed."
+    },
+    {
+      "entry": 146,
+      "word": 155,
+      "vocalized": "لَهُ",
+      "reading": "لَهُ",
+      "reason": "The preposition with its pronoun."
+    },
+    {
+      "entry": 146,
+      "word": 225,
+      "vocalized": "أَمْسَيْنَا",
+      "reading": "أَمْسَيْنَا",
+      "reason": "The verb; only the chain before it is left out in the book."
+    },
+    {
+      "entry": 146,
+      "word": 269,
+      "vocalized": "الْقَبْرِ",
+      "reading": "الْقَبْرِ",
+      "reason": "Genitive after «عذاب»."
+    },
+    {
+      "entry": 146,
+      "word": 272,
+      "vocalized": "قَالَ",
+      "reading": "قَالَ",
+      "reason": "The verb."
+    },
+    {
       "entry": 147,
       "word": 3,
       "vocalized": "غَيْلاَنَ",
@@ -301,6 +343,13 @@
       "vocalized": "كَلِمَاتِهِ",
       "reading": "كَلِمَاتِهِ",
       "reason": "Genitive, governed by «مداد»."
+    },
+    {
+      "entry": 152,
+      "word": 108,
+      "vocalized": "سُبْحَانَ",
+      "reading": "سُبْحَانَ",
+      "reason": "Accusative, as in every narration of this dhikr."
     },
     {
       "entry": 153,

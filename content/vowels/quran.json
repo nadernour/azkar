@@ -247,6 +247,13 @@
       "reason": "Object of «قرأت»."
     },
     {
+      "entry": 226,
+      "word": 64,
+      "vocalized": "عَهْدِ",
+      "reading": "عَهْدِ",
+      "reason": "Genitive after «في»."
+    },
+    {
       "entry": 227,
       "word": 27,
       "vocalized": "حَدَّثَنَا",
@@ -500,6 +507,13 @@
     },
     {
       "entry": 239,
+      "word": 104,
+      "vocalized": "وَالْقُرْآنُ",
+      "reading": "وَالْقُرْآنُ",
+      "reason": "Nominative, joined to «السبعُ المثاني»; 28 narrations agree."
+    },
+    {
+      "entry": 239,
       "word": 105,
       "vocalized": "الْعَظِيمُ",
       "reading": "الْعَظِيمُ",
@@ -511,6 +525,13 @@
       "vocalized": "أُوتِيتُهُ",
       "reading": "أُوتِيتُهُ",
       "reason": "Passive past verb."
+    },
+    {
+      "entry": 239,
+      "word": 111,
+      "vocalized": "حَدَّثَنَا",
+      "reading": "حَدَّثَنَا",
+      "reason": "The verb; «وقال» before it changes nothing."
     },
     {
       "entry": 240,
@@ -819,6 +840,13 @@
       "vocalized": "النَّاسِ",
       "reading": "النَّاسِ",
       "reason": "Genitive, in the verse."
+    },
+    {
+      "entry": 248,
+      "word": 78,
+      "vocalized": "آيَاتٌ",
+      "reading": "آيَاتٌ",
+      "reason": "Nominative, the deputy subject of «أُنزلت»."
     },
     {
       "entry": 249,
@@ -1407,6 +1435,20 @@
       "vocalized": "رَسُولُ",
       "reading": "رَسُولُ",
       "reason": "The ending doesn't depend on the difference nearby (book «داود فسجدها», database «∅»)."
+    },
+    {
+      "entry": 271,
+      "word": 1,
+      "vocalized": "أَبُو",
+      "reading": "أَبُو",
+      "reason": "Subject of «حدثنا»."
+    },
+    {
+      "entry": 271,
+      "word": 3,
+      "vocalized": "بْنُ",
+      "reading": "بْنُ",
+      "reason": "Nominative, in apposition to «أبو بكر»."
     },
     {
       "entry": 271,

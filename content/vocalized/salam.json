@@ -3475,18 +3475,19 @@
       "number": 362,
       "heading": "التسليم على النساء",
       "match": "bukhari 938",
-      "text": "حَدَّثَنَا سَعِيدُ بْنُ أَبِي مَرْيَمَ قَالَ : حَدَّثَنَا أَبُو غَسَّانَ قَالَ : حَدَّثَنِي أَبُو حَازِمٍ **عَنْ سَهْلٍ قَالَ ، كَانَتْ فِينَا امْرَأَةٌ تَجْعَلُ عَلَى أَرْبِعَاءَ فِي مَزْرَعَةٍ لَهَا سِلْقًا ، فَكَانَتْ إِذَا كَانَ يَوْمُ جُمُعَةٍ تَنْزِعُ أُصُولَ السِّلْقِ فَتَجْعَلُهُ فِي قِدْرٍ ، ثُمَّ تَجْعَلُ عَلَيْهِ قَبْضَةً مِنْ شَعِيرٍ تَطْحَنُهَا ، فَتَكُونُ أُصُولُ السِّلْقِ عَرْقَهُ وَكُنَّا نَنْصَرِفُ مِنْ صَلاَةِ الْجُمُعَةِ فَنُسَلِّمُ عَلَيْهَا فَتُقَرِّبُ ذَلِكَ الطَّعَامَ إِلَيْنَا فَنَلْعَقُهُ ، وَكُنَّا نَتَمَنَّى يَوْمَ الْجُمُعَةِ لِطَعَامِهَا ذَلِكَ .** حدثنا عبد الله بن مسلمة قال : حدثنا ابن أبي حازم عن أبيه **عن سهل بهذا وقال : ما كنا نقيل ولا نتغدى إلا بعد الجمعة .**",
+      "narrations": {
+        "2": "bukhari 939"
+      },
+      "text": "حَدَّثَنَا سَعِيدُ بْنُ أَبِي مَرْيَمَ قَالَ : حَدَّثَنَا أَبُو غَسَّانَ قَالَ : حَدَّثَنِي أَبُو حَازِمٍ **عَنْ سَهْلٍ قَالَ ، كَانَتْ فِينَا امْرَأَةٌ تَجْعَلُ عَلَى أَرْبِعَاءَ فِي مَزْرَعَةٍ لَهَا سِلْقًا ، فَكَانَتْ إِذَا كَانَ يَوْمُ جُمُعَةٍ تَنْزِعُ أُصُولَ السِّلْقِ فَتَجْعَلُهُ فِي قِدْرٍ ، ثُمَّ تَجْعَلُ عَلَيْهِ قَبْضَةً مِنْ شَعِيرٍ تَطْحَنُهَا ، فَتَكُونُ أُصُولُ السِّلْقِ عَرْقَهُ وَكُنَّا نَنْصَرِفُ مِنْ صَلاَةِ الْجُمُعَةِ فَنُسَلِّمُ عَلَيْهَا فَتُقَرِّبُ ذَلِكَ الطَّعَامَ إِلَيْنَا فَنَلْعَقُهُ ، وَكُنَّا نَتَمَنَّى يَوْمَ الْجُمُعَةِ لِطَعَامِهَا ذَلِكَ .** حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مَسْلَمَةَ قَالَ : حَدَّثَنَا ابْنُ أَبِي حَازِمٍ عَنْ أَبِيهِ **عَنْ سَهْلٍ بِهَذَا وَقَالَ : مَا كُنَّا نَقِيلُ وَلاَ نَتَغَدَّى إِلاَّ بَعْدَ الْجُمُعَةِ .**",
       "counts": {
-        "database": 66,
+        "database": 90,
         "near_difference": 1,
-        "no_match": 24,
-        "none": 24,
         "read_kept": 2,
         "readings": 1
       },
       "compared": {
-        "open-hadith-data": 66,
-        "dorar": 39
+        "open-hadith-data": 90,
+        "dorar": 48
       },
       "words": [
         {
@@ -3574,6 +3575,9 @@
           "tashkeel": "database",
           "flag": null,
           "readings": {
+            "dorar": {
+              "same": 1
+            },
             "open-hadith-data": {
               "سَهْلِ": 1
             }
@@ -3867,34 +3871,34 @@
           "flag": null
         },
         {
-          "text": "حدثنا",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "حَدَّثَنَا",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "عبد",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "عَبْدُ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "الله",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "اللَّهِ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "بن",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "بْنُ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "مسلمة",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "مَسْلَمَةَ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "قال",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "قَالَ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
           "text": ":",
@@ -3902,54 +3906,54 @@
           "flag": null
         },
         {
-          "text": "حدثنا",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "حَدَّثَنَا",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "ابن",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "ابْنُ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "أبي",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "أَبِي",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "حازم",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "حَازِمٍ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "عن",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "عَنْ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "أبيه",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "أَبِيهِ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "**عن",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "**عَنْ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "سهل",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "سَهْلٍ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "بهذا",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "بِهَذَا",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "وقال",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "وَقَالَ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
           "text": ":",
@@ -3957,44 +3961,44 @@
           "flag": null
         },
         {
-          "text": "ما",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "مَا",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "كنا",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "كُنَّا",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "نقيل",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "نَقِيلُ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "ولا",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "وَلاَ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "نتغدى",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "نَتَغَدَّى",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "إلا",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "إِلاَّ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "بعد",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "بَعْدَ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "الجمعة",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "الْجُمُعَةِ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
           "text": ".**",

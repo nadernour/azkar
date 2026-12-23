@@ -304,38 +304,17 @@
     },
     {
       "entry": 577,
-      "word": 78,
-      "vocalized": "بْنُ",
-      "reading": "بْنِ",
-      "reason": "The book has «عن ضمرة بن سعيد», where the database's chain differs: genitive after «عن» («ضمرةَ بنِ سعيدٍ»)."
+      "word": 103,
+      "vocalized": "الْجُمُعَةِ",
+      "reading": "الْجُمُعَةِ",
+      "reason": "Genitive after «يوم», as in the cited hadith («يَوْمَ الْجُمُعَةِ»)."
     },
     {
       "entry": 577,
-      "word": 79,
-      "vocalized": "سَعِيدٍ",
-      "reading": "سَعِيدٍ",
-      "reason": "Genitive, governed by «بن»."
-    },
-    {
-      "entry": 577,
-      "word": 80,
-      "vocalized": "**عَنْ",
-      "reading": "**عَنْ",
-      "reason": "The preposition."
-    },
-    {
-      "entry": 577,
-      "word": 83,
-      "vocalized": "ابْنِ",
-      "reading": "ابْنِ",
-      "reason": "The ending doesn't depend on the difference nearby (book «عبيد الله», database «إِبْرَاهِيمَ»)."
-    },
-    {
-      "entry": 577,
-      "word": 90,
-      "vocalized": "بْنِ",
-      "reading": "بْنُ",
-      "reason": "The book has «كتب الضحاك بن قيس»: in apposition to the subject, nominative (the database's text runs differently here)."
+      "word": 104,
+      "vocalized": "فَقَالَ",
+      "reading": "فَقَالَ",
+      "reason": "The verb."
     },
     {
       "entry": 580,

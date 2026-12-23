@@ -8912,99 +8912,102 @@
       "number": 174,
       "heading": "حرز من السم والسحر",
       "match": "bukhari 5769",
-      "text": "حدثنا علي حدثنا مروان أخبرنا هاشم أخبرنا عامر بن سعد **عن أبيه رضي الله عنه قال : قال رسول الله ﷺ : « من اصطبح كل يوم تمرات عجوة لم يضره سم ولا سحر ذلك اليوم إلى الليل » . وقال غيره : « سبع تمرات » .** **قال الإمام البخاري فتح ج١٠ ص٢٣٨ :** حَدَّثَنَا إِسْحَاقُ بْنُ مَنْصُورٍ أَخْبَرَنَا أَبُو أُسَامَةَ حَدَّثَنَا هَاشِمُ بْنُ هَاشِمٍ قَالَ : سَمِعْتُ عَامِرَ ابْنَ سَعْدٍ **سَمِعْتُ سَعْدًا رضي الله عنه يَقُولُ : سَمِعْتُ رَسُولَ اللَّهِ ﷺ يَقُولُ : « مَنْ تَصَبَّحَ سَبْعَ تَمَرَاتٍ عَجْوَةً لَمْ يَضُرُّهُ ذَلِكَ الْيَوْمَ سَمٌّ وَلاَ سِحْرٌ » .**",
+      "narrations": {
+        "1": "bukhari 5768"
+      },
+      "text": "حَدَّثَنَا عَلِيٌّ حَدَّثَنَا مَرْوَانُ أَخْبَرَنَا هَاشِمٌ أَخْبَرَنَا عَامِرُ بْنُ سَعْدٍ **عَنْ أَبِيهِ رضي الله عنه قَالَ : قَالَ رسول الله ﷺ : « مَنِ اصْطَبَحَ كُلَّ يَوْمٍ تَمَرَاتٍ عَجْوَةً لَمْ يَضُرُّهُ سَمٌّ وَلاَ سِحْرٌ ذَلِكَ الْيَوْمَ إِلَى اللَّيْلِ » . وقال غيره : « سبع تمرات » .** **قال الإمام البخاري فتح ج١٠ ص٢٣٨ :** حَدَّثَنَا إِسْحَاقُ بْنُ مَنْصُورٍ أَخْبَرَنَا أَبُو أُسَامَةَ حَدَّثَنَا هَاشِمُ بْنُ هَاشِمٍ قَالَ : سَمِعْتُ عَامِرَ ابْنَ سَعْدٍ **سَمِعْتُ سَعْدًا رضي الله عنه يَقُولُ : سَمِعْتُ رَسُولَ اللَّهِ ﷺ يَقُولُ : « مَنْ تَصَبَّحَ سَبْعَ تَمَرَاتٍ عَجْوَةً لَمْ يَضُرُّهُ ذَلِكَ الْيَوْمَ سَمٌّ وَلاَ سِحْرٌ » .**",
       "counts": {
-        "database": 38,
-        "near_difference": 1,
-        "no_match": 44,
-        "none": 44,
-        "read_kept": 5,
-        "readings": 4
+        "database": 70,
+        "near_difference": 3,
+        "no_match": 12,
+        "none": 12,
+        "read_kept": 10,
+        "readings": 7
       },
       "compared": {
-        "open-hadith-data": 34,
-        "dorar": 11
+        "open-hadith-data": 63,
+        "dorar": 22
       },
       "words": [
         {
-          "text": "حدثنا",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "حَدَّثَنَا",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "علي",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "عَلِيٌّ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "حدثنا",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "حَدَّثَنَا",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "مروان",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "مَرْوَانُ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "أخبرنا",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "أَخْبَرَنَا",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "هاشم",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "هَاشِمٌ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "أخبرنا",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "أَخْبَرَنَا",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "عامر",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "عَامِرُ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "بن",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "بْنُ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "سعد",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "سَعْدٍ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "**عن",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "**عَنْ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "أبيه",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "أَبِيهِ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
           "text": "رضي",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "tashkeel": "database",
+          "flag": null
         },
         {
           "text": "الله",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "tashkeel": "database",
+          "flag": null
         },
         {
           "text": "عنه",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "قال",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "قَالَ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
           "text": ":",
@@ -9012,9 +9015,10 @@
           "flag": null
         },
         {
-          "text": "قال",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "قَالَ",
+          "tashkeel": "database",
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "رسول",
@@ -9042,79 +9046,108 @@
           "flag": null
         },
         {
-          "text": "من",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "مَنِ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "اصطبح",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "اصْطَبَحَ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "كل",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "كُلَّ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "يوم",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "يَوْمٍ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "تمرات",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "تَمَرَاتٍ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "عجوة",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "عَجْوَةً",
+          "tashkeel": "database",
+          "flag": null,
+          "readings": {
+            "dorar": {
+              "عجوةٍ": 1,
+              "same": 2
+            },
+            "open-hadith-data": {
+              "same": 1
+            }
+          },
+          "read": "kept"
         },
         {
-          "text": "لم",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "لَمْ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "يضره",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "يَضُرُّهُ",
+          "tashkeel": "database",
+          "flag": null,
+          "readings": {
+            "dorar": {
+              "يَضُرَّه": 2
+            },
+            "open-hadith-data": {
+              "يَضُرَّهُ": 1
+            }
+          },
+          "read": "kept"
         },
         {
-          "text": "سم",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "سَمٌّ",
+          "tashkeel": "database",
+          "flag": null,
+          "readings": {
+            "dorar": {
+              "سُمٌّ": 2
+            },
+            "open-hadith-data": {
+              "سُمٌّ": 1
+            }
+          },
+          "read": "kept"
         },
         {
-          "text": "ولا",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "وَلاَ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "سحر",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "سِحْرٌ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "ذلك",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "ذَلِكَ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "اليوم",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "الْيَوْمَ",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "إلى",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "إِلَى",
+          "tashkeel": "database",
+          "flag": null
         },
         {
-          "text": "الليل",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "اللَّيْلِ",
+          "tashkeel": "database",
+          "flag": "near_difference",
+          "read": "kept"
         },
         {
           "text": "»",
@@ -9385,7 +9418,7 @@
             "dorar": {
               "عَجوةٍ،": 1,
               "same": 5,
-              "عَجْوةٍ،": 1
+              "عَجْوةٍ،": 2
             },
             "open-hadith-data": {
               "same": 1
@@ -9405,10 +9438,10 @@
           "readings": {
             "dorar": {
               "يَضُرَّه": 5,
-              "يضُرَّهُ": 1,
+              "يضُرَّهُ": 2,
               "same": 2,
               "يضرَّهُ": 1,
-              "يَضُرَّهُ": 2
+              "يَضُرَّهُ": 3
             },
             "open-hadith-data": {
               "يَضُرَّهُ": 1
@@ -9427,7 +9460,7 @@
           "flag": null,
           "readings": {
             "dorar": {
-              "same": 11,
+              "same": 13,
               "اليَومِ": 1,
               "اليومِ": 1
             },
@@ -9443,8 +9476,9 @@
           "flag": null,
           "readings": {
             "dorar": {
-              "same": 5,
-              "سُمٌّ": 8
+              "same": 6,
+              "سُمٌّ": 8,
+              "سُمٌّ،": 1
             },
             "open-hadith-data": {
               "سُمٌّ": 1

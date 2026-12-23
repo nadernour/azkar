@@ -269,6 +269,41 @@
     },
     {
       "entry": 553,
+      "word": 3,
+      "vocalized": "عُمَرَ",
+      "reading": "عُمَرَ",
+      "reason": "Genitive after «أبي», a name without tanween."
+    },
+    {
+      "entry": 553,
+      "word": 5,
+      "vocalized": "سُفْيَانُ",
+      "reading": "سُفْيَانُ",
+      "reason": "Subject of «أخبرنا», as of the database's «حدثنا»."
+    },
+    {
+      "entry": 553,
+      "word": 18,
+      "vocalized": "الْيَمَانِ",
+      "reading": "الْيَمَانِ",
+      "reason": "Genitive after «بن»."
+    },
+    {
+      "entry": 553,
+      "word": 19,
+      "vocalized": "أَنَّ",
+      "reading": "أَنَّ",
+      "reason": "The particle «أنّ»."
+    },
+    {
+      "entry": 553,
+      "word": 43,
+      "vocalized": "عِبَادَكَ",
+      "reading": "عِبَادَكَ",
+      "reason": "Object of «تبعث»."
+    },
+    {
+      "entry": 553,
       "word": 51,
       "vocalized": "حَدَّثَنَا",
       "reading": "حَدَّثَنَا",

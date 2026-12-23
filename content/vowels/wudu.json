@@ -52,6 +52,13 @@
     },
     {
       "entry": 32,
+      "word": 26,
+      "vocalized": "بْنِ",
+      "reading": "بْنِ",
+      "reason": "Genitive, in apposition to «عقبةَ» after «عن»; dorar.net's one text copies the fatha of the name before it."
+    },
+    {
+      "entry": 32,
       "word": 113,
       "vocalized": "فَيُبْلِغُ",
       "reading": "فَيُبْلِغُ",
@@ -77,6 +84,27 @@
       "vocalized": "شَاءَ",
       "reading": "شَاءَ",
       "reason": "Past verb in the relative clause."
+    },
+    {
+      "entry": 32,
+      "word": 142,
+      "vocalized": "أَبُو",
+      "reading": "أَبُو",
+      "reason": "Subject of «حدثنا»."
+    },
+    {
+      "entry": 32,
+      "word": 174,
+      "vocalized": "بْنِ",
+      "reading": "بْنِ",
+      "reason": "Genitive, in apposition to «عقبةَ» after «عن»; 10 narrations agree."
+    },
+    {
+      "entry": 32,
+      "word": 175,
+      "vocalized": "عَامِرٍ",
+      "reading": "عَامِرٍ",
+      "reason": "Genitive with tanween, since «بن» doesn't follow; 13 narrations agree."
     },
     {
       "entry": 33,

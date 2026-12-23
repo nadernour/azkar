@@ -500,7 +500,19 @@
       "grading": "صحيح",
       "takhrij": "ورواه أبو داود ج٢ ص١٥٤ مختصرا ، وابن ماجه مختصرا رقم ١٣٥٣ ، وأخرجه النسائي ج٢ ص١٧٩ ، وأحمد ٣ / ١٣١ ، ١٩٢ ، ٢٨٩ .",
       "footnotes": [],
-      "corrections": [],
+      "corrections": [
+        {
+          "id": 45,
+          "field": "text",
+          "printed": "الأسدي",
+          "corrected": "الأزدي",
+          "confidence": 0.9,
+          "status": "approved",
+          "decided_by": "auto",
+          "source": "transcriber",
+          "reason": "Transcriber's judgment: the nisba of Jarir ibn Hazim is «الأزدي» in the cited hadith (bukhari 5045) and in every narration that gives it; no narration has «الأسدي». Found on 2026-12-12, when the entry's narrations were matched one by one; the scan (p. 148) prints it so."
+        }
+      ],
       "transcriber_notes": [
         "The second chain («حدثنا عمرو بن عاصم …») has no number of its own and is kept in text. «ثم قرأ» is printed regular, the rest bold. Marks as printed: «يمُدُّ», «مدًّا» (heading and text, zoomed)."
       ]

@@ -16,8 +16,20 @@ is the chain of narrators, the bold is the hadith, and regular type after it
 (further chains, a narrator's remark) is "after". Entries whose type mixes
 more than that (a second narration, the Sheikh's remarks between bold parts,
 a chain printed in bold) keep their regular and bold parts in order and are
-marked "needs_split": they are separated by reading them, in the next part of
-step 7.
+marked "needs_split": they are separated by reading them, in the layer.
+
+The layer (content/layer/<chapter>.json, tools/layer.py, docs/layer.md) adds
+what reading each entry gives: its title, the words to say with their count,
+sections and virtue, other entries it repeats or supports, and its parts where
+the type doesn't show them (which then replace the split by type). Its spans
+are word numbers into the vocalized text, so their display text has the
+tashkeel. Chapters without a layer file yet have no titles or words to say.
+"sections" holds the keys of content/sections.json, the app's categories and
+sub-categories with their Arabic names.
+
+Spelling: the book's letter forms are kept as printed in content/book and
+content/vocalized; everything written here is in the app's modern spelling
+(«فى» → «في»), by tools/spelling.py and content/spelling.tsv.
 
 Status: "accepted" for every grading the Sheikh gives as sahih or hasan (with
 «لغيره», «لشواهده» …), "weak" for «ضعيف», "none" when no grading is printed.
@@ -25,7 +37,7 @@ The grading itself is kept as printed.
 
 Reference: the matched collection and standard hadith number, only for a firm
 match ("matched") in hadith-api with a standard number (match.py links only
-those). Open-Hadith-Data's numbers (Musnad Ahmad, al-Darimi and the gaps of
+those), of the entry or of the first of its narrations. Open-Hadith-Data's numbers (Musnad Ahmad, al-Darimi and the gaps of
 hadith-api) follow its own numbering, and weak matches are uncertain, so those
 entries show the book's citation alone.
 
@@ -36,6 +48,8 @@ The build stops, writing nothing, when:
   tashkeel (rerun tools/vocalize.py), or an entry has no vocalized text or match
 - a word still waits for its vowels to be read (tools/vowel_list.py)
 - an entry number is missing or repeated, or a grading is unknown
+- a layer file fails tools/layer.py check (a span whose words changed, …)
+- a final «ى» or «ي» is in doubt, or a row of content/spelling.tsv is no longer used
 """
 
 import csv
@@ -46,12 +60,14 @@ import sys
 from collections import Counter
 
 from book import corrected
+from spelling import modern, unused
 from vowel_list import bold_flags, to_read
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 BOOK = ROOT / "content" / "book"
 VOCALIZED = ROOT / "content" / "vocalized"
 MATCHES = ROOT / "content" / "matches"
+LAYER = ROOT / "content" / "layer"
 OUT = ROOT / "content" / "app"
 
 TASHKEEL = re.compile("[ؐ-ًؚ-ٰٟـ]")
@@ -94,6 +110,48 @@ def runs(text: str) -> list[list]:
     return out
 
 
+def shown_words(words: list[dict]) -> list[str]:
+    """An entry's vocalized words in the app's spelling, with the «**» marks.
+    All of them at once: some are read by the words around them."""
+    return modern(" ".join(w["text"] for w in words)).split()
+
+
+def span_display(words: list[dict], spans: list[list[int]]) -> str:
+    """The words a layer's spans cover as the app shows them, joined, without the «**» marks."""
+    shown = shown_words(words)
+    return " ".join(w.replace("**", "") for a, b in spans for w in shown[a:b + 1])
+
+
+def wording(w: dict) -> dict:
+    """What an instruction card suggests saying, vocalized, with its own count if it has one."""
+    import layer
+    return {"text": layer.wording_text(w, span_display), **({"count": w["count"]} if "count" in w else {})}
+
+
+def apply_layer(entry: dict, item: dict, words: list[dict]) -> None:
+    """Adds the layer's reading of the entry to its record."""
+    entry["title"] = span_display(words, item["title"]["words"])
+    if item.get("parts"):
+        entry["parts"] = [{"kind": p["kind"], **({"narration": p["narration"]} if "narration" in p else {}),
+                           "text": span_display(words, p["words"])} for p in item["parts"]]
+        entry["needs_split"] = False
+        hadith = [p["words"] for p in item["parts"] if p["kind"] == "hadith"]
+        entry["search"] = search_copy(" ".join(span_display(words, h) for h in hadith))
+    entry["say"] = [{
+        "text": span_display(words, s["words"]),
+        "count": s["count"],
+        "sections": s.get("sections") or [],
+        **({"instruction": True} if s.get("instruction") else {}),
+        **({"wording": [wording(w) for w in s["wording"]]} if s.get("wording") else {}),
+        **({"quran": s["quran"]} if s.get("quran") else {}),
+        "same_as": s.get("same_as"),
+        "virtue": span_display(words, s["virtue"]["words"]) if s.get("virtue") else None,
+        "note": modern(s["note"]) if s.get("note") else None,
+    } for s in item.get("say") or []]
+    entry["supports"] = item.get("supports") or []
+    entry["layer_note"] = modern(item["note"]) if item.get("note") else None
+
+
 def parts(text: str) -> tuple[list[dict], bool]:
     """The entry's parts and whether it still needs to be split by reading."""
     r = runs(text)
@@ -117,8 +175,13 @@ def status(grading: str | None) -> str:
 
 
 def reference(result: dict) -> dict | None:
-    m = result.get("match")
-    if result["status"] != "matched" or not m or m["source"] != "hadith-api" or not m.get("url"):
+    def standard(m: dict | None) -> bool:
+        return bool(m and m["source"] == "hadith-api" and m.get("url"))
+
+    m = result.get("match") if result["status"] == "matched" else None
+    if not standard(m):  # the first narration's own match, where the entry quotes several
+        m = next((x["match"] for x in result.get("narrations") or [] if x["narration"] == 1), None)
+    if not standard(m):
         return None
     return {"collection": m["collection"], "number": m["number"].split(".")[0], "url": m["url"]}
 
@@ -132,8 +195,8 @@ def check_corrections(item: dict, fields: set[str], where: str) -> None:
 def later(item: dict) -> dict:
     notes = item.get("footnotes") or []
     return {
-        "takhrij": corrected(item, "takhrij") if item.get("takhrij") else None,
-        "footnotes": [corrected(item, f"footnotes.{i}") for i in range(len(notes))],
+        "takhrij": modern(corrected(item, "takhrij")) if item.get("takhrij") else None,
+        "footnotes": [modern(corrected(item, f"footnotes.{i}")) for i in range(len(notes))],
     }
 
 
@@ -149,23 +212,27 @@ def build_entry(e: dict, v: dict, m: dict, slug: str, title: str) -> dict:
     if unread:
         raise BuildError(f"{where}: {len(unread)} word(s) wait for their vowels to be read "
                          f"(tools/vowel_list.py {slug} --entry {e['number']})")
-    p, needs_split = parts(v["text"])
+    p, needs_split = parts(" ".join(shown_words(v["words"])))
     bold = [x["text"] for x in p if x["kind"] in ("hadith", "bold")]
     grading = corrected(e, "grading") if e.get("grading") else None
     return {
         "number": e["number"],
         "item": e.get("label"),
         "chapter": slug,
-        "chapter_title": title,
+        "chapter_title": modern(title),
         "book_page": e["book_page"],
-        "heading": corrected(e, "heading") if e.get("heading") else None,
+        "heading": modern(corrected(e, "heading")) if e.get("heading") else None,
         "parts": p,
         "needs_split": needs_split,
-        "grading": grading,
+        "grading": modern(grading) if grading else None,
         "status": status(grading),
-        "citation": e["citation"],
+        "citation": modern(e["citation"]),
         "reference": reference(m),
-        "search": search_copy(" ".join(bold) if bold else text),
+        "search": search_copy(" ".join(bold) if bold else modern(text)),
+        "title": None,
+        "say": [],
+        "supports": [],
+        "layer_note": None,
         "later": later(e),
     }
 
@@ -176,13 +243,13 @@ def build_author(a: dict, slug: str, title: str) -> dict:
     a = {**a, "number": where}  # corrected() names the item in its errors
     return {
         "chapter": slug,
-        "chapter_title": title,
+        "chapter_title": modern(title),
         "book_page": a["book_page"],
         "after_entry": a.get("after_entry"),
-        "heading": corrected(a, "heading") if a.get("heading") else None,
+        "heading": modern(corrected(a, "heading")) if a.get("heading") else None,
         "kind": a["kind"],
-        "text": corrected(a, "text") if a.get("text") else "",
-        "later": {"footnotes": [corrected(a, f"footnotes.{i}") for i in range(len(a.get("footnotes") or []))]},
+        "text": modern(corrected(a, "text")) if a.get("text") else "",
+        "later": {"footnotes": [modern(corrected(a, f"footnotes.{i}")) for i in range(len(a.get("footnotes") or []))]},
     }
 
 
@@ -190,16 +257,27 @@ def build() -> tuple[list[dict], list[dict], Counter]:
     units = list(csv.DictReader((BOOK / "chapters.tsv").open(encoding="utf-8"), delimiter="\t"))
     units.sort(key=lambda u: int(u["from_page"]))
     entries, authors, bare = [], [], Counter()
+    import layer  # imports this module's helpers
+    layers = sorted(p.stem for p in LAYER.glob("*.json"))
+    errors = layer.check_chapters(layers)
+    if errors:
+        raise BuildError(f"the layer has {len(errors)} problem(s), the first: {errors[0]} "
+                         f"(tools/layer.py check)")
     for u in units:
         slug, title = u["slug"], u["title"]
         book = json.loads((BOOK / f"{slug}.json").read_text(encoding="utf-8"))
         voc = {x["number"]: x for x in json.loads((VOCALIZED / f"{slug}.json").read_text(encoding="utf-8"))["entries"]}
         mat = {x["number"]: x for x in json.loads((MATCHES / f"{slug}.json").read_text(encoding="utf-8"))["results"]}
+        lay = {}
+        if slug in layers:
+            lay = {x["entry"]: x for x in json.loads((LAYER / f"{slug}.json").read_text(encoding="utf-8"))["entries"]}
         for e in book["entries"]:
             if e["number"] not in voc or e["number"] not in mat:
                 raise BuildError(f"{slug} entry {e['number']}: no vocalized text or match; run tools/pipeline.py {slug}")
             v = voc[e["number"]]
             entries.append(build_entry(e, v, mat[e["number"]], slug, title))
+            if e["number"] in lay:
+                apply_layer(entries[-1], lay[e["number"]], v["words"])
             for w, b in zip(v["words"], bold_flags(v["words"])):
                 if b and w["tashkeel"] in ("database", "book", "none"):
                     bare[w["tashkeel"] == "none"] += 1
@@ -207,7 +285,9 @@ def build() -> tuple[list[dict], list[dict], Counter]:
     numbers = [e["number"] for e in entries]
     if len(set(numbers)) != len(numbers) or set(numbers) != set(range(1, len(numbers) + 1)):
         raise BuildError("entry numbers are missing or repeated")
-    return entries, authors, bare
+    if unused():
+        raise BuildError(f"content/spelling.tsv has rows no text uses: {', '.join(unused())}")
+    return entries, authors, bare, layers
 
 
 def write(path: pathlib.Path, data: list) -> None:
@@ -216,7 +296,7 @@ def write(path: pathlib.Path, data: list) -> None:
 
 def main() -> None:
     try:
-        entries, authors, bare = build()
+        entries, authors, bare, layers = build()
     except (BuildError, ValueError) as err:
         sys.exit(f"build stopped: {err}")
     OUT.mkdir(parents=True, exist_ok=True)
@@ -232,6 +312,11 @@ def main() -> None:
           + " ".join(str(e["number"]) for e in entries if e["needs_split"]))
     print(f"  {refs} with a standard hadith number; {len(entries) - refs} with the book's citation alone")
     print(f"  hadith words without tashkeel: {bare[True]} of {bare[True] + bare[False]}")
+    titled = [e for e in entries if e["title"]]
+    print(f"  layer: {len(layers)} chapter(s), {len(titled)} entries read; "
+          f"{sum(1 for e in titled if e['say'])} with words to say "
+          f"({sum(len(e['say']) for e in entries)} dhikr), "
+          f"{sum(1 for e in entries if any(s['sections'] for s in e['say']))} in a section")
     print(f"{len(authors)} passages of the Sheikh's own text: "
           + ", ".join(f"{n} {k}" for k, n in Counter(a["kind"] for a in authors).most_common()))
     print(f"Wrote {(OUT / 'entries.json').relative_to(ROOT)} and {(OUT / 'author_text.json').relative_to(ROOT)}")

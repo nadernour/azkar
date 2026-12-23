@@ -209,7 +209,19 @@
       "grading": "صحيح",
       "takhrij": "ورواه أبو داود ج١ ص٦٧٠ ، وأخرج ابن ماجه الحديث الثاني رقم ١١١٩ ، وابن ماجه أيضا رقم ١٢٨١ ، والنسائيّ ج٣ ص١١٢ ، والترمذي ج٣ ص٧٨ تحفة ، وابن أبي شيبة ص١٧٦ ج٢ ، والدارمي ج١ ص٣٧٧ ، وأحمد ٤ / ٢٧١ ، ٢٧٣ ، ٢٧٦ ، ٢٧٧ ، وابن الجارود في المنتقى ص١٠١ رقم ٢٦٥ ورقم ٣٠٠ .",
       "footnotes": [],
-      "corrections": [],
+      "corrections": [
+        {
+          "id": 7,
+          "field": "text",
+          "printed": "عمرو بن الناقد",
+          "corrected": "عمرو الناقد",
+          "confidence": 0.95,
+          "status": "approved",
+          "decided_by": "auto",
+          "source": "transcriber",
+          "reason": "Transcriber's judgment: the narrator is Amr al-Naqid: «عمرو الناقد» in the cited hadith (muslim 878.03), in all 181 narrations and in entries 152, 271, 329 and 463; «بن» was added in print. Found on 2026-12-12, when the entry's narrations were matched one by one; the scan (p. 359) prints it so."
+        }
+      ],
       "transcriber_notes": [
         "Runs from p. 359 onto p. 360. A further chain without an entry number of its own («وحدثنا عمرو بن الناقد …») is kept in text as printed."
       ]

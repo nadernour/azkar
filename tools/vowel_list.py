@@ -30,6 +30,7 @@ import difflib
 import json
 import pathlib
 
+from match import narration_words
 from vocalize import token_words
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -85,8 +86,9 @@ def sources(readings: dict) -> str:
 
 def listing(name: str, entry: int | None) -> None:
     doc = json.loads((VOCALIZED / f"{name}.json").read_text(encoding="utf-8"))
-    matches = {r["number"]: r["match"] for r in
+    results = {r["number"]: r for r in
                json.loads((MATCHES / f"{name}.json").read_text(encoding="utf-8"))["results"]}
+    narrations = narration_words(name)
     done = recorded_words(name)
     for e in doc["entries"]:
         if entry is not None and e["number"] != entry:
@@ -94,8 +96,15 @@ def listing(name: str, entry: int | None) -> None:
         words = e["words"]
         tokens = [w["text"] for w in words]
         bold = bold_flags(words)
-        match = matches.get(e["number"])
+        match = results[e["number"]]["match"]
         diffs = differences(tokens, match["text"]) if match else []
+        # A narration vocalized from its own match is compared with that hadith.
+        for n in e.get("narrations") or {}:
+            at = narrations[e["number"]][int(n)]
+            own = next(x["match"] for x in results[e["number"]]["narrations"] if x["narration"] == int(n))
+            diffs = [d for d in diffs if not any(d[0] - 1 <= i <= d[1] + 1 for i in at)]
+            for lo, hi, b, d in differences([tokens[i] for i in at], own["text"]):
+                diffs.append((at[lo] if lo < len(at) else at[-1] + 1, at[hi] if hi >= 0 else at[0] - 1, b, d))
         for i, w in enumerate(words):
             if not to_read(w, (e["number"], i) in done):
                 continue

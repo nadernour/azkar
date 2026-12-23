@@ -1,0 +1,58 @@
+[
+  {"key": "morning-evening", "name": "الصباح والمساء", "sections": [
+    {"key": "morning", "name": "أذكار الصباح"},
+    {"key": "evening", "name": "أذكار المساء"}]},
+  {"key": "prayer", "name": "الصلاة", "sections": [
+    {"key": "wudu", "name": "الوضوء"},
+    {"key": "adhan", "name": "الأذان والإقامة"},
+    {"key": "mosque", "name": "الذهاب إلى المسجد ودخوله"},
+    {"key": "prayer-opening", "name": "افتتاح الصلاة"},
+    {"key": "ruku-sujud", "name": "الركوع والسجود"},
+    {"key": "tashahhud", "name": "التشهد والتسليم"},
+    {"key": "in-prayer", "name": "مواضع أخرى في الصلاة"},
+    {"key": "after-prayer", "name": "بعد الصلاة"},
+    {"key": "night-prayer", "name": "قيام الليل والوتر"}]},
+  {"key": "sleep-waking", "name": "النوم", "sections": [
+    {"key": "bedtime", "name": "عند النوم"},
+    {"key": "waking", "name": "عند الاستيقاظ"},
+    {"key": "dreams", "name": "الرؤيا"}]},
+  {"key": "daily-life", "name": "البيت والطعام", "sections": [
+    {"key": "home", "name": "البيت والاستئذان"},
+    {"key": "toilet", "name": "الخلاء"},
+    {"key": "food", "name": "الطعام والشراب"},
+    {"key": "clothes", "name": "الثوب الجديد"},
+    {"key": "slaughter", "name": "الذبح"}]},
+  {"key": "travel-hajj", "name": "السفر والحج", "sections": [
+    {"key": "travel", "name": "السفر"},
+    {"key": "hajj", "name": "الحج والعمرة"}]},
+  {"key": "hardship", "name": "المرض والشدة", "sections": [
+    {"key": "illness", "name": "المرض والرقية"},
+    {"key": "distress", "name": "الكرب والفزع"},
+    {"key": "waswas", "name": "الغضب والوسوسة"},
+    {"key": "enemy", "name": "لقاء العدو"}]},
+  {"key": "death", "name": "الجنائز", "sections": [
+    {"key": "bereavement", "name": "الاحتضار والمصيبة والتعزية"},
+    {"key": "funeral", "name": "صلاة الجنازة والدفن"},
+    {"key": "graves", "name": "زيارة القبور"}]},
+  {"key": "people", "name": "مع الناس", "sections": [
+    {"key": "greeting", "name": "السلام"},
+    {"key": "sneezing", "name": "العطاس"},
+    {"key": "gathering", "name": "المجالس والخطب"},
+    {"key": "marriage", "name": "الزواج والأولاد"},
+    {"key": "kindness", "name": "المعروف والصدقة"}]},
+  {"key": "occasions", "name": "الأحوال والمواسم", "sections": [
+    {"key": "weather", "name": "المطر والريح والكسوف"},
+    {"key": "animals", "name": "أصوات الحيوان"},
+    {"key": "joy", "name": "التعجب والسرور"},
+    {"key": "friday", "name": "الجمعة"},
+    {"key": "fasting", "name": "الصيام وليلة القدر"}]},
+  {"key": "supplication", "name": "الأدعية", "sections": [
+    {"key": "duas", "name": "أدعية جامعة"},
+    {"key": "refuge", "name": "الاستعاذة"},
+    {"key": "istighfar", "name": "الاستغفار"},
+    {"key": "istikhara", "name": "الاستخارة"},
+    {"key": "prophet-duas", "name": "أدعية النبي ﷺ لأشخاص ومواقف"}]},
+  {"key": "dhikr", "name": "الذكر في كل وقت", "sections": [
+    {"key": "general", "name": "التسبيح والتهليل والحمد"},
+    {"key": "salawat", "name": "الصلاة على النبي ﷺ"}]}
+]

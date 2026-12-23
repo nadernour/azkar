@@ -1,0 +1,22 @@
+{
+  "chapter": "leaving-toilet",
+  "entries": [
+    {
+      "entry": 28,
+      "title": {
+        "words": [[25, 25]],
+        "text": "غفرانك"
+      },
+      "say": [
+        {
+          "words": [[25, 25]],
+          "text": "غفرانك",
+          "count": 1,
+          "sections": [
+            "toilet"
+          ]
+        }
+      ]
+    }
+  ]
+}

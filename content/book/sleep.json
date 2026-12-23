@@ -233,7 +233,19 @@
       "grading": null,
       "takhrij": "وأخرجه ابن ماجه ٣٨٧٧ ، وقال : هذا حديث حسن صحيح .",
       "footnotes": [],
-      "corrections": [],
+      "corrections": [
+        {
+          "id": 8,
+          "field": "text",
+          "printed": "خراش",
+          "corrected": "حراش",
+          "confidence": 0.95,
+          "status": "approved",
+          "decided_by": "auto",
+          "source": "transcriber",
+          "reason": "Transcriber's judgment: the narrator is Rib'i ibn Hirash: «حراش» in the cited hadith (tirmidhi 3398) and in all 135 narrations; the same misprint was corrected in entry 20. Found on 2026-12-12, when the entry's narrations were matched one by one; the scan (p. 345) prints it so."
+        }
+      ],
       "transcriber_notes": [
         "After Hudhayfa's hadith the page prints a second citation line, «وقال الترمذي ج٩ ص٣٤٢ :» (regular type, no entry number), followed by al-Bara' ibn Azib's hadith with its own chain. As with entry 132 (after-prayer), the second narration is joined to this entry's text and its citation line is kept in the text as printed.",
         "No grading is printed: the next heading («ذكر آخر عند النوم») follows the text directly, so `grading` is null."
