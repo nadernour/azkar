@@ -1310,7 +1310,19 @@
       "footnotes": [
         "(*) [على «الأموات» في العنوان] يجوز سب الكفار والظالمين جملة ، إلا إذا كان يترتب عليه مفسدة ، قال تعالى : ﴿ ألا لعنة الله على الظالمين ﴾ وقال تعالى عن قوم نوح : ﴿ إنهم كانوا قوما مجرمين ﴾ . ويجوز سب الكافر بعينه - الذي سبه الله - ﴿ تبت يدا أبى لهب وتب ﴾ المسد . وقال تعالى : ﴿ إن فرعون وهامان وجنودهما كانوا خاطئين ﴾ وقال تعالى : ﴿ واتل عليهم نبأ الذى آتيناه آياتنا فانسلخ منها فأتبعه الشيطان فكان من الغاوين . ولو شئنا لرفعناه بها ولكنه أخلد إلى الأرض واتبع هواه فمثله كمثل الكلب إن تحمل عليه يلهث أو تتركه يلهث ذلك مثل القوم الذين كذبوا بآياتنا فاقصص القصص لعلهم يتفكرون ﴾ الأعراف . ويجوز الثناء بالخير والثناء بالشر ، كما في الأحاديث السابقة في بابها ."
       ],
-      "corrections": [],
+      "corrections": [
+        {
+          "id": 70,
+          "field": "footnotes.0",
+          "printed": "كانوا قوما مجرمين",
+          "corrected": "كانوا قوما عمين",
+          "confidence": 0.95,
+          "status": "approved",
+          "decided_by": "owner",
+          "source": "transcriber",
+          "reason": "Owner's answer of 2026-12-23 (footnotes are shown in the first release, so their five misquoted verses are corrected): al-A'raf 7:64, on Nuh's people, reads «إنهم كانوا قوما عمين»; the Quran says «قوما مجرمين» of others."
+        }
+      ],
       "transcriber_notes": [
         "The citation is on p. 304 with the chain; the hadith and grading are on p. 305.",
         "The line «ورواه عبد الله … عن شعبة» is printed in regular type after the hadith, without an entry number; kept in `text` as printed.",

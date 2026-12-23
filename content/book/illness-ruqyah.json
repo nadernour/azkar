@@ -19,7 +19,19 @@
       "footnotes": [
         "(*) [على «ما يجوز أن يقوله المريض»] وقال أيوب عليه السلام : ﴿ رب أنى مسنى الضر وأنت أرحم الراحمين ﴾ ، وقال أيضا : ﴿ أنى مسنى الشيطان بنصب وعذاب ﴾ ."
       ],
-      "corrections": [],
+      "corrections": [
+        {
+          "id": 20,
+          "field": "footnotes.0",
+          "printed": "رب أنى مسنى الضر",
+          "corrected": "أنى مسنى الضر",
+          "confidence": 0.95,
+          "status": "approved",
+          "decided_by": "owner",
+          "source": "transcriber",
+          "reason": "Owner's answer of 2026-12-23 (footnotes are shown in the first release, so their five misquoted verses are corrected): al-Anbiya 21:83 reads «نادى ربه أني مسني الضر»; the book prints «رب» inside the verse, where it isn't part of it."
+        }
+      ],
       "transcriber_notes": [
         "The Sheikh's footnote on the sub-heading itself (Quran verses), kept here because it belongs to no entry. «أنى» and «مسنى» are printed with final alif maqsura."
       ]
