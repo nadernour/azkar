@@ -9,7 +9,7 @@
     {"key": "prayer-opening", "name": "افتتاح الصلاة"},
     {"key": "ruku-sujud", "name": "الركوع والسجود"},
     {"key": "tashahhud", "name": "التشهد والتسليم"},
-    {"key": "in-prayer", "name": "مواضع أخرى في الصلاة"},
+    {"key": "in-prayer", "name": "أدعية الصلاة"},
     {"key": "after-prayer", "name": "بعد الصلاة"},
     {"key": "night-prayer", "name": "قيام الليل والوتر"}]},
   {"key": "sleep-waking", "name": "النوم", "sections": [

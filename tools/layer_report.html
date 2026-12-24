@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>مراجعة بطاقات الأذكار</title>
-<meta name="claude:search" content="صفحة مراجعة بطاقات تطبيق الأذكار. تعرض كل حديث من الكتاب كما سيظهر في التطبيق: عنوانه ولفظ الذكر وعدده وقسمه وفضله، وتحته النص الكامل مع تمييز ألفاظ الذكر. يختار المراجع الباب أو القسم، ويعتمد البطاقة أو الباب كله، أو يطلب تعديلًا، ويجيب عن الأسئلة المفتوحة في أول الصفحة.">
+<meta name="claude:search" content="صفحة مراجعة بطاقات تطبيق الأذكار، فيها ثلاثة أقسام: نقاط تحتاج قرارًا مع كلام المصادر والاقتراح، وكلمات ينتظر تشكيلها الموافقة مع النص الذي أُخذ منه، والبطاقات كلها كما ستظهر في التطبيق ومصادرها تحتها. يختار المراجع جوابًا أو يكتب ملاحظة، وتُحفظ إجاباته. صفحة عربية خضراء، بخط أميري للأحاديث.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;600&family=Noto+Kufi+Arabic:wght@600;700&display=swap">
@@ -19,7 +19,7 @@ header{background:var(--field);color:#fff}
 header h1{font-size:clamp(28px,4.6vw,42px);font-weight:700;margin-bottom:8px}
 header p{margin:0 0 8px;max-width:66ch;color:#d8eee5}
 .ar{font-family:Amiri,"Traditional Arabic",serif}
-.bar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
+.bar{position:sticky;top:48px;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
 .bar .wrap{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
 .bar label{display:flex;align-items:center;gap:6px;font-size:15px;color:var(--muted)}
 select,input{font:16px "IBM Plex Sans Arabic",Tahoma,sans-serif;min-height:44px;padding:6px 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);max-width:100%}
@@ -31,9 +31,36 @@ select:focus-visible,input:focus-visible,button:focus-visible,textarea:focus-vis
 .ch h3{font-size:20px;font-weight:700}
 .ch p{margin:0 0 6px;color:var(--muted);font-size:15px}
 .more{display:block;margin:24px auto}
-.figs{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:18px}
-.figs b{display:block;font:700 30px/1.5 "Noto Kufi Arabic",sans-serif}
-.figs span{color:#cfe6dc;font-size:15px}
+#state:empty{display:none}
+#state{font-weight:600}
+.tabs{position:sticky;top:0;z-index:3;background:var(--field);padding:0 max(5vw,16px)}
+.tabs .wrap{display:flex;gap:4px;overflow-x:auto}
+.tabs a{flex:none;display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px;min-height:48px;padding:9px 16px;color:#d8eee5;text-decoration:none;border-radius:10px 10px 0 0}
+.tabs a[aria-current]{background:var(--bg);color:var(--ink);font-weight:600}
+.tabs b{font-size:14px;font-weight:400;opacity:.8}
+.tabs a:focus-visible{outline:3px solid var(--accent);outline-offset:-4px}
+.pt{border-top:1px solid var(--line);padding:26px 0}
+.pt h3{font-size:21px;font-weight:700;margin-bottom:6px}
+.pt p{margin:0 0 10px;max-width:72ch}
+.pc{background:var(--card);border-radius:12px;padding:14px 18px;margin:12px 0}
+.pc .ar{font-size:23px;line-height:1.9}
+.ba{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 14px;align-items:baseline;margin:8px 0 0}
+.ba dt{color:var(--muted);font-size:15px}
+.ba dd{margin:0}
+.ba dt.to{color:var(--accent);font-weight:600}
+.srcs{list-style:none;margin:10px 0 0;padding:0}
+.srcs li{border-top:1px solid var(--line);padding:8px 0;font-size:16px}
+.srcs q{font-family:Amiri,"Traditional Arabic",serif;font-size:19px;quotes:"«" "»"}
+.srcs .no{color:var(--accent);font-weight:600}
+.srcs .partly{color:var(--virtue);font-weight:600}
+.lines{list-style:none;margin:10px 0;padding:0}
+.lines li{border-top:1px solid var(--line);padding:8px 0}
+.lines .ar{font-size:20px}
+.voc{font-size:26px;line-height:2.1}
+mark{background:var(--say);color:inherit;border-radius:4px;padding:0 3px}
+.from{color:var(--muted);font-size:19px;line-height:2}
+.from mark{color:var(--ink)}
+.all{background:var(--soft);border-radius:12px;padding:14px 18px;margin:0 0 22px}
 h2{font-size:25px;font-weight:700;margin-bottom:4px}
 .lead{color:var(--muted);margin:0 0 18px;max-width:72ch}
 .q,.e{border-top:1px solid var(--line);padding:22px 0}
@@ -84,8 +111,9 @@ summary{cursor:pointer;color:var(--muted);font-size:16px;min-height:36px}
 .words{display:flex;flex-wrap:wrap;gap:4px 26px;font-size:20px;line-height:1.9;margin:4px 0 14px}
 .words s{color:var(--muted);text-decoration:none}
 .words small{font-size:14px;color:var(--muted)}
-@media (max-width:700px){.bar{position:static}#count{margin:0}.rows>div{grid-template-columns:2.8em minmax(0,1fr)}.rows>div>:nth-child(3){grid-column:2}}
-html{scroll-padding-top:128px}
+@media (max-width:700px){.bar{position:static}.tabs .wrap{overflow:visible}.tabs a{flex:1 1 0;flex-direction:column;align-items:center;gap:0;padding:7px 4px 5px;line-height:1.5}.ba{grid-template-columns:minmax(0,1fr);gap:0}.ba dd{margin-bottom:6px}#count{margin:0}.rows>div{grid-template-columns:2.8em minmax(0,1fr)}.rows>div>:nth-child(3){grid-column:2}}
+html{scroll-padding-top:68px}
+@media (min-width:701px){#elist .e{scroll-margin-top:112px}}
 a{color:var(--accent)}
 @media (prefers-reduced-motion:no-preference){button{transition:background .15s}}
 </style>
@@ -93,34 +121,47 @@ a{color:var(--accent)}
 <body>
 <header class="band"><div class="wrap">
   <h1>مراجعة بطاقات الأذكار</h1>
-  <p>كل حديث كما سيظهر في التطبيق: عنوانه، ولفظ الذكر وعدده، وقسمه، وفضله. اعتمد البطاقة أو اكتب ما يُعدَّل فيها. وإذا كان الباب كله صحيحًا فزر واحد يعتمده كله.</p>
-  <div class="figs" id="figs"></div>
+  <p>اختر جوابًا، أو اكتب ما تريد تعديله. كل ما تختاره وتكتبه يُحفظ وحده.</p>
+  <p id="state" role="status"></p>
 </div></header>
+<nav class="tabs" id="tabs" aria-label="أقسام الصفحة"><div class="wrap">
+  <a href="#points" id="tab-points">نقاط القرار <b></b></a>
+  <a href="#vowels" id="tab-vowels">التشكيل <b></b></a>
+  <a href="#cards" id="tab-cards">البطاقات <b></b></a>
+</div></nav>
 <main>
-  <section class="band" id="qs" hidden><div class="wrap">
-    <h2 id="qhead"></h2>
-    <p class="lead">كل إجابة هنا قاعدة تُطبَّق على الكتاب كله.</p>
+  <section class="band" id="view-points" hidden><div class="wrap">
+    <h2>نقاط تحتاج قرارك</h2>
+    <p class="lead">قارنتُ متى يقال كل ذكر، ولفظ ما يقال في بطاقات التوجيه، بهذه المصادر: حصن المسلم، ومواقع ابن باز وابن عثيمين والإسلام سؤال وجواب، ودروس الشيخ مصطفى العدوي والشيخ أبي إسحاق الحويني. هذه هي البطاقات التي وجدت فيها فرقًا أو لم أجد لها كلامًا. لم أغيّر منها شيئًا، والقرار لك.</p>
+    <div id="plist">جارٍ التحميل…</div>
     <div id="qlist"></div>
   </div></section>
-  <div class="bar" id="bar"><div class="wrap">
-    <label>اعرض <select id="f-show">
-      <option value="open">ما لم يُراجع بعد</option>
-      <option value="say">كل ما فيه ذكر</option>
-      <option value="wording">توجيه أُضيف له ما يقال (wording)</option>
-      <option value="instruction">كل بطاقات التوجيه (instruction)</option>
-      <option value="change">ما طُلب تعديله</option>
-      <option value="all">كل أحاديث الكتاب</option>
-    </select></label>
-    <label>الباب <select id="f-chapter"><option value="">كل الأبواب</option></select></label>
-    <label>القسم <select id="f-section"><option value="">كل الأقسام</option><option value="-">بلا قسم</option></select></label>
-    <label>الحديث <input id="f-entry" inputmode="numeric" placeholder="١–٦٩٣"></label>
-    <span id="count" role="status"></span>
-  </div></div>
-  <section class="band" style="padding-top:20px"><div class="wrap">
-    <p class="lead">في «النص الكامل»: <span style="background:var(--say);padding:0 4px;border-radius:4px">المظلَّل</span> لفظ الذكر، و<span style="text-decoration:underline 2px var(--virtue);text-underline-offset:6px">ما تحته خط</span> الفضل، والرمادي السند، والبرتقالي تعليق أو كلام بعد الحديث.</p>
-    <div id="elist">جارٍ تحميل الأحاديث…</div>
-    <button type="button" class="more" id="more" hidden></button>
+  <section class="band" id="view-vowels" hidden><div class="wrap">
+    <h2>تشكيل ينتظر موافقتك</h2>
+    <p class="lead">هذه كلمات تقال في الذكر، ولم يشكّلها الكتاب ولم نجد لها تشكيلًا في قاعدة الأحاديث. أخذتُ تشكيلها من نصوص مشكولة فيها العبارة نفسها. الكلمة <mark>المظلَّلة</mark> هي الجديدة، وتحتها النص الذي أُخذت منه. المصدر هنا للتشكيل فقط، لا للحكم على الحديث. ولن يدخل شيء منها التطبيق قبل موافقتك.</p>
+    <div id="vlist">جارٍ التحميل…</div>
   </div></section>
+  <div id="view-cards">
+    <div class="bar" id="bar"><div class="wrap">
+      <label>اعرض <select id="f-show">
+        <option value="open">ما لم يُراجع بعد</option>
+        <option value="say">كل ما فيه ذكر</option>
+        <option value="wording">توجيه أُضيف له ما يقال (wording)</option>
+        <option value="instruction">كل بطاقات التوجيه (instruction)</option>
+        <option value="change">ما طُلب تعديله</option>
+        <option value="all">كل أحاديث الكتاب</option>
+      </select></label>
+      <label>الباب <select id="f-chapter"><option value="">كل الأبواب</option></select></label>
+      <label>القسم <select id="f-section"><option value="">كل الأقسام</option><option value="-">بلا قسم</option></select></label>
+      <label>الحديث <input id="f-entry" inputmode="numeric" placeholder="١–٦٩٣"></label>
+      <span id="count" role="status"></span>
+    </div></div>
+    <section class="band" style="padding-top:20px"><div class="wrap">
+      <p class="lead">كل حديث كما سيظهر في التطبيق، ومصادر كل بطاقة تحتها. وفي «النص الكامل»: <mark>المظلَّل</mark> لفظ الذكر، و<span style="text-decoration:underline 2px var(--virtue);text-underline-offset:6px">ما تحته خط</span> الفضل، والرمادي السند، والبرتقالي تعليق أو كلام بعد الحديث.</p>
+      <div id="elist">جارٍ تحميل الأحاديث…</div>
+      <button type="button" class="more" id="more" hidden></button>
+    </div></section>
+  </div>
 </main>
 <script>
 {
@@ -133,17 +174,16 @@ const latin = s => s.replace(/[٠-٩]/g, d => "٠١٢٣٤٥٦٧٨٩".indexOf(d))
 const times = n => n === 1 ? "مرة واحدة" : n === 2 ? "مرتان" : A(n) + (n < 11 ? " مرات" : " مرة");
 // «3 hadiths» in Arabic: حديث واحد، حديثان، ٣ أحاديث، ١١ حديثًا، ١٠٠ حديث
 const hadiths = n => n === 1 ? "حديث واحد" : n === 2 ? "حديثان" : A(n) + (n % 100 >= 3 && n % 100 <= 10 ? " أحاديث" : n % 100 >= 11 ? " حديثًا" : " حديث");
-const answers = {};
-let store = null, entries = [], shown = PAGE, fresh = true;
+const answers = {}, scrolled = {};
+let store = null, entries = [], shown = PAGE, fresh = true, view = "", drafts = {}, started = false;
 
 const SUB = {}, CAT = {};
 DATA.categories.forEach(c => { CAT[c.key] = c; c.sections.forEach(s => SUB[s.key] = {...s, cat: c}); });
-$("qhead").textContent = DATA.questions.length === 1 ? "سؤال واحد" : DATA.questions.length === 2 ? "سؤالان" : `${A(DATA.questions.length)} أسئلة`;
 $("f-chapter").insertAdjacentHTML("beforeend", DATA.chapters.map(c => `<option value="${esc(c.slug)}">${esc(c.title)} (${A(c.first)}–${A(c.last)})</option>`).join(""));
 $("f-section").insertAdjacentHTML("beforeend", DATA.categories.map(c => `<optgroup label="${esc(c.name)}"><option value="c:${esc(c.key)}">كل «${esc(c.name)}»</option>${
   c.sections.map(s => `<option value="${esc(s.key)}">${esc(s.name)} (${A(s.cards)})</option>`).join("")}</optgroup>`).join(""));
 
-const link = n => `<a href="#e${n}" data-go="${n}">${A(n)}</a>`;
+const link = n => `<a href="#e${n}">${A(n)}</a>`;
 function choiceRow(id, options, rec) {
   return `<div class="opts" role="group">${options.map((o, i) =>
     `<button type="button" id="${esc(id)}-o${i}" data-id="${esc(id)}" data-i="${i}" aria-pressed="false">${esc(o)}${i === rec ? '<span class="rec">(أقترحه)</span>' : ""}</button>`).join("")}</div>
@@ -173,13 +213,68 @@ const LISTS = {
   },
 };
 if (DATA.questions.length) {
-  $("qs").hidden = false;
   $("qlist").innerHTML = DATA.questions.map(q => `<div class="q">
     <h3>${esc(q.head)}</h3>
     ${q.text.map(p => `<p>${esc(p)}</p>`).join("")}
     ${q.list ? `<div data-list="${esc(q.list)}"></div>` : ""}
     ${q.entries ? `<p class="meta">الأحاديث: ${q.entries.map(link).join("، ")}</p>` : ""}
     ${choiceRow(q.id, q.options, q.rec)}</div>`).join("");
+}
+
+const SOURCE = {book: "الكتاب", hadith: "الحديث نفسه", adawi: "الشيخ مصطفى العدوي", huwayni: "الشيخ أبو إسحاق الحويني", hisn: "حصن المسلم",
+  "ibn-baz": "ابن باز", "ibn-uthaymeen": "ابن عثيمين", islamqa: "الإسلام سؤال وجواب"};
+const AGREES = {yes: "", partly: "فيه فرق", no: "يخالف البطاقة"};
+const chips = keys => keys.length ? keys.map(x => `<span class="chip">${esc(SUB[x].cat.name)} ‹ ${esc(SUB[x].name)}</span>`).join(" ")
+  : '<span class="meta">بلا قسم: يظهر في تصفح الأبواب فقط</span>';
+const site = (url, text) => url && url.startsWith("https://") ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(text)}</a>` : esc(text);
+
+// the rows of content/card-sources.tsv: [about, source, title, url, quote, agrees, note]
+const sources = rows => `<ul class="srcs">${rows.map(([about, source, title, url, quote, agrees, note]) => `<li>
+    <b>${esc(SOURCE[source])}</b>${about === "wording" ? ' <span class="meta">(في لفظ ما يقال)</span>' : ""}: ${source === "hadith" ? "" : url ? site(url, A(title)) : A(title)}
+    ${quote ? `<div><q>${esc(quote)}</q></div>` : ""}
+    ${AGREES[agrees] || note ? `<div><span class="${esc(agrees)}">${AGREES[agrees]}</span>${AGREES[agrees] && note ? ": " : ""}${esc(note)}</div>` : ""}
+  </li>`).join("")}</ul>`;
+
+const find = id => { const [n, k] = id.split(".").map(Number), e = entries.find(x => x.n === n); return {e, k, s: e.say[k]}; };
+const clip = (t, n) => { const w = t.split(" "); return w.length > n ? w.slice(0, n).join(" ") + " …" : t; };
+const order = {no: 0, partly: 1, yes: 2};
+
+function pointCard(id, change) {
+  const {e, s} = find(id), to = change || {};
+  const row = (now, next) => `${now}${next === undefined ? "" : `<dt class="to">بعد التعديل</dt><dd>${next}</dd>`}`;
+  const said = list => `<span class="ar">${list.map(esc).join("، ")}</span>`;
+  return `<div class="pc">
+    <div class="top"><span class="num">الحديث ${link(e.n)}</span><span class="meta">صفحة ${A(e.page)} · ${esc(e.grading || "لم يذكر الكتاب حكمه")}${e.heading ? ` · ${esc(e.heading)}` : ""}</span></div>
+    <div class="ar">${esc(clip(s.text, 24))}</div>
+    <dl class="ba">
+      ${row(`<dt>القسم الآن</dt><dd>${chips(s.sections)}</dd>`, to.sections && chips(to.sections))}
+      ${row(`<dt>الملاحظة الآن</dt><dd>${s.note ? esc(s.note) : "لا توجد"}</dd>`, to.note && esc(to.note))}
+      ${s.wording.length ? row(`<dt>ما يقال الآن</dt><dd>${said(s.wording.map(w => w.text))}</dd>`, to.wording && said(to.wording)) : ""}
+    </dl>
+    <details${s.src.length < 7 ? " open" : ""}><summary>كلام المصادر (${A(s.src.length)})</summary>${sources([...s.src].sort((a, b) => order[a[5]] - order[b[5]]))}</details>
+  </div>`;
+}
+
+function drawPoints() {
+  $("plist").innerHTML = DATA.points.map((p, i) => `<article class="pt" id="${esc(p.id)}">
+    <h3>${A(i + 1)}. ${esc(p.head)}</h3>
+    ${p.text.map(t => `<p>${esc(t)}</p>`).join("")}
+    ${(p.cards || []).map(id => pointCard(id, (p.change || {})[id])).join("")}
+    ${p.lines ? `<ul class="lines">${p.lines.map(([id, t]) => { const {e, s} = find(id);
+      return `<li><span class="num">الحديث ${link(e.n)}</span> <span class="ar">${esc(clip(s.text, 9))}</span><div>${esc(t || s.note || "")}</div></li>`; }).join("")}</ul>` : ""}
+    ${choiceRow(p.id, p.options, p.rec)}</article>`).join("");
+}
+
+const marked = words => words.map(([w, on]) => on ? `<mark>${esc(w)}</mark>` : esc(w)).join(" ");
+function drawVowels() {
+  const open = DATA.vowels.filter(v => !v.done), count = open.reduce((n, v) => n + v.count, 0);
+  $("vlist").innerHTML = `<div class="all"><p style="margin:0">${A(count)} كلمة في ${A(open.length)} ذكرًا. إن راجعتها ووافقت عليها فزر واحد يكفي:</p>
+      ${choiceRow("v-all", ["أوافق عليها كلها، إلا ما طلبت تعديله"], -1)}</div>` + DATA.vowels.map(v => `<div class="e" id="${esc(v.id)}">
+    <div class="top"><span class="num">الحديث ${link(v.n)}</span><span class="meta">${v.done ? "في التطبيق الآن" : v.count === 1 ? "كلمة واحدة" : v.count === 2 ? "كلمتان" : A(v.count) + (v.count < 11 ? " كلمات" : " كلمة")}</span></div>
+    <div class="ar voc">${marked(v.words)}</div>
+    ${v.note ? `<p class="note">${esc(v.note)}</p>` : ""}
+    ${v.src.map(s => `<div><span class="lbl">من ${site(s.url, s.name)}</span><div class="ar from">${marked(s.text)}</div></div>`).join("")}
+    ${choiceRow(v.id, ["صحيح", "يُعدَّل (اكتب ماذا)"], -1)}</div>`).join("");
 }
 
 function fullText(e) {
@@ -201,7 +296,7 @@ const recited = q => q.text.length > 1500
 
 function card(e, s, k) {
   return `<div class="card${s.instruction ? " ins" : ""}">
-    <div class="chips">${s.sections.length ? s.sections.map(x => `<span class="chip">${esc(SUB[x].cat.name)} ‹ ${esc(SUB[x].name)}</span>`).join("") : '<span class="meta">بلا قسم: يظهر في تصفح الأبواب فقط</span>'}
+    <div class="chips">${chips(s.sections)}
       <span class="count">${times(s.count)}</span>${e.say.length > 1 ? `<span class="meta">ذكر ${A(k + 1)} من ${A(e.say.length)}</span>` : ""}</div>
     ${s.instruction ? '<span class="lbl">توجيه الحديث، وليس لفظًا يقال</span>' : ""}
     <div class="ar dhikr">${esc(s.text)}</div>
@@ -210,6 +305,8 @@ function card(e, s, k) {
     ${s.virtue ? `<div class="ar virtue"><span class="lbl">الفضل</span>${esc(s.virtue)}</div>` : ""}
     ${s.note ? `<p class="note">${esc(s.note)}</p>` : ""}
     ${s.same_as ? `<p class="meta">هو ذكر الحديث ${link(s.same_as)}: لهما في التطبيق بطاقة واحدة، ويُذكر هذا الحديث عليها.</p>` : ""}
+    ${DATA.points.filter(p => [...(p.cards || []), ...(p.lines || []).map(l => l[0])].includes(`${e.n}.${k}`)).map(p => `<p class="meta">في نقاط القرار: <a href="#${esc(p.id)}">${esc(p.head)}</a></p>`).join("")}
+    ${s.src.length ? `<details><summary>المصادر (${A(s.src.length)})</summary>${sources(s.src)}</details>` : ""}
   </div>`;
 }
 
@@ -247,10 +344,13 @@ function matches(e) {
   return true;
 }
 
+const answered = id => answers[id]?.choice !== undefined;
 function figures() {
-  const withSay = entries.filter(e => e.say.length);
-  $("figs").innerHTML = [[`${A(withSay.filter(judged).length)} من ${A(withSay.length)}`, "ما راجعته من الأحاديث التي فيها ذكر"], [A(DATA.cards), "بطاقة"], [A(DATA.dhikr), "ذكرًا، ولكل ذكر مكرر بطاقة واحدة"]]
-    .map(([b, s]) => `<div><b>${b}</b><span>${s}</span></div>`).join("");
+  const say = entries.filter(e => e.say.length), open = DATA.vowels.filter(v => !v.done), all = answered("v-all"), asked = [...DATA.points, ...DATA.questions];
+  const set = (id, done, total) => { $("tab-" + id).querySelector("b").textContent = !total ? "" : done ? `${A(done)} من ${A(total)}` : A(total); };
+  set("points", asked.filter(p => answered(p.id)).length, asked.length);
+  set("vowels", open.filter(v => all || answered(v.id)).length, open.length);
+  set("cards", say.filter(judged).length, say.length);
 }
 
 function render() {
@@ -280,6 +380,22 @@ function go(n) {
   $("e" + n).scrollIntoView();
 }
 
+// The address's #name says what to show: a view, a point or vowels of one of them, or an entry (#e126).
+const VIEWS = ["points", "vowels", "cards"];
+function route() {
+  const name = location.hash.slice(1), n = /^e(\d+)$/.exec(name);
+  const next = n ? "cards" : name.startsWith("u-") || name.startsWith("q-") ? "points" : name.startsWith("v-") ? "vowels"
+    : VIEWS.includes(name) ? name : DATA.points.length ? "points" : DATA.vowels.length ? "vowels" : "cards";
+  if (next !== view) {
+    if (view) scrolled[view] = scrollY;
+    view = next;
+    VIEWS.forEach(v => { $("view-" + v).hidden = v !== view; v === view ? $("tab-" + v).setAttribute("aria-current", "page") : $("tab-" + v).removeAttribute("aria-current"); });
+    const top = $("tabs").previousElementSibling.offsetHeight;
+    scrollTo(0, scrolled[view] ?? Math.min(scrollY, top));
+  }
+  if (n) go(Number(n[1])); else if (!VIEWS.includes(name) && name) $(name)?.scrollIntoView();
+}
+
 function show(id) {
   const a = answers[id] || {};
   document.querySelectorAll(`button[data-id="${CSS.escape(id)}"]`).forEach(b => b.setAttribute("aria-pressed", String(Number(b.dataset.i) === a.choice)));
@@ -289,29 +405,40 @@ function show(id) {
   if (s) s.textContent = a.at ? "حُفظ " + new Date(a.at).toLocaleString("ar-EG", {dateStyle: "medium", timeStyle: "short"}) : "";
 }
 
-async function save(id, patch) {
+// Saving replaces the whole answer, so it waits until the saved answers have
+// arrived: a click made earlier must not wipe a note written on another visit.
+let connected;
+const loaded = new Promise(done => connected = done), writing = {};
+async function save(id, change) {
   fresh = false;
-  const next = {...(answers[id] || {}), ...patch, at: new Date().toISOString()};
+  const say = text => { const s = $(id + "-saved"); if (s) s.textContent = text; };
+  say("جارٍ الحفظ…");
+  if (!await loaded) { say("لم يُحفظ: هذه النسخة غير متصلة بـ database."); return; }
+  const now = answers[id] || {}, next = {...now, ...change(now), at: new Date().toISOString()};
   if (next.choice === undefined) { delete next.choice; delete next.label; }
   else { const b = $(`${id}-o${next.choice}`); if (b) next.label = b.childNodes[0].textContent; }
   answers[id] = next;
-  show(id); figures();
-  const s = $(id + "-saved");
-  if (!store) { if (s) s.textContent = "لم يُحفظ: هذه النسخة غير متصلة بـ database."; return; }
-  try { await store.collection("verdicts").doc(id).set(next); }
-  catch (err) { if (s) s.textContent = "لم يُحفظ: " + (err && err.message || "error"); }
+  show(id); figures(); say("جارٍ الحفظ…");
+  const write = (writing[id] || Promise.resolve()).catch(() => {}).then(() => store.collection("verdicts").doc(id).set(next));
+  writing[id] = write;
+  try { await write; if (writing[id] === write) show(id); }
+  catch (err) { say("لم يُحفظ: " + (err && err.message || "error")); }
+  finally { if (writing[id] === write) delete writing[id]; }
 }
 
 document.addEventListener("click", ev => {
-  const b = ev.target.closest("button[data-id]"), a = ev.target.closest("a[data-go]"), t = ev.target.closest("button[data-sec]");
-  if (b) { const i = Number(b.dataset.i); save(b.dataset.id, {choice: answers[b.dataset.id]?.choice === i ? undefined : i}); }
-  if (a) { ev.preventDefault(); go(Number(a.dataset.go)); }
-  if (t) { $("f-show").value = "say"; $("f-chapter").value = ""; $("f-section").value = t.dataset.sec; shown = PAGE; render(); $("bar").scrollIntoView(); }
+  const b = ev.target.closest("button[data-id]"), a = ev.target.closest('a[href^="#"]'), t = ev.target.closest("button[data-sec]");
+  if (b) { const i = Number(b.dataset.i); save(b.dataset.id, now => ({choice: now.choice === i ? undefined : i})); }
+  if (a && a.getAttribute("href") === location.hash) { ev.preventDefault(); route(); }  // the same address again: no hashchange
+  if (t) { location.hash = "cards"; $("f-show").value = "say"; $("f-chapter").value = ""; $("f-section").value = t.dataset.sec; shown = PAGE; render(); $("bar").scrollIntoView(); }
 });
-document.addEventListener("change", ev => {
+const typing = {};
+const keep = t => { clearTimeout(typing[t.dataset.id]); if (t.value !== (answers[t.dataset.id]?.note || "")) { const note = t.value; save(t.dataset.id, () => ({note})); } };
+document.addEventListener("input", ev => {  // saved a moment after the last letter, or on leaving the box
   const t = ev.target.closest("textarea[data-id]");
-  if (t) save(t.dataset.id, {note: t.value});
+  if (t) { clearTimeout(typing[t.dataset.id]); typing[t.dataset.id] = setTimeout(keep, 1500, t); }
 });
+document.addEventListener("change", ev => { const t = ev.target.closest("textarea[data-id]"); if (t) keep(t); });
 document.addEventListener("toggle", ev => {
   const d = ev.target;
   if (!d.matches?.("details.ft") || !d.open) return;
@@ -320,25 +447,47 @@ document.addEventListener("toggle", ev => {
 }, true);
 ["f-show", "f-chapter", "f-section"].forEach(id => $(id).addEventListener("change", () => { fresh = false; shown = PAGE; render(); }));
 $("f-entry").addEventListener("change", ev => { const v = latin(ev.target.value.trim()); if (v) go(Number(v)); });
+addEventListener("hashchange", route);
 $("more").addEventListener("click", () => { fresh = false; shown += PAGE; render(); });
 
-(async () => {
-  try {
-    entries = await (await fetch("entries.json")).json();
-    document.querySelectorAll("[data-list]").forEach(d => d.innerHTML = LISTS[d.dataset.list]());
-    render();
-  } catch (err) { $("elist").textContent = "لم تُحمَّل الأحاديث. أعد تحميل الصفحة."; }
-})();
-(async () => {
+// A new version of the page reloads it: what was open and what was being typed come back.
+const filters = ["f-show", "f-chapter", "f-section"];
+window.claude?.hot?.snapshot(() => ({filters: filters.map(id => $(id).value), shown, y: scrollY,
+  drafts: Object.fromEntries([...document.querySelectorAll("textarea[data-id]")].filter(t => t.value !== (answers[t.dataset.id]?.note || "")).map(t => [t.dataset.id, t.value]))}));
+
+async function start(data) {
+  if (started) return;
+  started = true;
+  ["points", "vowels"].forEach(v => { $("tab-" + v).hidden = !DATA[v].length && !(v === "points" && DATA.questions.length); });
+  $("tabs").hidden = $("tab-points").hidden && $("tab-vowels").hidden;
+  try { entries = await (await fetch("entries.json")).json(); }
+  catch (err) { ["elist", "plist", "vlist"].forEach(id => $(id).textContent = "لم تُحمَّل الأحاديث. أعد تحميل الصفحة."); route(); return; }
+  if (data?.filters) { filters.forEach((id, i) => $(id).value = data.filters[i]); shown = data.shown || PAGE; fresh = false; }
+  drafts = data?.drafts || {};
+  document.querySelectorAll("[data-list]").forEach(d => d.innerHTML = LISTS[d.dataset.list]());
+  drawPoints(); drawVowels(); render(); route();
+  if (data?.y) scrollTo(0, data.y);
   try { store = window.claude && window.claude.use ? await window.claude.use("db") : null; } catch { store = null; }
-  if (!store) return;
+  if (!store) { $("state").textContent = "هذه النسخة غير متصلة بـ database، فلن يُحفظ ما تختاره."; connected(false); return; }
+  const slow = setTimeout(() => $("state").textContent = "لم تصل الإجابات المحفوظة بعد. تحقق من الاتصال بالإنترنت.", 10000);
   store.collection("verdicts").onSnapshot(snap => {
-    snap.docs.forEach(d => { answers[d.id] = d.data(); show(d.id); });
+    snap.docs.forEach(d => { if (!writing[d.id]) { answers[d.id] = d.data(); show(d.id); } });
     // The saved answers arrive after the first drawing: drop the reviewed entries
     // from the opening list, unless the reader has already started.
-    if (fresh && entries.length) { fresh = false; render(); } else figures();
+    if (fresh) { fresh = false; render(); } else figures();
+    if (snap.metadata.fromCache) return;
+    clearTimeout(slow);
+    $("state").textContent = "";
+    connected(true);
+    Object.entries(drafts).forEach(([id, note]) => { if (note !== (answers[id]?.note || "")) save(id, () => ({note})); });
+    drafts = {};
+  }, err => {
+    clearTimeout(slow);
+    $("state").textContent = "انقطع الاتصال بـ database. أعد تحميل الصفحة قبل أن تكمل.";
+    connected(false);
   });
-})();
+}
+window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data ?? {});
 }
 </script>
 </body>

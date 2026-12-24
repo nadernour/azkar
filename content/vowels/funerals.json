@@ -324,6 +324,13 @@
       "reason": "Subject of «شقّ», nominative."
     },
     {
+      "entry": 472,
+      "word": 79,
+      "vocalized": "لأَبِي",
+      "reading": "لِأَبِي",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Abi Dawud 3118 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
       "entry": 473,
       "word": 22,
       "vocalized": "بْنَ",
@@ -985,8 +992,8 @@
       "entry": 495,
       "word": 43,
       "vocalized": "لأَخِيكُمْ",
-      "reading": "لأَخِيكُمْ",
-      "reason": "Genitive after «ل»."
+      "reading": "لِأَخِيكُمْ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Abi Dawud 3221 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
     },
     {
       "entry": 498,
@@ -1708,6 +1715,13 @@
       "vocalized": "الْمَيِّتِ",
       "reading": "الْمَيِّتِ",
       "reason": "Genitive, governed by «دفن»."
+    },
+    {
+      "entry": 526,
+      "word": 38,
+      "vocalized": "لأَخِيكُمْ",
+      "reading": "لِأَخِيكُمْ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Abi Dawud 3221 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
     },
     {
       "entry": 526,

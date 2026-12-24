@@ -1748,9 +1748,11 @@
       "number": 434,
       "heading": "ما يقال عند رؤية المبتلى",
       "match": null,
-      "text": "حدثنا سليمان بن أحمد ثنا الحسن بن علي المعمري ثنا هارون بن محمد بن بكار ح وحدثنا الحسن بن سعيد بن جعفر ثنا جعفر بن محمد الفريابي ثنا محمد بن عبد الله بن بكار ح وحدثنا عبد الله بن محمد حدثنا إبراهيم بن محمد بن الحسن ثنا بكار بن عبد الله القرشي قالوا : ثنا مروان بن محمد الطاطري ثنا الوليد بن عتبة عن محمد بن سوقة عن نافع **عن ابن عمر قال : سمعت رسول الله ﷺ يقول : « من رأى مبتلى فقال : الحمد لله الذي عافاني مما ابتلى به هذا ، وفضلني عليه وعلى كثير مما خلق تفضيلا ، عافاه الله من ذلك البلاء كائنا ما كان » .**",
+      "text": "حدثنا سليمان بن أحمد ثنا الحسن بن علي المعمري ثنا هارون بن محمد بن بكار ح وحدثنا الحسن بن سعيد بن جعفر ثنا جعفر بن محمد الفريابي ثنا محمد بن عبد الله بن بكار ح وحدثنا عبد الله بن محمد حدثنا إبراهيم بن محمد بن الحسن ثنا بكار بن عبد الله القرشي قالوا : ثنا مروان بن محمد الطاطري ثنا الوليد بن عتبة عن محمد بن سوقة عن نافع **عن ابن عمر قال : سمعت رسول الله ﷺ يقول : « من رأى مبتلى فقال : الْحَمْدُ لِلَّهِ الَّذِي عَافَانِي مِمَّا ابْتَلَى بِهِ هَذَا ، وَفَضَّلَنِي عَلَيْهِ وَعَلَى كَثِيرٍ مِمَّا خَلَقَ تَفْضِيلًا ، عافاه الله من ذلك البلاء كائنا ما كان » .**",
       "counts": {
-        "none": 103
+        "none": 88,
+        "read_fixed": 15,
+        "reading": 15
       },
       "compared": {},
       "words": [
@@ -2185,44 +2187,60 @@
           "flag": null
         },
         {
-          "text": "الحمد",
-          "tashkeel": "none",
-          "flag": null
+          "text": "الْحَمْدُ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "الحمد"
         },
         {
-          "text": "لله",
-          "tashkeel": "none",
-          "flag": null
+          "text": "لِلَّهِ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "لله"
         },
         {
-          "text": "الذي",
-          "tashkeel": "none",
-          "flag": null
+          "text": "الَّذِي",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "الذي"
         },
         {
-          "text": "عافاني",
-          "tashkeel": "none",
-          "flag": null
+          "text": "عَافَانِي",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "عافاني"
         },
         {
-          "text": "مما",
-          "tashkeel": "none",
-          "flag": null
+          "text": "مِمَّا",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "مما"
         },
         {
-          "text": "ابتلى",
-          "tashkeel": "none",
-          "flag": null
+          "text": "ابْتَلَى",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "ابتلى"
         },
         {
-          "text": "به",
-          "tashkeel": "none",
-          "flag": null
+          "text": "بِهِ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "به"
         },
         {
-          "text": "هذا",
-          "tashkeel": "none",
-          "flag": null
+          "text": "هَذَا",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "هذا"
         },
         {
           "text": "،",
@@ -2230,39 +2248,53 @@
           "flag": null
         },
         {
-          "text": "وفضلني",
-          "tashkeel": "none",
-          "flag": null
+          "text": "وَفَضَّلَنِي",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "وفضلني"
         },
         {
-          "text": "عليه",
-          "tashkeel": "none",
-          "flag": null
+          "text": "عَلَيْهِ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "عليه"
         },
         {
-          "text": "وعلى",
-          "tashkeel": "none",
-          "flag": null
+          "text": "وَعَلَى",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "وعلى"
         },
         {
-          "text": "كثير",
-          "tashkeel": "none",
-          "flag": null
+          "text": "كَثِيرٍ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "كثير"
         },
         {
-          "text": "مما",
-          "tashkeel": "none",
-          "flag": null
+          "text": "مِمَّا",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "مما"
         },
         {
-          "text": "خلق",
-          "tashkeel": "none",
-          "flag": null
+          "text": "خَلَقَ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "خلق"
         },
         {
-          "text": "تفضيلا",
-          "tashkeel": "none",
-          "flag": null
+          "text": "تَفْضِيلًا",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "تفضيلا"
         },
         {
           "text": "،",

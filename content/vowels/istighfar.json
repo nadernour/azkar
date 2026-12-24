@@ -143,10 +143,24 @@
     },
     {
       "entry": 537,
+      "word": 42,
+      "vocalized": "لأَسْتَغْفِرُ",
+      "reading": "لَأَسْتَغْفِرُ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sahih Muslim 2702.01 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 537,
       "word": 47,
       "vocalized": "مَرَّةٍ",
       "reading": "مَرَّةٍ",
       "reason": "Genitive, governed by «مائة»."
+    },
+    {
+      "entry": 538,
+      "word": 30,
+      "vocalized": "لأَسْتَغْفِرُ",
+      "reading": "لَأَسْتَغْفِرُ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sahih al-Bukhari 6307 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
     },
     {
       "entry": 538,
@@ -209,7 +223,14 @@
       "word": 53,
       "vocalized": "وَجَهْلِي",
       "reading": "وَجَهْلِي",
-      "reason": "The ending doesn't depend on the difference nearby (book «وجِدِّي», database «وَهَزْلِي،»)."
+      "reason": "The ending doesn't depend on the difference nearby (book «وجدي», database «وَهَزْلِي،»)."
+    },
+    {
+      "entry": 542,
+      "word": 54,
+      "vocalized": "وجدي",
+      "reading": "وَجِدِّي",
+      "reason": "The book prints no mark here and al-Bukhari 6398 has «وَهَزْلِي», so the word had no vowels. Ibn Hajar's commentary on this hadith (Fath al-Bari, the edition the book cites; in Open-Hadith-Data) quotes the book's own wording, «وَجَهْلِي وَجِدِّي», and says «وَالْجِدّ بِكَسْرِ الْجِيم ضِدّ الْهَزْل»; al-Bukhari 6399 has «هَزْلِي وَجِدِّي»."
     },
     {
       "entry": 542,

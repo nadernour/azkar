@@ -5,7 +5,7 @@
       "number": 570,
       "heading": "ما يقرأ في فجر الجمعة",
       "match": "bukhari 891",
-      "text": "حَدَّثَنَا أَبُو نُعَيْمٍ قَالَ حَدَّثَنَا سُفْيَانُ عَنْ سَعْدِ بْنِ إِبْرَاهِيمَ عَنْ عَبْدِ الرَّحْمَنِ - هُوَ ابْنُ هُرْمُزَ - **عَنْ أَبِي هُرَيْرَةَ رضي الله عنه قَالَ : كَانَ النَّبِيُّ ﷺ يَقْرَأُ فِي الْجُمُعَةِ فِي صَلاَةِ الْفَجْرِ : « ألم تَنْزِيلُ وَهَلْ أَتَى عَلَى الإِنْسَانِ » .**",
+      "text": "حَدَّثَنَا أَبُو نُعَيْمٍ قَالَ حَدَّثَنَا سُفْيَانُ عَنْ سَعْدِ بْنِ إِبْرَاهِيمَ عَنْ عَبْدِ الرَّحْمَنِ - هُوَ ابْنُ هُرْمُزَ - **عَنْ أَبِي هُرَيْرَةَ رضي الله عنه قَالَ : كَانَ النَّبِيُّ ﷺ يَقْرَأُ فِي الْجُمُعَةِ فِي صَلاَةِ الْفَجْرِ : « الم تَنْزِيلُ وَهَلْ أَتَى عَلَى الإِنْسَانِ » .**",
       "counts": {
         "database": 37,
         "near_difference": 2,
@@ -203,7 +203,7 @@
           "flag": null
         },
         {
-          "text": "ألم",
+          "text": "الم",
           "tashkeel": "database",
           "flag": null
         },
@@ -2141,13 +2141,15 @@
       "number": 575,
       "heading": "خطبة الحاجة",
       "match": "tirmidhi 1105",
-      "text": "حَدَّثَنَا قُتَيْبَةُ أخبرنا عَبْثَرُ بْنُ الْقَاسِمِ عَنِ الأَعْمَشِ عَنْ أَبِي إِسْحَاقَ عَنْ أَبِي الأَحْوَصِ **عَنْ عَبْدِ اللَّهِ قَالَ : عَلَّمَنَا رَسُولُ اللَّهِ ﷺ التَّشَهُّدَ فِي الصَّلاَةِ وَالتَّشَهُّدَ فِي الْحَاجَةِ قَالَ : « التَّشَهُّدُ فِي الصَّلاَةِ : التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ السَّلاَمُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ ، السَّلاَمُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ ، أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ » . وَالتَّشَهُّدُ فِي الْحَاجَةِ : « إِنَّ الْحَمْدَ لِلَّهِ نَسْتَعِينُهُ وَنَسْتَغْفِرُهُ وَنَعُوذُ بِاللَّهِ مِنْ شُرُورِ أَنْفُسِنَا وَسَيِّئَاتِ أَعْمَالِنَا من يهد اللَّهُ فَلاَ مُضِلَّ لَهُ وَمَنْ يُضْلِلْ فَلاَ هَادِيَ لَهُ وَأَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ » . قال : وَيَقْرَأُ ثَلاَثَ آيَاتٍ . ففسرها سُفْيَانُ الثَّوْرِيُّ : ﴿ واتقوا الله حقَّ تقاتهِ ولا تموتنَّ إلاَّ وأنتمْ مسلمونَ ﴾ ، ﴿ اتّقوا الله الَّذى تساءلونَ بهِ والأرحامَ إنَّ اللهَ كانَ عليكُم رقيباً ﴾ ، ﴿ اتَّقوا الله وقولوا قولاً سديداً ﴾ الآية .**",
+      "text": "حَدَّثَنَا قُتَيْبَةُ أخبرنا عَبْثَرُ بْنُ الْقَاسِمِ عَنِ الأَعْمَشِ عَنْ أَبِي إِسْحَاقَ عَنْ أَبِي الأَحْوَصِ **عَنْ عَبْدِ اللَّهِ قَالَ : عَلَّمَنَا رَسُولُ اللَّهِ ﷺ التَّشَهُّدَ فِي الصَّلاَةِ وَالتَّشَهُّدَ فِي الْحَاجَةِ قَالَ : « التَّشَهُّدُ فِي الصَّلاَةِ : التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ السَّلاَمُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ ، السَّلاَمُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ ، أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ » . وَالتَّشَهُّدُ فِي الْحَاجَةِ : « إِنَّ الْحَمْدَ لِلَّهِ نَسْتَعِينُهُ وَنَسْتَغْفِرُهُ وَنَعُوذُ بِاللَّهِ مِنْ شُرُورِ أَنْفُسِنَا وَسَيِّئَاتِ أَعْمَالِنَا مَنْ يَهْدِ اللَّهُ فَلاَ مُضِلَّ لَهُ وَمَنْ يُضْلِلْ فَلاَ هَادِيَ لَهُ وَأَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ » . قال : وَيَقْرَأُ ثَلاَثَ آيَاتٍ . ففسرها سُفْيَانُ الثَّوْرِيُّ : ﴿ وَاتَّقُوا اللَّهَ حَقَّ تُقَاتِهِ وَلَا تَمُوتُنَّ إِلَّا وَأَنْتُمْ مُسْلِمُونَ ﴾ ، ﴿ اتَّقُوا اللَّهَ الَّذِى تَسَاءَلُونَ بِهِ وَالْأَرْحَامَ إِنَّ اللَّهَ كَانَ عَلَيْكُمْ رَقِيبًا ﴾ ، ﴿ اتَّقُوا اللَّهَ وَقُولُوا قَوْلًا سَدِيدًا ﴾ الآية .**",
       "counts": {
         "database": 122,
         "near_difference": 11,
         "no_match": 7,
-        "none": 7,
-        "read_kept": 12,
+        "none": 4,
+        "read_fixed": 27,
+        "read_kept": 10,
+        "reading": 3,
         "readings": 2
       },
       "compared": {
@@ -2595,14 +2597,18 @@
           "read": "kept"
         },
         {
-          "text": "من",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "مَنْ",
+          "tashkeel": "reading",
+          "flag": "no_match",
+          "read": "fixed",
+          "vocalized": "من"
         },
         {
-          "text": "يهد",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "يَهْدِ",
+          "tashkeel": "reading",
+          "flag": "no_match",
+          "read": "fixed",
+          "vocalized": "يهد"
         },
         {
           "text": "اللَّهُ",
@@ -2785,50 +2791,67 @@
           "flag": null
         },
         {
-          "text": "واتقوا",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "وَاتَّقُوا",
+          "tashkeel": "reading",
+          "flag": "no_match",
+          "read": "fixed",
+          "vocalized": "واتقوا"
         },
         {
-          "text": "الله",
+          "text": "اللَّهَ",
           "tashkeel": "database",
           "flag": "near_difference",
-          "read": "kept"
+          "read": "fixed",
+          "vocalized": "الله"
         },
         {
-          "text": "حقَّ",
+          "text": "حَقَّ",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "حقَّ"
         },
         {
-          "text": "تقاتهِ",
+          "text": "تُقَاتِهِ",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "تقاتهِ"
         },
         {
-          "text": "ولا",
+          "text": "وَلَا",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "ولا"
         },
         {
-          "text": "تموتنَّ",
+          "text": "تَمُوتُنَّ",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "تموتنَّ"
         },
         {
-          "text": "إلاَّ",
+          "text": "إِلَّا",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "إلاَّ"
         },
         {
-          "text": "وأنتمْ",
+          "text": "وَأَنْتُمْ",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "وأنتمْ"
         },
         {
-          "text": "مسلمونَ",
+          "text": "مُسْلِمُونَ",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "مسلمونَ"
         },
         {
           "text": "﴾",
@@ -2846,59 +2869,81 @@
           "flag": null
         },
         {
-          "text": "اتّقوا",
+          "text": "اتَّقُوا",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "اتّقوا"
         },
         {
-          "text": "الله",
+          "text": "اللَّهَ",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "الله"
         },
         {
-          "text": "الَّذى",
+          "text": "الَّذِى",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "الَّذى"
         },
         {
-          "text": "تساءلونَ",
+          "text": "تَسَاءَلُونَ",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "تساءلونَ"
         },
         {
-          "text": "بهِ",
+          "text": "بِهِ",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "بهِ"
         },
         {
-          "text": "والأرحامَ",
+          "text": "وَالْأَرْحَامَ",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "والأرحامَ"
         },
         {
-          "text": "إنَّ",
+          "text": "إِنَّ",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "إنَّ"
         },
         {
-          "text": "اللهَ",
+          "text": "اللَّهَ",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "اللهَ"
         },
         {
-          "text": "كانَ",
+          "text": "كَانَ",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "كانَ"
         },
         {
-          "text": "عليكُم",
+          "text": "عَلَيْكُمْ",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "عليكُم"
         },
         {
-          "text": "رقيباً",
+          "text": "رَقِيبًا",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "رقيباً"
         },
         {
           "text": "﴾",
@@ -2916,30 +2961,39 @@
           "flag": null
         },
         {
-          "text": "اتَّقوا",
+          "text": "اتَّقُوا",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "اتَّقوا"
         },
         {
-          "text": "الله",
+          "text": "اللَّهَ",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "الله"
         },
         {
-          "text": "وقولوا",
+          "text": "وَقُولُوا",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "وقولوا"
         },
         {
-          "text": "قولاً",
+          "text": "قَوْلًا",
           "tashkeel": "database",
-          "flag": null
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "قولاً"
         },
         {
-          "text": "سديداً",
+          "text": "سَدِيدًا",
           "tashkeel": "database",
           "flag": "near_difference",
-          "read": "kept"
+          "read": "fixed",
+          "vocalized": "سديداً"
         },
         {
           "text": "﴾",
@@ -3990,9 +4044,11 @@
       "number": 578,
       "heading": "فضل قراءة سورة الكهف يوم الجمعة",
       "match": null,
-      "text": "أخبرنا أبو الحسن أحمد بن عثمان المقرىء ببغداد ثنا أبو قلابة عبد الملك بن محمد ثنا يحيى بن كثير حدثنا شعبة عن أبي هاشم عن قيس بن عباد **عن أبي سعيد الخدري رضي الله عنه قال : قال رسول الله ﷺ : « من قرأ سورة الكهف كما أنزلت كانت له نورا يوم القيامة من مقامه إلى مكة ، ومن قرأ عشر آيات من آخرها ثم خرج الدجال لم يسلط عليه ، ومن توضأ ثم قال : سبحانك اللهم وبحمدك لا إله إلا أنت أستغفرك وأتوب إليك كتب في رق ثم طبع بطابع فلم يكسر إلى يوم القيامة » .**",
+      "text": "أخبرنا أبو الحسن أحمد بن عثمان المقرىء ببغداد ثنا أبو قلابة عبد الملك بن محمد ثنا يحيى بن كثير حدثنا شعبة عن أبي هاشم عن قيس بن عباد **عن أبي سعيد الخدري رضي الله عنه قال : قال رسول الله ﷺ : « من قرأ سُورَةَ الْكَهْفِ كما أنزلت كانت له نورا يوم القيامة من مقامه إلى مكة ، ومن قرأ عَشْرَ آيَاتٍ مِنْ آخِرِهَا ثم خرج الدجال لم يسلط عليه ، ومن توضأ ثم قال : سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ لَا إِلَهَ إِلَّا أَنْتَ أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ كتب في رق ثم طبع بطابع فلم يكسر إلى يوم القيامة » .**",
       "counts": {
-        "none": 91
+        "none": 75,
+        "read_fixed": 16,
+        "reading": 16
       },
       "compared": {},
       "words": [
@@ -4222,14 +4278,18 @@
           "flag": null
         },
         {
-          "text": "سورة",
-          "tashkeel": "none",
-          "flag": null
+          "text": "سُورَةَ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "سورة"
         },
         {
-          "text": "الكهف",
-          "tashkeel": "none",
-          "flag": null
+          "text": "الْكَهْفِ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "الكهف"
         },
         {
           "text": "كما",
@@ -4302,24 +4362,32 @@
           "flag": null
         },
         {
-          "text": "عشر",
-          "tashkeel": "none",
-          "flag": null
+          "text": "عَشْرَ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "عشر"
         },
         {
-          "text": "آيات",
-          "tashkeel": "none",
-          "flag": null
+          "text": "آيَاتٍ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "آيات"
         },
         {
-          "text": "من",
-          "tashkeel": "none",
-          "flag": null
+          "text": "مِنْ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "من"
         },
         {
-          "text": "آخرها",
-          "tashkeel": "none",
-          "flag": null
+          "text": "آخِرِهَا",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "آخرها"
         },
         {
           "text": "ثم",
@@ -4382,54 +4450,74 @@
           "flag": null
         },
         {
-          "text": "سبحانك",
-          "tashkeel": "none",
-          "flag": null
+          "text": "سُبْحَانَكَ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "سبحانك"
         },
         {
-          "text": "اللهم",
-          "tashkeel": "none",
-          "flag": null
+          "text": "اللَّهُمَّ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "اللهم"
         },
         {
-          "text": "وبحمدك",
-          "tashkeel": "none",
-          "flag": null
+          "text": "وَبِحَمْدِكَ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "وبحمدك"
         },
         {
-          "text": "لا",
-          "tashkeel": "none",
-          "flag": null
+          "text": "لَا",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "لا"
         },
         {
-          "text": "إله",
-          "tashkeel": "none",
-          "flag": null
+          "text": "إِلَهَ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "إله"
         },
         {
-          "text": "إلا",
-          "tashkeel": "none",
-          "flag": null
+          "text": "إِلَّا",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "إلا"
         },
         {
-          "text": "أنت",
-          "tashkeel": "none",
-          "flag": null
+          "text": "أَنْتَ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "أنت"
         },
         {
-          "text": "أستغفرك",
-          "tashkeel": "none",
-          "flag": null
+          "text": "أَسْتَغْفِرُكَ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "أستغفرك"
         },
         {
-          "text": "وأتوب",
-          "tashkeel": "none",
-          "flag": null
+          "text": "وَأَتُوبُ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "وأتوب"
         },
         {
-          "text": "إليك",
-          "tashkeel": "none",
-          "flag": null
+          "text": "إِلَيْكَ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "إليك"
         },
         {
           "text": "كتب",
@@ -4502,9 +4590,11 @@
       "number": 579,
       "heading": "فضل قراءة سورة الكهف يوم الجمعة",
       "match": null,
-      "text": "حدثنا أبو بكر محمد بن المؤمل ثنا الفضل بن محمد الشعراني ثنا نعيم بن حماد ثنا هشيم أنبأ أبو هاشم عن أبي مجلز عن قيس بن عباد **عن أبي سعيد الخدري رضي الله عنه أن النبي ﷺ قال : « إن من قرأ سورة الكهف يوم الجمعة أضاء له من النور ما بين الجمعتين » .**",
+      "text": "حدثنا أبو بكر محمد بن المؤمل ثنا الفضل بن محمد الشعراني ثنا نعيم بن حماد ثنا هشيم أنبأ أبو هاشم عن أبي مجلز عن قيس بن عباد **عن أبي سعيد الخدري رضي الله عنه أن النبي ﷺ قال : « إن من قرأ سُورَةَ الْكَهْفِ يوم الجمعة أضاء له من النور ما بين الجمعتين » .**",
       "counts": {
-        "none": 51
+        "none": 49,
+        "read_fixed": 2,
+        "reading": 2
       },
       "compared": {},
       "words": [
@@ -4724,14 +4814,18 @@
           "flag": null
         },
         {
-          "text": "سورة",
-          "tashkeel": "none",
-          "flag": null
+          "text": "سُورَةَ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "سورة"
         },
         {
-          "text": "الكهف",
-          "tashkeel": "none",
-          "flag": null
+          "text": "الْكَهْفِ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "الكهف"
         },
         {
           "text": "يوم",

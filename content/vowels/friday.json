@@ -171,6 +171,20 @@
     },
     {
       "entry": 575,
+      "word": 85,
+      "vocalized": "من",
+      "reading": "مَنْ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Abi Dawud 2118 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 575,
+      "word": 86,
+      "vocalized": "يهد",
+      "reading": "يَهْدِ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Abi Dawud 2118 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 575,
       "word": 87,
       "vocalized": "اللَّهُ",
       "reading": "اللَّهُ",
@@ -213,17 +227,178 @@
     },
     {
       "entry": 575,
+      "word": 120,
+      "vocalized": "واتقوا",
+      "reading": "وَاتَّقُوا",
+      "reason": "The matched hadith gives this word no vowels; they come from the Quran (4:1), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 575,
       "word": 121,
       "vocalized": "الله",
-      "reading": "الله",
-      "reason": "The ending doesn't depend on the difference nearby (book «واتقوا», database «‏(‏اتَّقوا»)."
+      "reading": "اللَّهَ",
+      "reason": "The matched hadith gives this word no vowels; they come from the Quran (3:102) and the Quran (4:1) and the Quran (33:70), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 575,
+      "word": 122,
+      "vocalized": "حقَّ",
+      "reading": "حَقَّ",
+      "reason": "The matched hadith gives this word no vowels; they come from the Quran (3:102), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 575,
+      "word": 123,
+      "vocalized": "تقاتهِ",
+      "reading": "تُقَاتِهِ",
+      "reason": "The matched hadith gives this word no vowels; they come from the Quran (3:102), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 575,
+      "word": 124,
+      "vocalized": "ولا",
+      "reading": "وَلَا",
+      "reason": "The matched hadith gives this word no vowels; they come from the Quran (3:102), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 575,
+      "word": 125,
+      "vocalized": "تموتنَّ",
+      "reading": "تَمُوتُنَّ",
+      "reason": "The matched hadith gives this word no vowels; they come from the Quran (3:102), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 575,
+      "word": 126,
+      "vocalized": "إلاَّ",
+      "reading": "إِلَّا",
+      "reason": "The matched hadith gives this word no vowels; they come from the Quran (3:102), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 575,
+      "word": 127,
+      "vocalized": "وأنتمْ",
+      "reading": "وَأَنْتُمْ",
+      "reason": "The matched hadith gives this word no vowels; they come from the Quran (3:102), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 575,
+      "word": 128,
+      "vocalized": "مسلمونَ",
+      "reading": "مُسْلِمُونَ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Abi Dawud 2118 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 575,
+      "word": 132,
+      "vocalized": "اتّقوا",
+      "reading": "اتَّقُوا",
+      "reason": "The matched hadith gives this word no vowels; they come from the Quran (3:102) and the Quran (4:1) and the Quran (33:70), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 575,
+      "word": 133,
+      "vocalized": "الله",
+      "reading": "اللَّهَ",
+      "reason": "The matched hadith gives this word no vowels; they come from the Quran (3:102) and the Quran (4:1) and the Quran (33:70), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 575,
+      "word": 134,
+      "vocalized": "الَّذى",
+      "reading": "الَّذِى",
+      "reason": "The matched hadith gives this word no vowels; they come from the Quran (4:1), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 575,
+      "word": 135,
+      "vocalized": "تساءلونَ",
+      "reading": "تَسَاءَلُونَ",
+      "reason": "The matched hadith gives this word no vowels; they come from the Quran (4:1), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 575,
+      "word": 136,
+      "vocalized": "بهِ",
+      "reading": "بِهِ",
+      "reason": "The matched hadith gives this word no vowels; they come from the Quran (4:1), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 575,
+      "word": 137,
+      "vocalized": "والأرحامَ",
+      "reading": "وَالْأَرْحَامَ",
+      "reason": "The matched hadith gives this word no vowels; they come from the Quran (4:1), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 575,
+      "word": 138,
+      "vocalized": "إنَّ",
+      "reading": "إِنَّ",
+      "reason": "The matched hadith gives this word no vowels; they come from the Quran (4:1), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 575,
+      "word": 139,
+      "vocalized": "اللهَ",
+      "reading": "اللَّهَ",
+      "reason": "The matched hadith gives this word no vowels; they come from the Quran (3:102) and the Quran (4:1) and the Quran (33:70), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 575,
+      "word": 140,
+      "vocalized": "كانَ",
+      "reading": "كَانَ",
+      "reason": "The matched hadith gives this word no vowels; they come from the Quran (4:1), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 575,
+      "word": 141,
+      "vocalized": "عليكُم",
+      "reading": "عَلَيْكُمْ",
+      "reason": "The matched hadith gives this word no vowels; they come from the Quran (4:1), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 575,
+      "word": 142,
+      "vocalized": "رقيباً",
+      "reading": "رَقِيبًا",
+      "reason": "The matched hadith gives this word no vowels; they come from the Quran (4:1), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 575,
+      "word": 146,
+      "vocalized": "اتَّقوا",
+      "reading": "اتَّقُوا",
+      "reason": "The matched hadith gives this word no vowels; they come from the Quran (3:102) and the Quran (4:1) and the Quran (33:70), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 575,
+      "word": 147,
+      "vocalized": "الله",
+      "reading": "اللَّهَ",
+      "reason": "The matched hadith gives this word no vowels; they come from the Quran (3:102) and the Quran (4:1) and the Quran (33:70), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 575,
+      "word": 148,
+      "vocalized": "وقولوا",
+      "reading": "وَقُولُوا",
+      "reason": "The matched hadith gives this word no vowels; they come from the Quran (33:70), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 575,
+      "word": 149,
+      "vocalized": "قولاً",
+      "reading": "قَوْلًا",
+      "reason": "The matched hadith gives this word no vowels; they come from the Quran (33:70), which has the same wording. Approved by the owner, 2026-12-24."
     },
     {
       "entry": 575,
       "word": 150,
       "vocalized": "سديداً",
-      "reading": "سديداً",
-      "reason": "The verse's own marks."
+      "reading": "سَدِيدًا",
+      "reason": "The matched hadith gives this word no vowels; they come from the Quran (33:70), which has the same wording. Approved by the owner, 2026-12-24."
     },
     {
       "entry": 576,
@@ -315,6 +490,132 @@
       "vocalized": "فَقَالَ",
       "reading": "فَقَالَ",
       "reason": "The verb."
+    },
+    {
+      "entry": 578,
+      "word": 45,
+      "vocalized": "سورة",
+      "reading": "سُورَةَ",
+      "reason": "The matched hadith gives this word no vowels; they come from a text quoted on dorar.net (الراوي: أبو سعيد الخدري المحدث: الحاكم المصدر: المستدرك على الصحيحين الصفحة أو الرقم: 2100 خلاصة حكم المحدث: صحيح على شرط مسلم), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 578,
+      "word": 46,
+      "vocalized": "الكهف",
+      "reading": "الْكَهْفِ",
+      "reason": "The matched hadith gives this word no vowels; they come from a text quoted on dorar.net (الراوي: أبو سعيد الخدري المحدث: الحاكم المصدر: المستدرك على الصحيحين الصفحة أو الرقم: 2100 خلاصة حكم المحدث: صحيح على شرط مسلم), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 578,
+      "word": 61,
+      "vocalized": "عشر",
+      "reading": "عَشْرَ",
+      "reason": "The matched hadith gives this word no vowels; they come from a text quoted on dorar.net (الراوي: أبو سعيد الخدري المحدث: الحاكم المصدر: المستدرك على الصحيحين الصفحة أو الرقم: 2100 خلاصة حكم المحدث: صحيح على شرط مسلم), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 578,
+      "word": 62,
+      "vocalized": "آيات",
+      "reading": "آيَاتٍ",
+      "reason": "The matched hadith gives this word no vowels; they come from a text quoted on dorar.net (الراوي: أبو سعيد الخدري المحدث: الحاكم المصدر: المستدرك على الصحيحين الصفحة أو الرقم: 2100 خلاصة حكم المحدث: صحيح على شرط مسلم), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 578,
+      "word": 63,
+      "vocalized": "من",
+      "reading": "مِنْ",
+      "reason": "The matched hadith gives this word no vowels; they come from a text quoted on dorar.net (الراوي: أبو سعيد الخدري المحدث: الحاكم المصدر: المستدرك على الصحيحين الصفحة أو الرقم: 2100 خلاصة حكم المحدث: صحيح على شرط مسلم), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 578,
+      "word": 64,
+      "vocalized": "آخرها",
+      "reading": "آخِرِهَا",
+      "reason": "The matched hadith gives this word no vowels; they come from a text quoted on dorar.net (الراوي: أبو سعيد الخدري المحدث: الحاكم المصدر: المستدرك على الصحيحين الصفحة أو الرقم: 2100 خلاصة حكم المحدث: صحيح على شرط مسلم), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 578,
+      "word": 77,
+      "vocalized": "سبحانك",
+      "reading": "سُبْحَانَكَ",
+      "reason": "The matched hadith gives this word no vowels; they come from a text quoted on dorar.net (الراوي: أبو سعيد الخدري المحدث: الحاكم المصدر: المستدرك على الصحيحين الصفحة أو الرقم: 2100 خلاصة حكم المحدث: صحيح على شرط مسلم), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 578,
+      "word": 78,
+      "vocalized": "اللهم",
+      "reading": "اللَّهُمَّ",
+      "reason": "The matched hadith gives this word no vowels; they come from a text quoted on dorar.net (الراوي: أبو سعيد الخدري المحدث: الحاكم المصدر: المستدرك على الصحيحين الصفحة أو الرقم: 2100 خلاصة حكم المحدث: صحيح على شرط مسلم), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 578,
+      "word": 79,
+      "vocalized": "وبحمدك",
+      "reading": "وَبِحَمْدِكَ",
+      "reason": "The matched hadith gives this word no vowels; they come from a text quoted on dorar.net (الراوي: أبو سعيد الخدري المحدث: الحاكم المصدر: المستدرك على الصحيحين الصفحة أو الرقم: 2100 خلاصة حكم المحدث: صحيح على شرط مسلم), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 578,
+      "word": 80,
+      "vocalized": "لا",
+      "reading": "لَا",
+      "reason": "The matched hadith gives this word no vowels; they come from a text quoted on dorar.net (الراوي: أبو سعيد الخدري المحدث: الحاكم المصدر: المستدرك على الصحيحين الصفحة أو الرقم: 2100 خلاصة حكم المحدث: صحيح على شرط مسلم), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 578,
+      "word": 81,
+      "vocalized": "إله",
+      "reading": "إِلَهَ",
+      "reason": "The matched hadith gives this word no vowels; they come from a text quoted on dorar.net (الراوي: أبو سعيد الخدري المحدث: الحاكم المصدر: المستدرك على الصحيحين الصفحة أو الرقم: 2100 خلاصة حكم المحدث: صحيح على شرط مسلم), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 578,
+      "word": 82,
+      "vocalized": "إلا",
+      "reading": "إِلَّا",
+      "reason": "The matched hadith gives this word no vowels; they come from a text quoted on dorar.net (الراوي: أبو سعيد الخدري المحدث: الحاكم المصدر: المستدرك على الصحيحين الصفحة أو الرقم: 2100 خلاصة حكم المحدث: صحيح على شرط مسلم), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 578,
+      "word": 83,
+      "vocalized": "أنت",
+      "reading": "أَنْتَ",
+      "reason": "The matched hadith gives this word no vowels; they come from a text quoted on dorar.net (الراوي: أبو سعيد الخدري المحدث: الحاكم المصدر: المستدرك على الصحيحين الصفحة أو الرقم: 2100 خلاصة حكم المحدث: صحيح على شرط مسلم), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 578,
+      "word": 84,
+      "vocalized": "أستغفرك",
+      "reading": "أَسْتَغْفِرُكَ",
+      "reason": "The matched hadith gives this word no vowels; they come from a text quoted on dorar.net (الراوي: أبو سعيد الخدري المحدث: الحاكم المصدر: المستدرك على الصحيحين الصفحة أو الرقم: 2100 خلاصة حكم المحدث: صحيح على شرط مسلم), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 578,
+      "word": 85,
+      "vocalized": "وأتوب",
+      "reading": "وَأَتُوبُ",
+      "reason": "The matched hadith gives this word no vowels; they come from a text quoted on dorar.net (الراوي: أبو سعيد الخدري المحدث: الحاكم المصدر: المستدرك على الصحيحين الصفحة أو الرقم: 2100 خلاصة حكم المحدث: صحيح على شرط مسلم), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 578,
+      "word": 86,
+      "vocalized": "إليك",
+      "reading": "إِلَيْكَ",
+      "reason": "The matched hadith gives this word no vowels; they come from a text quoted on dorar.net (الراوي: أبو سعيد الخدري المحدث: الحاكم المصدر: المستدرك على الصحيحين الصفحة أو الرقم: 2100 خلاصة حكم المحدث: صحيح على شرط مسلم), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 579,
+      "word": 43,
+      "vocalized": "سورة",
+      "reading": "سُورَةَ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan al-Darimi (Open-Hadith-Data, 3273), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 579,
+      "word": 44,
+      "vocalized": "الكهف",
+      "reading": "الْكَهْفِ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan al-Darimi (Open-Hadith-Data, 3273), which has the same wording. Approved by the owner, 2026-12-24."
     },
     {
       "entry": 580,

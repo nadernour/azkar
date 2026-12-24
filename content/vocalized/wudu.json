@@ -3919,10 +3919,12 @@
       "number": 36,
       "heading": "ما يقرأ في الوتر وما يقال بعده",
       "match": null,
-      "text": "حدثنا محمد بن محمد التمار حدثنا عمرو بن مرزوق أنا شعبة عن بريد بن أبي مريم عن أبي الحوراء قال سمعت **الحسن بن علي رضي الله عنه يقول : علمني رسول الله ﷺ أن أقول في الوتر : « اللهم اهدني فيمن هديت وتولَّني فيمن توليت وعافني فيمن عافيت وبارك لي فيما أعطيت وقني شر ما قضيت إنك تقضي ولا يُقضى عليك إنه لا يذل من واليت ولا يعز من عاديت تباركت وتعاليت » .**",
+      "text": "حدثنا محمد بن محمد التمار حدثنا عمرو بن مرزوق أنا شعبة عن بريد بن أبي مريم عن أبي الحوراء قال سمعت **الحسن بن علي رضي الله عنه يقول : علمني رسول الله ﷺ أن أقول في الوتر : « اللَّهُمَّ اهْدِنِي فِيمَنْ هَدَيْتَ وَتَوَلَّنِي فِيمَنْ تَوَلَّيْتَ وَعَافِنِي فِيمَنْ عَافَيْتَ وَبَارِكْ لِي فِيمَا أَعْطَيْتَ وَقِنِي شَرَّ مَا قَضَيْتَ إِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ إِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ وَلَا يَعِزُّ مَنْ عَادَيْتَ تَبَارَكْتَ وَتَعَالَيْتَ » .**",
       "counts": {
         "book": 2,
-        "none": 67
+        "none": 35,
+        "read_fixed": 34,
+        "reading": 32
       },
       "compared": {},
       "words": [
@@ -4122,174 +4124,242 @@
           "flag": null
         },
         {
-          "text": "اللهم",
-          "tashkeel": "none",
-          "flag": null
+          "text": "اللَّهُمَّ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "اللهم"
         },
         {
-          "text": "اهدني",
-          "tashkeel": "none",
-          "flag": null
+          "text": "اهْدِنِي",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "اهدني"
         },
         {
-          "text": "فيمن",
-          "tashkeel": "none",
-          "flag": null
+          "text": "فِيمَنْ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "فيمن"
         },
         {
-          "text": "هديت",
-          "tashkeel": "none",
-          "flag": null
+          "text": "هَدَيْتَ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "هديت"
         },
         {
-          "text": "وتولَّني",
+          "text": "وَتَوَلَّنِي",
           "tashkeel": "book",
-          "flag": null
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "وتولَّني"
         },
         {
-          "text": "فيمن",
-          "tashkeel": "none",
-          "flag": null
+          "text": "فِيمَنْ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "فيمن"
         },
         {
-          "text": "توليت",
-          "tashkeel": "none",
-          "flag": null
+          "text": "تَوَلَّيْتَ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "توليت"
         },
         {
-          "text": "وعافني",
-          "tashkeel": "none",
-          "flag": null
+          "text": "وَعَافِنِي",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "وعافني"
         },
         {
-          "text": "فيمن",
-          "tashkeel": "none",
-          "flag": null
+          "text": "فِيمَنْ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "فيمن"
         },
         {
-          "text": "عافيت",
-          "tashkeel": "none",
-          "flag": null
+          "text": "عَافَيْتَ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "عافيت"
         },
         {
-          "text": "وبارك",
-          "tashkeel": "none",
-          "flag": null
+          "text": "وَبَارِكْ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "وبارك"
         },
         {
-          "text": "لي",
-          "tashkeel": "none",
-          "flag": null
+          "text": "لِي",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "لي"
         },
         {
-          "text": "فيما",
-          "tashkeel": "none",
-          "flag": null
+          "text": "فِيمَا",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "فيما"
         },
         {
-          "text": "أعطيت",
-          "tashkeel": "none",
-          "flag": null
+          "text": "أَعْطَيْتَ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "أعطيت"
         },
         {
-          "text": "وقني",
-          "tashkeel": "none",
-          "flag": null
+          "text": "وَقِنِي",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "وقني"
         },
         {
-          "text": "شر",
-          "tashkeel": "none",
-          "flag": null
+          "text": "شَرَّ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "شر"
         },
         {
-          "text": "ما",
-          "tashkeel": "none",
-          "flag": null
+          "text": "مَا",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "ما"
         },
         {
-          "text": "قضيت",
-          "tashkeel": "none",
-          "flag": null
+          "text": "قَضَيْتَ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "قضيت"
         },
         {
-          "text": "إنك",
-          "tashkeel": "none",
-          "flag": null
+          "text": "إِنَّكَ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "إنك"
         },
         {
-          "text": "تقضي",
-          "tashkeel": "none",
-          "flag": null
+          "text": "تَقْضِي",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "تقضي"
         },
         {
-          "text": "ولا",
-          "tashkeel": "none",
-          "flag": null
+          "text": "وَلَا",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "ولا"
         },
         {
-          "text": "يُقضى",
+          "text": "يُقْضَى",
           "tashkeel": "book",
-          "flag": null
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "يُقضى"
         },
         {
-          "text": "عليك",
-          "tashkeel": "none",
-          "flag": null
+          "text": "عَلَيْكَ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "عليك"
         },
         {
-          "text": "إنه",
-          "tashkeel": "none",
-          "flag": null
+          "text": "إِنَّهُ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "إنه"
         },
         {
-          "text": "لا",
-          "tashkeel": "none",
-          "flag": null
+          "text": "لَا",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "لا"
         },
         {
-          "text": "يذل",
-          "tashkeel": "none",
-          "flag": null
+          "text": "يَذِلُّ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "يذل"
         },
         {
-          "text": "من",
-          "tashkeel": "none",
-          "flag": null
+          "text": "مَنْ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "من"
         },
         {
-          "text": "واليت",
-          "tashkeel": "none",
-          "flag": null
+          "text": "وَالَيْتَ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "واليت"
         },
         {
-          "text": "ولا",
-          "tashkeel": "none",
-          "flag": null
+          "text": "وَلَا",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "ولا"
         },
         {
-          "text": "يعز",
-          "tashkeel": "none",
-          "flag": null
+          "text": "يَعِزُّ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "يعز"
         },
         {
-          "text": "من",
-          "tashkeel": "none",
-          "flag": null
+          "text": "مَنْ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "من"
         },
         {
-          "text": "عاديت",
-          "tashkeel": "none",
-          "flag": null
+          "text": "عَادَيْتَ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "عاديت"
         },
         {
-          "text": "تباركت",
-          "tashkeel": "none",
-          "flag": null
+          "text": "تَبَارَكْتَ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "تباركت"
         },
         {
-          "text": "وتعاليت",
-          "tashkeel": "none",
-          "flag": null
+          "text": "وَتَعَالَيْتَ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "وتعاليت"
         },
         {
           "text": "»",

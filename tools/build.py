@@ -31,6 +31,13 @@ Spelling: the book's letter forms are kept as printed in content/book and
 content/vocalized; everything written here is in the app's modern spelling
 («فى» → «في»), by tools/spelling.py and content/spelling.tsv.
 
+Vowels: the databases write the same vowels in two ways, and everything written
+here uses one (owner, 2026-12-23): a vowel or tanween stands on its own letter,
+not on the alif after it («لاَ» → «لَا», «رَجُلاً» → «رَجُلًا», «الاِسْتِغْفَارِ» →
+«الِاسْتِغْفَارِ»), the article's lam carries its sukun before a hamza too («الأَرْضِ»
+→ «الْأَرْضِ»), and a shadda is stored before its vowel, which looks the same. No
+letter and no sound changes, and content/vocalized keeps the databases' way.
+
 Status: "accepted" for every grading the Sheikh gives as sahih or hasan (with
 «لغيره», «لشواهده» …), "weak" for «ضعيف», "none" when no grading is printed.
 The grading itself is kept as printed.
@@ -72,6 +79,8 @@ OUT = ROOT / "content" / "app"
 
 TASHKEEL = re.compile("[ؐ-ًؚ-ٰٟـ]")
 LETTERS = re.compile("[ء-ي]")
+MARK = "[\u064b-\u0652\u0670]"  # tanween, vowels, shadda, sukun and the small upright alif
+FATHA, FATHATAN, SHADDA, SUKUN = "\u064e", "\u064b", "\u0651", "\u0652"
 ENTRY_FIELDS = {"text", "heading", "grading", "takhrij", "footnotes"}
 AUTHOR_FIELDS = {"text", "heading", "footnotes"}
 
@@ -84,6 +93,24 @@ def plain(text: str) -> str:
     """The text without tashkeel, its spacing made single (the vocalized text
     joins entry 6's one paragraph break)."""
     return " ".join(TASHKEEL.sub("", text).split())
+
+
+def shown(text: str) -> str:
+    """The text as the app shows it: modern spelling, and each vowel in its one place."""
+    t = modern(text)
+    t = re.sub(f"ل(ا)({MARK}+)", r"ل\2\1", t)  # «لاَ» → «لَا», «إِلاَّ» → «إِلَّا», «الاِسْمِ» → «الِاسْمِ»
+    t = re.sub(f"([ء-ي])({MARK}*)ا{FATHATAN}",  # «حَقّاً» → «حَقًّا»
+               lambda m: m[1] + m[2].replace(FATHA, "") + FATHATAN + "ا", t)
+    return re.sub(f"((?!{SHADDA}){MARK}){SHADDA}", SHADDA + r"\1", t)
+
+
+ARTICLE = re.compile(f"(?<![ء-ي\u064b-\u0652])((?:[وفبكأ]{MARK}*)*ا|(?:[وف]{MARK}*)*ل{MARK}*)ل(?=[أإآ])")
+
+
+def article_sukun(word: str) -> str:
+    """«الأَرْضِ» → «الْأَرْضِ», «لِلأَعْرَابِيِّ» → «لِلْأَعْرَابِيِّ»: before every other letter that doesn't
+    take the lam in, the databases write its sukun."""
+    return ARTICLE.sub(r"\1ل" + SUKUN, word)
 
 
 def search_copy(text: str) -> str:
@@ -111,9 +138,10 @@ def runs(text: str) -> list[list]:
 
 
 def shown_words(words: list[dict]) -> list[str]:
-    """An entry's vocalized words in the app's spelling, with the «**» marks.
-    All of them at once: some are read by the words around them."""
-    return modern(" ".join(w["text"] for w in words)).split()
+    """An entry's vocalized words as the app shows them, with the «**» marks.
+    All of them at once: some are spelled by the words around them."""
+    out = shown(" ".join(w["text"] for w in words)).split()
+    return [article_sukun(t) if w["tashkeel"] in ("database", "reading") else t for t, w in zip(out, words, strict=True)]
 
 
 def span_display(words: list[dict], spans: list[list[int]]) -> str:
@@ -146,10 +174,10 @@ def apply_layer(entry: dict, item: dict, words: list[dict]) -> None:
         **({"quran": s["quran"]} if s.get("quran") else {}),
         "same_as": s.get("same_as"),
         "virtue": span_display(words, s["virtue"]["words"]) if s.get("virtue") else None,
-        "note": modern(s["note"]) if s.get("note") else None,
+        "note": shown(s["note"]) if s.get("note") else None,
     } for s in item.get("say") or []]
     entry["supports"] = item.get("supports") or []
-    entry["layer_note"] = modern(item["note"]) if item.get("note") else None
+    entry["layer_note"] = shown(item["note"]) if item.get("note") else None
 
 
 def parts(text: str) -> tuple[list[dict], bool]:
@@ -195,8 +223,8 @@ def check_corrections(item: dict, fields: set[str], where: str) -> None:
 def later(item: dict) -> dict:
     notes = item.get("footnotes") or []
     return {
-        "takhrij": modern(corrected(item, "takhrij")) if item.get("takhrij") else None,
-        "footnotes": [modern(corrected(item, f"footnotes.{i}")) for i in range(len(notes))],
+        "takhrij": shown(corrected(item, "takhrij")) if item.get("takhrij") else None,
+        "footnotes": [shown(corrected(item, f"footnotes.{i}")) for i in range(len(notes))],
     }
 
 
@@ -219,14 +247,14 @@ def build_entry(e: dict, v: dict, m: dict, slug: str, title: str) -> dict:
         "number": e["number"],
         "item": e.get("label"),
         "chapter": slug,
-        "chapter_title": modern(title),
+        "chapter_title": shown(title),
         "book_page": e["book_page"],
-        "heading": modern(corrected(e, "heading")) if e.get("heading") else None,
+        "heading": shown(corrected(e, "heading")) if e.get("heading") else None,
         "parts": p,
         "needs_split": needs_split,
-        "grading": modern(grading) if grading else None,
+        "grading": shown(grading) if grading else None,
         "status": status(grading),
-        "citation": modern(e["citation"]),
+        "citation": shown(e["citation"]),
         "reference": reference(m),
         "search": search_copy(" ".join(bold) if bold else modern(text)),
         "title": None,
@@ -243,13 +271,13 @@ def build_author(a: dict, slug: str, title: str) -> dict:
     a = {**a, "number": where}  # corrected() names the item in its errors
     return {
         "chapter": slug,
-        "chapter_title": modern(title),
+        "chapter_title": shown(title),
         "book_page": a["book_page"],
         "after_entry": a.get("after_entry"),
-        "heading": modern(corrected(a, "heading")) if a.get("heading") else None,
+        "heading": shown(corrected(a, "heading")) if a.get("heading") else None,
         "kind": a["kind"],
-        "text": modern(corrected(a, "text")) if a.get("text") else "",
-        "later": {"footnotes": [modern(corrected(a, f"footnotes.{i}")) for i in range(len(a.get("footnotes") or []))]},
+        "text": shown(corrected(a, "text")) if a.get("text") else "",
+        "later": {"footnotes": [shown(corrected(a, f"footnotes.{i}")) for i in range(len(a.get("footnotes") or []))]},
     }
 
 
@@ -279,7 +307,7 @@ def build() -> tuple[list[dict], list[dict], Counter]:
             if e["number"] in lay:
                 apply_layer(entries[-1], lay[e["number"]], v["words"])
             for w, b in zip(v["words"], bold_flags(v["words"])):
-                if b and w["tashkeel"] in ("database", "book", "none"):
+                if b and w["tashkeel"]:
                     bare[w["tashkeel"] == "none"] += 1
         authors += [build_author(a, slug, title) for a in book.get("author_text") or []]
     numbers = [e["number"] for e in entries]

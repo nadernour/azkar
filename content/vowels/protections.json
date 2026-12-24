@@ -220,6 +220,13 @@
     },
     {
       "entry": 165,
+      "word": 55,
+      "vocalized": "عن",
+      "reading": "عَنْ",
+      "reason": "The matched hadith gives this word no vowels; they come from a text quoted on dorar.net (الراوي: عثمان بن أبي العاص المحدث: الحاكم المصدر: المستدرك على الصحيحين الصفحة أو الرقم: 7721 خلاصة حكم المحدث: صحيح الإسناد), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 165,
       "word": 56,
       "vocalized": "يَسَارِكَ",
       "reading": "يَسَارِكَ",

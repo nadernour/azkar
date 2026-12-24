@@ -57,7 +57,19 @@
       "grading": "صحيح",
       "takhrij": "ورواه مسلم ج٦ ص١٦٨ ، وابن ماجه رقم ٨٢٣ ، والنسائيّ ج٢ ص١٥٩ ، والدارمي ١ / ٣٦٢ ، والبيهقي ٣ / ٢٠١ ، وأحمد ٢ / ٤٣٠-٤٧٢ .",
       "footnotes": [],
-      "corrections": [],
+      "corrections": [
+        {
+          "id": 11,
+          "field": "text",
+          "printed": "« ألم تنزيل",
+          "corrected": "« الم تنزيل",
+          "confidence": 0.95,
+          "status": "approved",
+          "decided_by": "auto",
+          "source": "transcriber",
+          "reason": "Transcriber's judgment: the hadith names Surat al-Sajda by its opening letters (32:1), «الم»; the book prints a hamza on the alif (zoomed at 600 dpi), which makes it the word «ألم». Al-Bukhari 891, the source cited, has «الم * تَنْزِيلُ». Found on 2026-12-23 with the same misprint in entry 268's footnote."
+        }
+      ],
       "transcriber_notes": []
     },
     {

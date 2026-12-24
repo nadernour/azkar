@@ -58,8 +58,10 @@ or "conflict" first) are recorded in content/vowels/<name>.json:
 {"readings": [{"entry", "word" (index in "words"), "vocalized" (the word as
 this tool writes it), "reading" (the word as it should be), "reason"}]}. A
 reading equal to the word confirms it ("read": "kept"); another one replaces it
-("read": "fixed", the word as this tool wrote it kept in "vocalized"). The book's
-letters never change: a reading only moves marks. A reading whose word has
+("read": "fixed", the word as this tool wrote it kept in "vocalized"). A word the
+database left without marks can take them from a reading too, whose reason names
+the vocalized text they come from ("tashkeel": "reading"). The book's letters
+never change: a reading only adds or moves marks. A reading whose word has
 changed since is reported as stale and left out.
 """
 
@@ -388,6 +390,8 @@ def apply_readings(name: str, entry_number: int, words: list[dict], readings: li
         w["read"] = "kept" if r["reading"] == r["vocalized"] else "fixed"
         if w["read"] == "fixed":
             w["vocalized"], w["text"] = w["text"], r["reading"]
+            if w["tashkeel"] == "none":
+                w["tashkeel"] = "reading"
 
 
 def main() -> None:

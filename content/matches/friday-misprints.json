@@ -522,8 +522,8 @@
     "entry": 577,
     "kind": "missing",
     "tokens": [
-      80,
-      80
+      79,
+      79
     ],
     "printed_words": [],
     "alternative_words": [
@@ -564,8 +564,8 @@
     "entry": 577,
     "kind": "other",
     "tokens": [
-      81,
-      83
+      80,
+      82
     ],
     "printed_words": [
       "عبيد",
@@ -595,7 +595,7 @@
       "alternative_in_collections": 399,
       "printed_on_dorar": 0,
       "alternative_on_dorar": 0,
-      "ocr_confirms_printed": true
+      "ocr_confirms_printed": false
     },
     "decision": "variant",
     "confidence": 0.05,

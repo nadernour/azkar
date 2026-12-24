@@ -220,6 +220,13 @@
     },
     {
       "entry": 424,
+      "word": 34,
+      "vocalized": "بسم",
+      "reading": "بِسْمِ",
+      "reason": "The matched hadith gives this word no vowels; they come from Musnad Ahmad (Open-Hadith-Data, 1770), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 424,
       "word": 35,
       "vocalized": "اللَّهِ",
       "reading": "اللَّهِ",

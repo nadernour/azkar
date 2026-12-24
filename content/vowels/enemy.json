@@ -10,10 +10,24 @@
     },
     {
       "entry": 600,
+      "word": 27,
+      "vocalized": "أحاول",
+      "reading": "أُحَاوِلُ",
+      "reason": "The matched hadith gives this word no vowels; they come from Musnad Ahmad (Open-Hadith-Data, 18176), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 600,
       "word": 28,
       "vocalized": "وَبِكَ",
       "reading": "وَبِكَ",
       "reason": "Unchanged by the book's «أحاول» and «أصاول»."
+    },
+    {
+      "entry": 600,
+      "word": 29,
+      "vocalized": "أصاول",
+      "reading": "أُصَاوِلُ",
+      "reason": "The matched hadith gives this word no vowels; they come from Musnad Ahmad (Open-Hadith-Data, 18176), which has the same wording. Approved by the owner, 2026-12-24."
     },
     {
       "entry": 600,

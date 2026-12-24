@@ -73,6 +73,13 @@
     },
     {
       "entry": 631,
+      "word": 54,
+      "vocalized": "باسم",
+      "reading": "بِاسْمِ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Abi Dawud 1716 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 631,
       "word": 55,
       "vocalized": "اللَّهِ",
       "reading": "اللَّهِ",
@@ -129,10 +136,59 @@
     },
     {
       "entry": 634,
+      "word": 42,
+      "vocalized": "البعد",
+      "reading": "الْبُعْدَ",
+      "reason": "The matched hadith gives this word no vowels; they come from a text quoted on dorar.net (الراوي: أبو هريرة المحدث: الألباني المصدر: هداية الرواة الصفحة أو الرقم: 2372 خلاصة حكم المحدث: حسن), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 634,
       "word": 43,
       "vocalized": "وَهَوِّنْ",
       "reading": "وَهَوِّنْ",
       "reason": "The ending doesn't depend on the difference nearby (book «البعد», database «الْبَعِيدَ»)."
+    },
+    {
+      "entry": 635,
+      "word": 64,
+      "vocalized": "أستودعك",
+      "reading": "أَسْتَوْدِعُكَ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Ibn Majah 2825 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 635,
+      "word": 65,
+      "vocalized": "الله",
+      "reading": "اللَّهَ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Ibn Majah 2825 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 635,
+      "word": 66,
+      "vocalized": "الذي",
+      "reading": "الَّذِي",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Ibn Majah 2825 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 635,
+      "word": 67,
+      "vocalized": "لا",
+      "reading": "لَا",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Ibn Majah 2825 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 635,
+      "word": 68,
+      "vocalized": "تضيع",
+      "reading": "تَضِيعُ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Ibn Majah 2825 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 635,
+      "word": 69,
+      "vocalized": "ودائعه",
+      "reading": "وَدَائِعُهُ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Ibn Majah 2825 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
     },
     {
       "entry": 637,
@@ -325,6 +381,13 @@
     },
     {
       "entry": 645,
+      "word": 57,
+      "vocalized": "من",
+      "reading": "مِنْ",
+      "reason": "The matched hadith gives this word no vowels; they come from a text quoted on dorar.net (الراوي: أبو هريرة المحدث: ابن حبان المصدر: صحيح ابن حبان الصفحة أو الرقم: 5732 خلاصة حكم المحدث: أخرجه في صحيحه), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 645,
       "word": 58,
       "vocalized": "خَيْرَهَا",
       "reading": "خَيْرِهَا",
@@ -413,6 +476,13 @@
       "vocalized": "قَالَ",
       "reading": "قَالَ",
       "reason": "Unchanged by the book's «اللهم»."
+    },
+    {
+      "entry": 648,
+      "word": 37,
+      "vocalized": "اللهم",
+      "reading": "اللَّهُمَّ",
+      "reason": "The matched hadith gives this word no vowels; they come from Hisn al-Muslim (172 (64: الدعاء إذا نزل المطر)), which has the same wording. Approved by the owner, 2026-12-24."
     },
     {
       "entry": 648,
@@ -556,6 +626,13 @@
     },
     {
       "entry": 654,
+      "word": 58,
+      "vocalized": "السموات",
+      "reading": "السَّمَوَاتِ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sahih al-Bukhari 6346 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 654,
       "word": 59,
       "vocalized": "وَرَبُّ",
       "reading": "وَرَبُّ",
@@ -644,6 +721,41 @@
       "vocalized": "وَثَبَتَ",
       "reading": "وَثَبَتَ",
       "reason": "the other source's different reading is a typo."
+    },
+    {
+      "entry": 660,
+      "word": 49,
+      "vocalized": "اللهم",
+      "reading": "اللَّهُمَّ",
+      "reason": "The matched hadith gives this word no vowels; they come from a text quoted on dorar.net (الراوي: سعيد بن حكيم المحدث: الألباني المصدر: ضعيف الجامع الصفحة أو الرقم: 4377 خلاصة حكم المحدث: ضعيف) and a text quoted on dorar.net (الراوي: سعيد بن حكيم المحدث: الصنعاني المصدر: التنوير شرح الجامع الصغير الصفحة أو الرقم: 8/371 خلاصة حكم المحدث: مرسل), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 660,
+      "word": 50,
+      "vocalized": "بارك",
+      "reading": "بَارِكْ",
+      "reason": "The matched hadith gives this word no vowels; they come from a text quoted on dorar.net (الراوي: سعيد بن حكيم المحدث: الألباني المصدر: ضعيف الجامع الصفحة أو الرقم: 4377 خلاصة حكم المحدث: ضعيف) and a text quoted on dorar.net (الراوي: سعيد بن حكيم المحدث: الصنعاني المصدر: التنوير شرح الجامع الصغير الصفحة أو الرقم: 8/371 خلاصة حكم المحدث: مرسل), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 660,
+      "word": 51,
+      "vocalized": "فيه",
+      "reading": "فِيهِ",
+      "reason": "The matched hadith gives this word no vowels; they come from a text quoted on dorar.net (الراوي: سعيد بن حكيم المحدث: الألباني المصدر: ضعيف الجامع الصفحة أو الرقم: 4377 خلاصة حكم المحدث: ضعيف) and a text quoted on dorar.net (الراوي: سعيد بن حكيم المحدث: الصنعاني المصدر: التنوير شرح الجامع الصغير الصفحة أو الرقم: 8/371 خلاصة حكم المحدث: مرسل), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 660,
+      "word": 52,
+      "vocalized": "ولا",
+      "reading": "وَلَا",
+      "reason": "The matched hadith gives this word no vowels; they come from a text quoted on dorar.net (الراوي: سعيد بن حكيم المحدث: الألباني المصدر: ضعيف الجامع الصفحة أو الرقم: 4377 خلاصة حكم المحدث: ضعيف) and a text quoted on dorar.net (الراوي: سعيد بن حكيم المحدث: الصنعاني المصدر: التنوير شرح الجامع الصغير الصفحة أو الرقم: 8/371 خلاصة حكم المحدث: مرسل), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 660,
+      "word": 53,
+      "vocalized": "تضره",
+      "reading": "تَضُرَّهُ",
+      "reason": "The matched hadith gives this word no vowels; they come from a text quoted on dorar.net (الراوي: سعيد بن حكيم المحدث: الألباني المصدر: ضعيف الجامع الصفحة أو الرقم: 4377 خلاصة حكم المحدث: ضعيف) and a text quoted on dorar.net (الراوي: سعيد بن حكيم المحدث: الصنعاني المصدر: التنوير شرح الجامع الصغير الصفحة أو الرقم: 8/371 خلاصة حكم المحدث: مرسل), which has the same wording. Approved by the owner, 2026-12-24."
     },
     {
       "entry": 661,

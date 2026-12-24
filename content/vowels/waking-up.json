@@ -59,6 +59,13 @@
     },
     {
       "entry": 21,
+      "word": 69,
+      "vocalized": "الآيات",
+      "reading": "الْآيَاتِ",
+      "reason": "The matched hadith gives this word no vowels; they come from Musnad Ahmad (Open-Hadith-Data, 2056), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 21,
       "word": 70,
       "vocalized": "خَوَاتِيمَ",
       "reading": "خَوَاتِيمَ",

@@ -6229,9 +6229,11 @@
       "number": 130,
       "heading": "فضل آية الكرسي دبر الصلاة",
       "match": null,
-      "text": "حدثنا محمد بن عبيد بن الفضل الكلاعي الحمصي حدثنا اليمان بن سعيد وأحمد بن هارون جميعا بالمصيصة قالا : حدثنا محمد بن حمير عن محمد بن زياد الألهاني **عن أبي أمامة قال : قال رسول الله ﷺ : « من قرأ آية الكرسي دبر كل صلاة مكتوبة لم يحل بينه وبين دخول الجنة إلا الموت » .**",
+      "text": "حدثنا محمد بن عبيد بن الفضل الكلاعي الحمصي حدثنا اليمان بن سعيد وأحمد بن هارون جميعا بالمصيصة قالا : حدثنا محمد بن حمير عن محمد بن زياد الألهاني **عن أبي أمامة قال : قال رسول الله ﷺ : « من قرأ آيَةَ الْكُرْسِيِّ دبر كل صلاة مكتوبة لم يحل بينه وبين دخول الجنة إلا الموت » .**",
       "counts": {
-        "none": 50
+        "none": 48,
+        "read_fixed": 2,
+        "reading": 2
       },
       "compared": {},
       "words": [
@@ -6441,14 +6443,18 @@
           "flag": null
         },
         {
-          "text": "آية",
-          "tashkeel": "none",
-          "flag": null
+          "text": "آيَةَ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "آية"
         },
         {
-          "text": "الكرسي",
-          "tashkeel": "none",
-          "flag": null
+          "text": "الْكُرْسِيِّ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "الكرسي"
         },
         {
           "text": "دبر",
@@ -8567,13 +8573,15 @@
       "number": 134,
       "heading": "ذكر الله والدعاء والاستغفار عند الكسوف",
       "match": "bukhari 1059",
-      "text": "حَدَّثَنَا مُحَمَّدُ بْنُ الْعَلاَءِ قَالَ : حَدَّثَنَا أَبُو أُسَامَةَ عَنْ بُرَيْدِ بْنِ عَبْدِ اللَّهِ عَنْ أَبِي بُرْدَةَ **عَنْ أَبِي مُوسَى قَالَ : خَسَفَتِ الشَّمْسُ فَقَامَ النَّبِيُّ ﷺ فَزِعًا يَخْشَى أَنْ تَكُونَ السَّاعَةُ فَأَتَى الْمَسْجِدَ فَصَلَّى بِأَطْوَلِ قِيَامٍ وَرُكُوعٍ وَسُجُودٍ رَأَيْتُهُ قَطُّ يَفْعَلُهُ وَقَالَ : « هَذِهِ الآيَاتُ الَّتِي يُرْسِلُ اللَّهُ لاَ تَكُونُ لِمَوْتِ أَحَدٍ وَلاَ لِحَيَاتِهِ ، وَلَكِنْ يُخَوِّفُ اللَّهُ بها عِبَادَهُ ، فَإِذَا رَأَيْتُمْ شَيْئًا مِنْ ذَلِكَ فَافْزَعُوا إِلَى ذكر الله وَدُعَائِهِ وَاسْتِغْفَارِهِ » .**",
+      "text": "حَدَّثَنَا مُحَمَّدُ بْنُ الْعَلاَءِ قَالَ : حَدَّثَنَا أَبُو أُسَامَةَ عَنْ بُرَيْدِ بْنِ عَبْدِ اللَّهِ عَنْ أَبِي بُرْدَةَ **عَنْ أَبِي مُوسَى قَالَ : خَسَفَتِ الشَّمْسُ فَقَامَ النَّبِيُّ ﷺ فَزِعًا يَخْشَى أَنْ تَكُونَ السَّاعَةُ فَأَتَى الْمَسْجِدَ فَصَلَّى بِأَطْوَلِ قِيَامٍ وَرُكُوعٍ وَسُجُودٍ رَأَيْتُهُ قَطُّ يَفْعَلُهُ وَقَالَ : « هَذِهِ الآيَاتُ الَّتِي يُرْسِلُ اللَّهُ لاَ تَكُونُ لِمَوْتِ أَحَدٍ وَلاَ لِحَيَاتِهِ ، وَلَكِنْ يُخَوِّفُ اللَّهُ بها عِبَادَهُ ، فَإِذَا رَأَيْتُمْ شَيْئًا مِنْ ذَلِكَ فَافْزَعُوا إِلَى ذِكْرِ اللَّهِ وَدُعَائِهِ وَاسْتِغْفَارِهِ » .**",
       "counts": {
         "database": 64,
         "near_difference": 4,
         "no_match": 3,
-        "none": 3,
+        "none": 1,
+        "read_fixed": 2,
         "read_kept": 7,
+        "reading": 2,
         "readings": 3
       },
       "compared": {
@@ -8965,14 +8973,18 @@
           "read": "kept"
         },
         {
-          "text": "ذكر",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "ذِكْرِ",
+          "tashkeel": "reading",
+          "flag": "no_match",
+          "read": "fixed",
+          "vocalized": "ذكر"
         },
         {
-          "text": "الله",
-          "tashkeel": "none",
-          "flag": "no_match"
+          "text": "اللَّهِ",
+          "tashkeel": "reading",
+          "flag": "no_match",
+          "read": "fixed",
+          "vocalized": "الله"
         },
         {
           "text": "وَدُعَائِهِ",
@@ -11863,9 +11875,11 @@
       "number": 140,
       "heading": "الخطبة في صلاة الاستسقاء",
       "match": null,
-      "text": "أخبرنا أحمد بن يحيى بن زهير حدثنا طاهر بن خالد بن نزار الأيلي حدثنا أبي حدثنا القاسم بن مبرور عن يونس بن يزيد الأيلي عن هشام بن عروة عن أبيه **عن عائشة قالت : شكا الناس إلى رسول الله ﷺ قحوط المطر فأمر بالمنبر فوضع له في المصلى ووعد الناس يوما يخرجون فيه . قالت عائشة : فخرج الناس إلى رسول الله ﷺ حين بدا حاجب الشمس فقعد على المنبر فحمد الله وأثنى عليه ثم قال : « إنكم شكوتم جدب جنانكم واحتباس المطر عن إبان زمانه فيكم ، وقد أمركم الله أن تدعوه ووعدكم أن يستجيب لكم » ثم قال : « الحمد لله رب العالمين الرحمن الرحيم ملك يوم الدين لا إله إلا أنت تفعل ما تريد أنت الله لا إله إلا أنت أنت الغني ونحن الفقراء أنزل علينا الغيث واجعل ما أنزلت لنا قوة وبلاغا إلى خير » ثم رفع يديه ﷺ حتى رأينا بياض إبطيه ثم حول إلى الناس ظهره وقلب أو حول رداءه وهو رافع يديه ثم أقبل على الناس ونزل فصلى ركعتين فأنشأ الله سحابا فرعدت ، وأبرقت وأمطرت بإذن الله فلم يلبث في مسجده حتى سالت السيول فلما رأى رسول الله ﷺ لثق الثياب على الناس ضحك حتى بدت نواجذه وقال : « أشهد أن الله على كل شيء قدير وأني عبد الله ورسوله » .**",
+      "text": "أخبرنا أحمد بن يحيى بن زهير حدثنا طاهر بن خالد بن نزار الأيلي حدثنا أبي حدثنا القاسم بن مبرور عن يونس بن يزيد الأيلي عن هشام بن عروة عن أبيه **عن عائشة قالت : شكا الناس إلى رسول الله ﷺ قحوط المطر فأمر بالمنبر فوضع له في المصلى ووعد الناس يوما يخرجون فيه . قالت عائشة : فخرج الناس إلى رسول الله ﷺ حين بدا حاجب الشمس فقعد على المنبر فحمد الله وأثنى عليه ثم قال : « إنكم شكوتم جدب جنانكم واحتباس المطر عن إبان زمانه فيكم ، وقد أمركم الله أن تدعوه ووعدكم أن يستجيب لكم » ثم قال : « الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ الرَّحْمَنِ الرَّحِيمِ مَلِكِ يَوْمِ الدِّينِ لَا إِلَهَ إِلَّا أَنْتَ تَفْعَلُ مَا تُرِيدُ أَنْتَ اللَّهُ لَا إِلَهَ إِلَّا أَنْتَ أَنْتَ الْغَنِيُّ وَنَحْنُ الْفُقَرَاءُ أَنْزِلْ عَلَيْنَا الْغَيْثَ وَاجْعَلْ مَا أَنْزَلْتَ لَنَا قُوَّةً وَبَلَاغًا إِلَى خَيْرٍ » ثم رفع يديه ﷺ حتى رأينا بياض إبطيه ثم حول إلى الناس ظهره وقلب أو حول رداءه وهو رافع يديه ثم أقبل على الناس ونزل فصلى ركعتين فأنشأ الله سحابا فرعدت ، وأبرقت وأمطرت بإذن الله فلم يلبث في مسجده حتى سالت السيول فلما رأى رسول الله ﷺ لثق الثياب على الناس ضحك حتى بدت نواجذه وقال : « أشهد أن الله على كل شيء قدير وأني عبد الله ورسوله » .**",
       "counts": {
-        "none": 194
+        "none": 157,
+        "read_fixed": 37,
+        "reading": 37
       },
       "compared": {},
       "words": [
@@ -12385,189 +12399,263 @@
           "flag": null
         },
         {
-          "text": "الحمد",
-          "tashkeel": "none",
-          "flag": null
+          "text": "الْحَمْدُ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "الحمد"
         },
         {
-          "text": "لله",
-          "tashkeel": "none",
-          "flag": null
+          "text": "لِلَّهِ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "لله"
         },
         {
-          "text": "رب",
-          "tashkeel": "none",
-          "flag": null
+          "text": "رَبِّ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "رب"
         },
         {
-          "text": "العالمين",
-          "tashkeel": "none",
-          "flag": null
+          "text": "الْعَالَمِينَ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "العالمين"
         },
         {
-          "text": "الرحمن",
-          "tashkeel": "none",
-          "flag": null
+          "text": "الرَّحْمَنِ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "الرحمن"
         },
         {
-          "text": "الرحيم",
-          "tashkeel": "none",
-          "flag": null
+          "text": "الرَّحِيمِ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "الرحيم"
         },
         {
-          "text": "ملك",
-          "tashkeel": "none",
-          "flag": null
+          "text": "مَلِكِ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "ملك"
         },
         {
-          "text": "يوم",
-          "tashkeel": "none",
-          "flag": null
+          "text": "يَوْمِ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "يوم"
         },
         {
-          "text": "الدين",
-          "tashkeel": "none",
-          "flag": null
+          "text": "الدِّينِ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "الدين"
         },
         {
-          "text": "لا",
-          "tashkeel": "none",
-          "flag": null
+          "text": "لَا",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "لا"
         },
         {
-          "text": "إله",
-          "tashkeel": "none",
-          "flag": null
+          "text": "إِلَهَ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "إله"
         },
         {
-          "text": "إلا",
-          "tashkeel": "none",
-          "flag": null
+          "text": "إِلَّا",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "إلا"
         },
         {
-          "text": "أنت",
-          "tashkeel": "none",
-          "flag": null
+          "text": "أَنْتَ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "أنت"
         },
         {
-          "text": "تفعل",
-          "tashkeel": "none",
-          "flag": null
+          "text": "تَفْعَلُ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "تفعل"
         },
         {
-          "text": "ما",
-          "tashkeel": "none",
-          "flag": null
+          "text": "مَا",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "ما"
         },
         {
-          "text": "تريد",
-          "tashkeel": "none",
-          "flag": null
+          "text": "تُرِيدُ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "تريد"
         },
         {
-          "text": "أنت",
-          "tashkeel": "none",
-          "flag": null
+          "text": "أَنْتَ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "أنت"
         },
         {
-          "text": "الله",
-          "tashkeel": "none",
-          "flag": null
+          "text": "اللَّهُ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "الله"
         },
         {
-          "text": "لا",
-          "tashkeel": "none",
-          "flag": null
+          "text": "لَا",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "لا"
         },
         {
-          "text": "إله",
-          "tashkeel": "none",
-          "flag": null
+          "text": "إِلَهَ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "إله"
         },
         {
-          "text": "إلا",
-          "tashkeel": "none",
-          "flag": null
+          "text": "إِلَّا",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "إلا"
         },
         {
-          "text": "أنت",
-          "tashkeel": "none",
-          "flag": null
+          "text": "أَنْتَ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "أنت"
         },
         {
-          "text": "أنت",
-          "tashkeel": "none",
-          "flag": null
+          "text": "أَنْتَ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "أنت"
         },
         {
-          "text": "الغني",
-          "tashkeel": "none",
-          "flag": null
+          "text": "الْغَنِيُّ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "الغني"
         },
         {
-          "text": "ونحن",
-          "tashkeel": "none",
-          "flag": null
+          "text": "وَنَحْنُ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "ونحن"
         },
         {
-          "text": "الفقراء",
-          "tashkeel": "none",
-          "flag": null
+          "text": "الْفُقَرَاءُ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "الفقراء"
         },
         {
-          "text": "أنزل",
-          "tashkeel": "none",
-          "flag": null
+          "text": "أَنْزِلْ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "أنزل"
         },
         {
-          "text": "علينا",
-          "tashkeel": "none",
-          "flag": null
+          "text": "عَلَيْنَا",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "علينا"
         },
         {
-          "text": "الغيث",
-          "tashkeel": "none",
-          "flag": null
+          "text": "الْغَيْثَ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "الغيث"
         },
         {
-          "text": "واجعل",
-          "tashkeel": "none",
-          "flag": null
+          "text": "وَاجْعَلْ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "واجعل"
         },
         {
-          "text": "ما",
-          "tashkeel": "none",
-          "flag": null
+          "text": "مَا",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "ما"
         },
         {
-          "text": "أنزلت",
-          "tashkeel": "none",
-          "flag": null
+          "text": "أَنْزَلْتَ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "أنزلت"
         },
         {
-          "text": "لنا",
-          "tashkeel": "none",
-          "flag": null
+          "text": "لَنَا",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "لنا"
         },
         {
-          "text": "قوة",
-          "tashkeel": "none",
-          "flag": null
+          "text": "قُوَّةً",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "قوة"
         },
         {
-          "text": "وبلاغا",
-          "tashkeel": "none",
-          "flag": null
+          "text": "وَبَلَاغًا",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "وبلاغا"
         },
         {
-          "text": "إلى",
-          "tashkeel": "none",
-          "flag": null
+          "text": "إِلَى",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "إلى"
         },
         {
-          "text": "خير",
-          "tashkeel": "none",
-          "flag": null
+          "text": "خَيْرٍ",
+          "tashkeel": "reading",
+          "flag": null,
+          "read": "fixed",
+          "vocalized": "خير"
         },
         {
           "text": "»",

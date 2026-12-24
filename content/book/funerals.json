@@ -9,12 +9,7 @@
     "Review: all 12 OCR flag sheets checked; the only transcription mistake was «وأخاه» (entry 481), fixed to «واأخاه». The other flags are OCR misreads (dropped teeth or dots, «ج٧» read «جلا», «النهي» read «النبي»).",
     "Review: the check-scan words «أيض» (467) and «الأيض» (523) are printed so (zoomed at 1600 dpi) and corrected by hand. The unknown words of entries 522 and 531 («التكبيرات», «بموتانا», «فسويتم», «أرشدنا», «وبالقرآن», «ونكير», «فينسبه») are printed so. In 531, «فإن منكر ونكير» is printed in the nominative, as is «أن فيه منكر ونكير» in its footnote; kept, since the source isn't in the databases."
   ],
-  "skipped": [
-    {
-      "pages": "318–319",
-      "what": "Entry 516, footnote (****) after its first paragraph: al-Albani's commentary on the fiqh of visiting non-Muslims' graves, quoted at length, and the Sheikh's own remarks («قلت : …») on present-day practices. General commentary, not about the hadith's text or grading."
-    }
-  ],
+  "skipped": [],
   "author_text": [
     {
       "after_entry": 469,
@@ -1941,7 +1936,7 @@
       "footnotes": [
         "(**) [على «فبشره»] وقال تعالى : ﴿ وبشر الذين كفروا بعذاب أليم ﴾ براءة ٣ .",
         "(***) [على «لغيره» في الحكم] وقال في الزوائد رجاله رجال الصحيح ١ / ١١٨ .",
-        "(****) [على «أبيه» في التخريج] أخرج هذا الحديث الشيخ ناصر الدين الألباني في سلسلة الأحاديث الصحيحة رقم ١٨ من طريق عامر بن سعد عن أبيه ورجح هذه الطريق في نهاية كلامه على الحديث وقال : إسناده صحيح رجاله كلهم ثقات معروفون ثم ذكر حفظه الله كلاما قيما في تعقيبه على فقه الحديث نذكره إن شاء الله لعل الله ينفع به ، قال رحمه الله :"
+        "(****) [على «أبيه» في التخريج] أخرج هذا الحديث الشيخ ناصر الدين الألباني في سلسلة الأحاديث الصحيحة رقم ١٨ من طريق عامر بن سعد عن أبيه ورجح هذه الطريق في نهاية كلامه على الحديث وقال : إسناده صحيح رجاله كلهم ثقات معروفون ثم ذكر حفظه الله كلاما قيما في تعقيبه على فقه الحديث نذكره إن شاء الله لعل الله ينفع به ، قال رحمه الله : وفي هذا الحديث فائدة هامة أغفلتها عامة كتب الفقه ألا وهي مشروعية تبشير الكافر بالنار إذا مر بقبره ولا يخفى ما في هذا التشريع من إيقاظ المؤمن وتذكيره بخطورة جرم هذا الكافر حيث ارتكب ذنبا عظيما تهون ذنوب الدنيا كلها تجاهه ولو اجتمعت وهو الكفر بالله عز وجل والإشراك به الذي أبان الله تعالى عن شدة مقته إياه حين استثناه من المغفرة فقال : ﴿ **إن الله لا يغفر أن يشرك به ويغفر ما دون ذلك لمن يشاء** ﴾ ولهذا قال ﷺ : « وأكبر الكبائر أن تجعل لله ندا وقد خلقك » متفق عليه . وإن الجهل بهذه الفائدة مما أودى ببعض المسلمين إلى الوقوع في خلاف ما أراد الشارع الحكيم منها فإننا نعلم أن كثيرا من المسلمين يأتون بلاد الكفر لقضاء بعض المصالح الخاصة أو العامة فلا يكتفون بذلك حتى يقصدون زيارة من يسمونهم بعظماء الرجال من الكفار ويضعون على قبورهم الأزهار والأكاليل ويقفون أمامها خاشعين محزونين مما يشعر برضاهم عنهم وعدم مقتهم إياهم مع أن الأسوة الحسنة بالأنبياء عليهم السلام تقتضي خلاف ذلك كما في هذا الحديث الصحيح واسمع قول الله عز وجل : ﴿ **قد كانت لكم أسوة حسنة في إبراهيم والذين معه إذ قالوا لقومهم إنا برآء منكم ومما تعبدون من دون الله كفرنا بكم وبدا بيننا وبينكم العداوة والبغضاء أبدا ..** ﴾ الآية الممتحنة ، هذا موقفهم منهم وهم أحياء فكيف وهم أموات ؟؟؟ . وذكر حفظه الله بعد هذا الحديث الحديث السابق « لا تدخلوا .. » ثم قال وقد ترجم لهذا الحديث صديق حسن خان في نزل الأبرار ص٢٩٣ ب « باب البكاء والخوف عند المرور بقبور الظالمين ومصارعهم » وإظهار الافتقار إلى الله تعالى والتحذير من الغفلة عن ذلك . قلت : وهو كما قال الشيخ حفظه الله فقد عمت البلوى فيذهب كثير من رؤساء هذه الدول العربية يذهبون إلى مؤسسي الأفكار الإلحادية ومفكريها عليهم لعائن الله المتتابعة إلى يوم القيامة فيذهبون إليهم ينحنون أمام قبورهم ينحني الذي يزعم أنه مسلم أمام قبر لينين وماركس وفرويد وستالين لعنهم الله يبتغون عندهم العزة فلله العزة جميعا ، ونذكر من كان له قلب أو ألقى السمع وهو شهيد بقوله تعالى : ﴿ **يا أيها الذين آمنوا لا تتخذوا الكافرين أولياء من دون المؤمنين أتريدون أن تجعلوا لله عليكم سلطانا مبينا** ﴾ براءة ، وأيضا عوام المسلمين الذين يذهبون إلى مصر يتجهون إلى قبور الفراعنة لعنهم الله المتمثلة في أهرام وآثار وغير ذلك لكي يروا ما أسموه بعجائب الدنيا ، وأيضا الحكومة المصرية نفسها تعتز بذلك التراث الجاهلي الفرعوني الكافر وتتغنى بذلك فيقولون حضارة الخمسة آلاف سنة ويضعون في أكبر ميادين القاهرة تمثالا لفرعون « رمسيس » الكافر ويجعلون المياه تمر من تحته مصورين لذلك التراث الجاهلي الذي مثله الله سبحانه وتعالى في قوله على لسان فرعون : ﴿ **يا قوم أليس لى ملك مصر وهذه الأنهار تجرى من تحتى أفلا تبصرون** ﴾ الزخرف . ألا فلتفق الأفئدة إلى رشدها ولينيب الذين أسرفوا على أنفسهم إلى ربهم من قبل أن يأتيهم العذاب ثم لا ينصرون ."
       ],
       "corrections": [
         {
@@ -1954,13 +1949,24 @@
           "decided_by": "owner",
           "source": "transcriber",
           "reason": "Owner's review 2026-10-23 (decided by Claude at the owner's request): The grading line prints only «لغيره»: the first word is missing, with no gap where it stood (checked on the scan, p. 317). The Sheikh's own footnote on it cites «رجاله رجال الصحيح» (al-Zawa'id), and his source footnote quotes al-Albani's «إسناده صحيح» for the supporting route through Amir ibn Sa'd, so the grading is read as «صحيح لغيره». Rejected by the owner on 2026-11-18 (second look): the missing first word of the grading isn't supplied; it could be «حسن» as well as «صحيح»."
+        },
+        {
+          "id": 71,
+          "field": "footnotes.2",
+          "printed": "﴾ براءة ، وأيضا عوام",
+          "corrected": "﴾ النساء ، وأيضا عوام",
+          "confidence": 0.95,
+          "status": "approved",
+          "decided_by": "auto",
+          "source": "transcriber",
+          "reason": "Transcriber's judgment: the verse quoted, «لا تتخذوا الكافرين أولياء من دون المؤمنين أتريدون أن تجعلوا لله عليكم سلطانا مبينا», is al-Nisa 144, not in Bara'a (al-Tawba). A wrong surah name after a verse, like the one approved for al-Baqara 222 on 2026-11-15."
         }
       ],
       "transcriber_notes": [
         "The grading line prints only «لغيره» (zoomed; no word before it, probably «صحيح لغيره» with the first word dropped); kept as printed.",
         "The footnotes are numbered (**), (***), (****) on this page because (*) belongs to entry 515's takhrij.",
         "The takhrij starts on p. 317 and continues on p. 318 («=»); joined. «أوْليائه» has a sukun over the waw; «تعالى» is printed with dotless final ya.",
-        "Footnote (****): only its first paragraph (the grading) is kept; the quoted commentary on the hadith's fiqh and the Sheikh's own remarks after it (pp. 318–319) are skipped, see `skipped`."
+        "Footnote (****) runs from p. 318 to p. 319 («=»), its paragraphs joined; it quotes al-Albani's words at length, then the Sheikh's own («قلت : …»). «بـ» before «باب البكاء» is written «ب». «ولينيب» is printed so. 2026-12-23: everything after its first paragraph was transcribed at the owner's request, so that the footnotes are complete; until then that part was left out as general commentary."
       ]
     },
     {

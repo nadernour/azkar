@@ -65,6 +65,13 @@
       "reason": "Genitive after «من»."
     },
     {
+      "entry": 563,
+      "word": 55,
+      "vocalized": "لأَحَدٍ",
+      "reading": "لِأَحَدٍ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sahih al-Bukhari 6985 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
       "entry": 564,
       "word": 30,
       "vocalized": "كُنْتُ",
@@ -119,6 +126,13 @@
       "vocalized": "حَلَمَ",
       "reading": "حَلَمَ",
       "reason": "Past verb of the condition; unchanged by the book's «أحدكم»."
+    },
+    {
+      "entry": 566,
+      "word": 38,
+      "vocalized": "أحدكم",
+      "reading": "أَحَدُكُمْ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sahih al-Bukhari 3292 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
     },
     {
       "entry": 566,

@@ -4,10 +4,10 @@ Usage: python tools/quran_check.py [chapter …]   (all chapters when none is gi
 
 The Quran text is Tanzil's "simple-clean" edition, downloaded once into
 .cache/quran/ (https://tanzil.net, used unmodified). Each passage in a chapter's
-hadith text, headings and the Sheikh's own text (author_text) is compared after
-the approved corrections are applied, so a misprint that is already corrected
-is not reported again. Footnotes and source references are left out, like the
-OCR check, since the app doesn't show them in v1.
+hadith text, headings, footnotes and the Sheikh's own text (author_text) is
+compared after the approved corrections are applied, so a misprint that is
+already corrected is not reported again. (Footnotes since 2026-12-23, when the
+owner decided that the app shows them in v1.)
 
 Spelling is ignored: tashkeel, hamza forms and seats («يسئمون» / «يسأمون»),
 «ى»/«ي», «ة»/«ه», the alif written or left out inside a word («السموات» /
@@ -134,17 +134,15 @@ def load_quran() -> list[tuple[str, int, int]]:
 
 
 def passages(book: dict) -> list[dict]:
-    """Every ﴿ … ﴾ passage of the main text, with its approved corrections applied."""
+    """Every ﴿ … ﴾ passage of the text, headings and footnotes, with its approved corrections applied."""
+    items = [({"entry": e["number"]}, e) for e in book["entries"]]
+    items += [({"entry": None, "author_text": k}, b) for k, b in enumerate(book.get("author_text", []))]
     out = []
-    for e in book["entries"]:
-        for field in ("heading", "text"):
-            for m in PASSAGE.finditer(corrected(e, field) or ""):
-                out.append({"entry": e["number"], "field": field, "page": e["book_page"], "text": m.group(1).strip()})
-    for k, b in enumerate(book.get("author_text", [])):
-        for field in ("heading", "text"):
-            for m in PASSAGE.finditer(corrected(b, field) or ""):
-                out.append({"entry": None, "author_text": k, "field": field, "page": b["book_page"],
-                            "text": m.group(1).strip()})
+    for where, item in items:
+        fields = ["heading", "text"] + [f"footnotes.{i}" for i in range(len(item.get("footnotes") or []))]
+        for field in fields:
+            for m in PASSAGE.finditer((corrected(item, field) or "").replace("**", "")):
+                out.append({**where, "field": field, "page": item["book_page"], "text": m.group(1).strip()})
     return out
 
 
@@ -159,23 +157,27 @@ class Quran:
         for i in range(len(self.keys) - 2):
             self.index.setdefault(tuple(self.keys[i:i + 3]), []).append(i)
 
-    def place(self, mine: list[str]) -> tuple[int, int] | None:
-        """The stretch of the Quran that the passage quotes: the start most of its word triples point to."""
+    def places(self, mine: list[str]) -> list[tuple[int, int]]:
+        """The stretches of the Quran that the passage may quote: the starts most of its word triples point to.
+        Several when the Quran has the same words in more than one place (64:15 and 8:28, for example)."""
         votes: dict[int, int] = {}
         for i in range(len(mine) - 2):
             for j in self.index.get(tuple(mine[i:i + 3]), []):
                 votes[j - i] = votes.get(j - i, 0) + 1
         if not votes:  # a passage of one or two words, or nothing in common
             if len(mine) < 3:
-                starts = [j for j in range(len(self.keys) - len(mine) + 1) if self.keys[j:j + len(mine)] == mine]
-                return (starts[0], starts[0] + len(mine)) if starts else None
-            return None
-        start = max(votes, key=lambda j: (votes[j], -j))
-        # Allow for words the book skips or adds, then trim to the words that match.
-        lo, hi = max(0, start - 5), min(len(self.keys), start + len(mine) * 2 + 10)
-        sm = difflib.SequenceMatcher(None, mine, self.keys[lo:hi], autojunk=False)
-        blocks = [b for b in sm.get_matching_blocks() if b.size]
-        return (lo + blocks[0].b, lo + blocks[-1].b + blocks[-1].size) if blocks else None
+                return [(j, j + len(mine)) for j in range(len(self.keys) - len(mine) + 1)
+                        if self.keys[j:j + len(mine)] == mine]
+            return []
+        out = []
+        for start in sorted(j for j in votes if votes[j] == max(votes.values())):
+            # Allow for words the book skips or adds, then trim to the words that match.
+            lo, hi = max(0, start - 5), min(len(self.keys), start + len(mine) * 2 + 10)
+            sm = difflib.SequenceMatcher(None, mine, self.keys[lo:hi], autojunk=False)
+            blocks = [b for b in sm.get_matching_blocks() if b.size]
+            if blocks:
+                out.append((lo + blocks[0].b, lo + blocks[-1].b + blocks[-1].size))
+        return out
 
     def ref(self, i: int) -> str:
         return f"{self.words[i][1]}:{self.words[i][2]}"
@@ -184,9 +186,12 @@ class Quran:
 def compare(quran: Quran, piece: list[str]) -> dict | None:
     """Place one piece of a passage in the Quran and list its differences, or None if it isn't found."""
     mine = [skeleton(t) for t in piece]
-    span = quran.place(mine)
-    if span is None:
-        return None
+    tries = [r for span in quran.places(mine) if (r := compare_at(quran, piece, mine, span))]
+    return min(tries, key=lambda r: (len(r["findings"]), -r["matched"])) if tries else None
+
+
+def compare_at(quran: Quran, piece: list[str], mine: list[str], span: tuple[int, int]) -> dict | None:
+    """The piece's differences from one stretch of the Quran, or None if too few words match."""
     lo, hi = span
     sm = difflib.SequenceMatcher(None, mine, quran.keys[lo:hi], autojunk=False)
     if sum(b.size for b in sm.get_matching_blocks()) < MIN_MATCH * len(mine):

@@ -8,12 +8,7 @@
     "Text is transcribed exactly as printed, including the book's own tashkeel marks and letter forms. Corrections are listed separately and applied only once approved.",
     "Headings are numbered only once («١ - لا إله إلا الله تعصم الدم والمال»); the later sub-headings have no number, as printed."
   ],
-  "skipped": [
-    {
-      "pages": "390",
-      "what": "The «تعقيب» at the foot of p. 390 on clapping as a modern innovation: general commentary, not about entry 621 or its wording."
-    }
-  ],
+  "skipped": [],
   "author_text": [
     {
       "after_entry": null,
@@ -373,7 +368,8 @@
       "grading": "صحيح",
       "takhrij": "الأطراف فتح ج١ ص٢١٠ ، والترمذي في الفتن ٣٠ : ٢ .",
       "footnotes": [
-        "(*) [على «سبحان الله»] ورواه البخاري فتح ج١٠ ص٣٠٢ بلفظ لا إله إلا الله بدلا من سبحان الله ."
+        "(*) [على «سبحان الله»] ورواه البخاري فتح ج١٠ ص٣٠٢ بلفظ لا إله إلا الله بدلا من سبحان الله .",
+        "(٦٢١) **تعقيب** : من البدع المتفشية في هذا العصر التصفيق عند التعجب أو عند الأمر السار أو عند التشجيع وقد قال الله تعالى واصفا لحالة المشركين : ﴿ **وما كان صلاتهم عند البيت إلا مكاءً وتصدية** ﴾ الأنفال ، وجاء في تفسيرها أنها الصفير والتصفيق وسبق في حديث سهل بن سعد في باب « ما يقوله من رابه شيء في صلاته » أن التصفيق للنساء وقد أصبح التصفيق الآن من أكبر العادات الأوربية النصرانية فليحذر الذين يقلدون يحذروا التشبه بالمشركين والتشبه بالنساء والتشبه بالنصارى ."
       ],
       "corrections": [
         {
@@ -389,7 +385,8 @@
       ],
       "transcriber_notes": [
         "The heading is printed on two lines, «ما يقال عند التعجب» over «(سبحان الله)»; joined as in the index.",
-        "The book prints «؛» before «ربَّ»; kept."
+        "The book prints «؛» before «ربَّ»; kept.",
+        "The «تعقيب» is an unnumbered paragraph printed after the (*) footnote; «مكاءً» has its tanween printed (a thick double stroke, zoomed at 1600 dpi). 2026-12-23: transcribed at the owner's request, so that the footnotes are complete; until then it was left out as general commentary."
       ]
     },
     {

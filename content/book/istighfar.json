@@ -397,7 +397,7 @@
         "volume": 11,
         "page": 196
       },
-      "text": "حدثنا محمد بن بشار حدثنا عبد الملك بن صباح حدثنا شعبة عن أبي إسحاق عن ابن أبي موسى **عن أبيه عن النبي ﷺ أنه كان يدعو بهذا الدعاء : « رب اغفر لي خطيئتي وجهلي ، وإسرافي في أمري كله ، وما أنت أعلم به مني ، اللهم اغفر لي خطاياي وعمدي ، وجهلي وجِدِّي ، وكل ذلك عندي ، اللهم اغفر لي ما قدمت وما أخرت ، وما أسررت وما أعلنت ، أنت المقدم وأنت المؤخر ، وأنت على كل شيء قدير » .** وقال عبيد الله بن معاذ حدثنا أبي حدثنا شعبة عن أبي إسحاق عن أبي بردة بن أبي موسى عن أبيه عن النبي ﷺ بنحوه .",
+      "text": "حدثنا محمد بن بشار حدثنا عبد الملك بن صباح حدثنا شعبة عن أبي إسحاق عن ابن أبي موسى **عن أبيه عن النبي ﷺ أنه كان يدعو بهذا الدعاء : « رب اغفر لي خطيئتي وجهلي ، وإسرافي في أمري كله ، وما أنت أعلم به مني ، اللهم اغفر لي خطاياي وعمدي ، وجهلي وجدي ، وكل ذلك عندي ، اللهم اغفر لي ما قدمت وما أخرت ، وما أسررت وما أعلنت ، أنت المقدم وأنت المؤخر ، وأنت على كل شيء قدير » .** وقال عبيد الله بن معاذ حدثنا أبي حدثنا شعبة عن أبي إسحاق عن أبي بردة بن أبي موسى عن أبيه عن النبي ﷺ بنحوه .",
       "grading": "صحيح",
       "takhrij": "ورواه مسلم ج١٧ ص٤٠ .",
       "footnotes": [
@@ -407,17 +407,17 @@
         {
           "id": 6,
           "field": "text",
-          "printed": "وجِدِّي",
+          "printed": "وجدي",
           "corrected": "وهزلي",
           "confidence": 0.9,
           "status": "rejected",
           "decided_by": "owner",
-          "reason": "Substitution: the printed wording occurs nowhere (with 3 word(s) of context); the alternative is attested 1 time(s) in the collections and 1 on dorar.net; the OCR confirms the page prints it; in the hadith text the wording of the cited source (bukhari 6398) is used. Rejected by the owner on 2026-11-18 (second look): the book's «وجِدِّي» is kept."
+          "reason": "Substitution: the printed wording occurs nowhere (with 3 word(s) of context); the alternative is attested 1 time(s) in the collections and 1 on dorar.net; the OCR confirms the page prints it; in the hadith text the wording of the cited source (bukhari 6398) is used. Rejected by the owner on 2026-11-18 (second look): the book's «وجدي» is kept. Ibn Hajar's commentary on this hadith, in the edition the book cites, quotes it as the book has it («قوله ( وجهلي وجدي )») and notes that Muslim has «هزلي وجدي»."
         }
       ],
       "transcriber_notes": [
         "The further chain «وقال عبيد الله بن معاذ … بنحوه», printed in regular type without an entry number, is kept in text as printed.",
-        "2026-11-18 (owner, on the scan): «وجِدِّي» is printed with a kasra under the jim and a shadda with kasra on the dal."
+        "2026-12-23 (owner, on the scan): «وجدي» is printed without any mark. The kasra under the jim and the shadda with kasra on the dal that the owner had read on 2026-11-18 aren't on the page, and were removed from the text."
       ]
     },
     {

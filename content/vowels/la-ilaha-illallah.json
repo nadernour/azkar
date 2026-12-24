@@ -332,6 +332,13 @@
     },
     {
       "entry": 626,
+      "word": 128,
+      "vocalized": "لأَرْجُو",
+      "reading": "لَأَرْجُو",
+      "reason": "The matched hadith gives this word no vowels; they come from Sahih al-Bukhari 4741 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 626,
       "word": 163,
       "vocalized": "بِسُكَارَى",
       "reading": "بِسُكَارَى",

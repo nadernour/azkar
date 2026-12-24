@@ -9,24 +9,7 @@
     "Zoomed: «لتقيمَن» (entry 401, fatha printed), «أسلِّم» (entry 403, shadda and kasra printed), «ألج» (entry 402, printed with one alif), «هذاً» in entry 400's footnote (tanween printed).",
     "Review: all 14 OCR flags were misreads of correct transcriptions. Checked on the scan where the OCR didn't confirm the printed word behind an automatic correction: «بينة» (entry 401, one ba), «جحر باب» (entry 408, no «في»), «فاتني النسب» (entry 411, no «من»); all printed so."
   ],
-  "skipped": [
-    {
-      "pages": "250–251",
-      "what": "The footnote (*) on the heading «استئذان الأجانب من خارج البيوت للدخول»: a tafsir essay on Surat al-Nur 27–29 (Ibn Kathir, Ibn Hajar, Adwa' al-Bayan on the order of «تستأنسوا وتسلموا», and a «تنبيه»), general commentary not about a hadith's wording"
-    },
-    {
-      "pages": "254–255",
-      "what": "The footnote (*) on the verses Surat al-Nur 58–59 under «الاستئذان داخل البيوت»: the Sheikh's explanation of the three times of asking permission and why, general commentary not about a hadith's wording"
-    },
-    {
-      "pages": "259",
-      "what": "The footnote (*) on the heading «أدب الحديث»: «وقال لقمان : ﴿ ... واغضض من صوتك إن أنكر الأصوات لصوت الحمير ﴾ لقمان .», a verse cited on the heading, not about a hadith"
-    },
-    {
-      "pages": "260",
-      "what": "The footnote (*) on the heading «ما جاء في رسول الرجل إلى الرجل»: «وقال الله عز وجل : ﴿ لا تدخلوا بيوتا غير بيوتكم حتى تستأنسوا وتسلموا على أهلها ﴾ .», a verse cited on the heading, not about a hadith"
-    }
-  ],
+  "skipped": [],
   "author_text": [
     {
       "after_entry": null,
@@ -34,11 +17,37 @@
       "heading": "استئذان الأجانب من خارج البيوت للدخول",
       "kind": "verses",
       "text": "قال الله تعالى : **﴿ يا أيها الذين آمنوا لا تدخلوا بيوتا غير بيوتكم حتى تستأنسوا وتسلموا على أهلها ذلكم خير لكم لعلكم تذكرون . فإن لم تجدوا فيها أحدًا فلا تدخلوها حتى يؤذن لكم وإن قيل لكم ارجعوا فارجعوا هو أزكى لكم والله بما تعملون عليم . ليس عليكم جناح أن تدخلوا بيوتا غير مسكونة فيها متاع لكم والله يعلم ما تبدون وما تكتمون ﴾** النور ٢٧-٢٩ .",
-      "footnotes": [],
-      "corrections": [],
+      "footnotes": [
+        "(*) [على العنوان «استئذان الأجانب من خارج البيوت للدخول»] نقل الحافظ ابن كثير قول مقاتل بن حيان في قوله تعالى : ﴿ **يا أيها الذين آمنوا لا تدخلوا بيوتا ...** ﴾ الآية . : كان الرجل في الجاهلية لا يسلم عليه ، ويقول : حييت صباحا وحييت مساء ، وكان ذلك تحية القوم بينهم . وكان أحدهم ينطلق إلى صاحبه فلا يستأذن حتى يقتحم ويقول : قد دخلت ونحو ذلك ، فيشق ذلك على الرجل ولعله يكون مع أهله ، فغيّر الله ذلك كله في ستر وعفة وجعله نقيا نزها من الدنس والقذر والدرن فقال تعالى : ﴿ **يا أيها الذين آمنوا ...** ﴾ الآية . وقال ابن كثير رحمه الله : أي يستأذنوا قبل الدخول ويسلموا بعده . وقال الحافظ ابن حجر فتح ج١١ ص٨ : والمراد بالاستئناس في قوله تعالى : ﴿ **حتى تستأنسوا** ﴾ الاستئذان بتنحنح ونحوه عند الجمهور . بحث حول الواو في قوله تعالى : ﴿ **حتى تستأنسوا وتسلموا على أهلها** ﴾ : قال صاحب أضواء البيان ج٦ ص١٧٤ : وتقديم الاستئناس الذي هو الاستئذان على السلام في قوله : ﴿ **حتى تستأنسوا وتسلموا ..** ﴾ لا يدل على تقديم الاستئذان لأن العطف بالواو لا يقتض الترتيب وإنما يقتضي مطلق التشريك فيجوز عطف الأول على الأخير بالواو كقوله تعالى : ﴿ **يا مريم اقنتى لربك واسجدى واركعى مع الراكعين** ﴾ والركوع قبل السجود وقوله تعالى : ﴿ **وإذ أخذنا من النبيين ميثاقهم ومنك ومن نوح** ﴾ ونوح قبل نبينا ﷺ وهذا معروف ، ولا ينافي ما ذكرنا أن الواو ربما عطف بها مراد بها على الترتيب كقوله تعالى : ﴿ **إن الصفا والمروة** ﴾ الآية . وقد قال ﷺ : « ابدأ بما بدأ الله به » وفي رواية « ابدأوا بما بدأ الله به » بصيغة الأمر وكقول حسان رضي الله عنه : هجوت محمدا وأجبت عنه وعند الله في ذاك الجزاء على رواية الواو في هذا البيت ، وإيضاح ذلك أن الواو عند التجرد من القرائن والأدلة الخارجية لا تقتضي إلا مطلق التشريك بين المعطوف والمعطوف عليه ، ولا ينافي ذلك أنه إن قام دليل على إرادة الترتيب في العطف ، كالحديث المذكور في البدء بالصفات ، أو دلت على ذلك قرينة كالبيت المذكور ، لأن جواب الهجاء لا يكون إلا بعده أنها تدل على الترتيب لقيام الدليل أو القرينة على ذلك ، والآية التي نحن بصددها لم يقم دليل راجح ولا قرينة على إرادة الترتيب فيها بالواو . ا . ه . وذكر صاحب أضواء البيان ج٦ ص١٧١ بعد أن ذكر قصة استئذان أبي موسى بطرقها وألفاظها - سوف تأتي إن شاء الله - وهذه الروايات الصحيحة الصريحة تبين أن هذا الاستئذان المعبر عنه في الآية بالاستئناس والسلام المذكور ، لا يزاد فيه على ثلاث مرات وأن الاستئناس المذكور في الآية هو الاستئذان المكرر ثلاثا ، لأن خير ما يفسر به كتاب الله بعد كتاب الله سنة رسوله ﷺ . وبذلك تعلم أن ما قاله ابن حجر في فتح الباري من أن المراد بالاستئناس في قوله تعالى : ﴿ **حتى تستأنسوا** ﴾ : الاستئذان بتنحنح ونحوه عند الجمهور ، خلاف التحقيق وما استدل به لذلك من رواية الطبري من طريق مجاهد تفسير الآية بما ذكر إلى آخر ما ذكر من الأدلة لا يعول عليه وأن الحق هو ما جاءت به الروايات الصحيحة من الاستئذان والتسليم ثلاثا كما سترى إن شاء الله وأن الصواب في ذلك هو ما نقله ابن حجر عن الطبري من طريق قتادة قال : الاستئناس هو الاستئذان ثلاثا إلى آخره والرواية الصحيحة عن النبي ﷺ أنه قال : « الاستئذان ثلاثا » يؤيدها أن النبي ﷺ كذلك كان يفعل إلى آخر ما ذكره . **تنبيه** : يلزم المؤمن إذا ذهب أن يستأذن ولم يؤذن له ، ورده صاحب البيت مستعملا هذا اللفظ الشديد ( ارجع ) يلزمه أن يرجع ولا يجد في صدره حرجا ؛ لأن المؤمن يحكم الله في أموره كلها وفيما شجر بينه وبين الناس ، ثم لا يجد في صدره حرجا مما قضى الله ورسوله ، فالله عز وجل يقول : ﴿ **فلا وربك لا يؤمنون حتى يحكموك فيما شجر بينهم ثم لا يجدوا فى أنفسهم حرجا مما قضيت ويسلموا تسليما** ﴾ ، والله عز وجل من قضائه ﴿ **وإن قيل لكم ارجعوا فارجعوا** ﴾ . وليحذر الذين لا يحكمون الله في مثل هذه الأمور وغيرها يحذروا من أن يجعلوا أنفسهم فريسة لوساوس الشياطين والذهاب بهم ذات اليمين وذات الشمال ."
+      ],
+      "corrections": [
+        {
+          "id": 7,
+          "field": "footnotes.0",
+          "printed": "لا يقتض الترتيب",
+          "corrected": "لا يقتضي الترتيب",
+          "confidence": 0.95,
+          "status": "approved",
+          "decided_by": "auto",
+          "source": "transcriber",
+          "reason": "Transcriber's judgment: «لا» negates and doesn't make the verb jussive, and the same sentence goes on «وإنما يقتضي»; the final ya is missing (zoomed)."
+        },
+        {
+          "id": 8,
+          "field": "footnotes.0",
+          "printed": "في البدء بالصفات",
+          "corrected": "في البدء بالصفا",
+          "confidence": 0.95,
+          "status": "approved",
+          "decided_by": "auto",
+          "source": "transcriber",
+          "reason": "Transcriber's judgment: the hadith meant is the one the footnote has just quoted, «ابدأ بما بدأ الله به», on beginning with al-Safa; a ta is added (zoomed)."
+        }
+      ],
       "transcriber_notes": [
-        "Printed under the chapter title «باب الاستئذان» and the sub-heading; the verses are bold, the introduction regular. The heading's footnote (*) is skipped, see `skipped`.",
-        "Review of 2026-11-15: the verses are printed in bold (checked on the scan); bold markers added."
+        "Printed under the chapter title «باب الاستئذان» and the sub-heading; the verses are bold, the introduction regular. The heading carries the footnote's marker («*» without brackets); the footnote runs over pp. 250–251 («=»), its paragraphs and the verse of poetry joined.",
+        "Review of 2026-11-15: the verses are printed in bold (checked on the scan); bold markers added.",
+        "2026-12-23: transcribed at the owner's request, so that the footnotes are complete; until then it was left out as general commentary."
       ]
     },
     {
@@ -47,11 +56,14 @@
       "heading": "الاستئذان داخل البيوت",
       "kind": "verses",
       "text": "قال الله عز وجل : **﴿ يا أيها الذين آمنوا ليستأذنكم الذين ملكت أيمانكم والذين لم يبلغوا الحلم منكم ثلاث مرات من قبل صلاة الفجر وحين تضعون ثيابكم من الظهيرة ومن بعد صلاة العشاء ثلاث عورات لكم ليس عليكم ولا عليهم جناح بعدهن طوافون عليكم بعضكم على بعض كذلك يبين الله لكم الآيات والله عليم حكيم . وإذا بلغ الأطفال منكم الحلم فليستأذنوا كما استأذن الذين من قبلهم كذلك يبين الله لكم آياته والله عليم حكيم ﴾** النور ٥٨ ، ٥٩ .",
-      "footnotes": [],
+      "footnotes": [
+        "(*) [على «النور ٥٨ ، ٥٩»] هذه الآيات ترك كثير من الناس العمل بها وهي توضح الاستئذان داخل البيوت ، فأمر الله المؤمنين أن يستأذنهم الأطفال الذين لم يبلغوا الحلم وما ملكت أيمانهم في ثلاث أوقات : ١ - من قبل صلاة الفجر . ٢ - عند وضع الثياب من الظهيرة . ٣ - من بعد صلاة العشاء . وذلك حفاظا على المؤمنين أنفسهم ؛ فقد يكون الرجل وأهله على هيئة لا يحب أن يراهم عليها أحد ، ويفاجأ بمن يدخل عليه بغير إذنه فيتأذى من ذلك ، والله حيي ستير يحب الستر . وأيضا حفاظا على الأولاد فقد ترتسم صورة في ذهن الطفل تفسد عليه حياته وتفكيره ، ثم بعد هذه الأوقات لا جناح عليهم أن يدخلوا بغير إذن لأن الإذن إذا طال يشق عليهم وهم كما قال الله تعالى : ﴿ **طوافون عليكم** ﴾ ... والله أعلم . وإذا بلغ الأطفال الحلم فليستأذنوا في كل وقت ، أما القول : بأن البيوت كان لها ستور ، فأصبح لها أبواب ، فنلفت النظر إلى أن استبدال الستور بالأبواب لا ينسخ الآية ."
+      ],
       "corrections": [],
       "transcriber_notes": [
-        "The verses are bold, the introduction regular. Their footnote (*) is skipped, see `skipped`.",
-        "Review of 2026-11-15: the verses are printed in bold (checked on the scan); bold markers added."
+        "The verses are bold, the introduction regular. Their footnote («*» without brackets) runs over pp. 254–255 («=»).",
+        "Review of 2026-11-15: the verses are printed in bold (checked on the scan); bold markers added.",
+        "2026-12-23: transcribed at the owner's request, so that the footnotes are complete; until then it was left out as general commentary."
       ]
     },
     {
@@ -382,10 +394,12 @@
       "text": "حدثنا عبد الرزاق بن همام ثنا معمر عن همام **عن أبي هريرة قال : قال رسول الله ﷺ : « إذا قلت للناس : أنصتوا وهم يتكلمون ، فقد ألغيت على نفسك » .**",
       "grading": "صحيح",
       "takhrij": null,
-      "footnotes": [],
+      "footnotes": [
+        "(*) [على العنوان «أدب الحديث»] وقال لقمان : ﴿ **... واغضض من صوتك إن أنكر الأصوات لصوت الحمير** ﴾ لقمان ."
+      ],
       "corrections": [],
       "transcriber_notes": [
-        "No source-reference footnote numbered (٤١٢) is printed; the page's footnote (*) belongs to the heading and is logged in `skipped`."
+        "No source-reference footnote numbered (٤١٢) is printed; the page's footnote (*) belongs to the heading. 2026-12-23: transcribed at the owner's request, so that the footnotes are complete; until then it was left out as general commentary."
       ]
     },
     {
@@ -445,10 +459,12 @@
       "text": "حدثنا موسى بن إسماعيل حدثنا حماد عن حبيب وهشام عن محمد **عن أبي هريرة أن النبي ﷺ قال : « رسول الرجل إلى الرجل إذنه » .**",
       "grading": "صحيح",
       "takhrij": null,
-      "footnotes": [],
+      "footnotes": [
+        "(*) [على العنوان «ما جاء في رسول الرجل إلى الرجل»] وقال الله عز وجل : ﴿ **لا تدخلوا بيوتا غير بيوتكم حتى تستأنسوا وتسلموا على أهلها** ﴾ ."
+      ],
       "corrections": [],
       "transcriber_notes": [
-        "No source-reference footnote numbered (٤١٥) is printed on pp. 260–261; the page's footnote (*) belongs to the heading and is logged in `skipped`."
+        "No source-reference footnote numbered (٤١٥) is printed on pp. 260–261; the page's footnote (*) belongs to the heading. 2026-12-23: transcribed at the owner's request, so that the footnotes are complete; until then it was left out as general commentary."
       ]
     },
     {

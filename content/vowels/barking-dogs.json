@@ -10,10 +10,24 @@
     },
     {
       "entry": 25,
+      "word": 34,
+      "vocalized": "الكلب",
+      "reading": "الْكَلْبِ",
+      "reason": "The matched hadith gives this word no vowels; they come from a text quoted on dorar.net (الراوي: جابر بن عبدالله المحدث: صدر الدين المناوي المصدر: كشف المناهج والتناقيح الصفحة أو الرقم: 2/331 خلاصة حكم المحدث: في إسناده محمد ابن إسحاق), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 25,
       "word": 35,
       "vocalized": "وَنَهِيقَ",
       "reading": "وَنَهِيقَ",
       "reason": "Joined to the object, accusative."
+    },
+    {
+      "entry": 25,
+      "word": 36,
+      "vocalized": "الحمار",
+      "reading": "الْحِمَارِ",
+      "reason": "The matched hadith gives this word no vowels; they come from a text quoted on dorar.net (الراوي: جابر بن عبدالله المحدث: الألباني المصدر: صحيح أبي داود الصفحة أو الرقم: 5103 خلاصة حكم المحدث: صحيح), which has the same wording. Approved by the owner, 2026-12-24."
     },
     {
       "entry": 25,

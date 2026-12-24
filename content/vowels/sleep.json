@@ -38,6 +38,20 @@
     },
     {
       "entry": 548,
+      "word": 43,
+      "vocalized": "و",
+      "reading": "وَ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Abi Dawud 5056 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 548,
+      "word": 45,
+      "vocalized": "قل",
+      "reading": "قُلْ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Abi Dawud 5056 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 548,
       "word": 46,
       "vocalized": "أَعُوذُ",
       "reading": "أَعُوذُ",
@@ -49,6 +63,20 @@
       "vocalized": "الْفَلَقِ",
       "reading": "الْفَلَقِ",
       "reason": "The verse's own vowels."
+    },
+    {
+      "entry": 548,
+      "word": 50,
+      "vocalized": "و",
+      "reading": "وَ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Abi Dawud 5056 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 548,
+      "word": 52,
+      "vocalized": "قل",
+      "reading": "قُلْ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Abi Dawud 5056 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
     },
     {
       "entry": 548,
@@ -206,6 +234,13 @@
     },
     {
       "entry": 551,
+      "word": 48,
+      "vocalized": "ربي",
+      "reading": "رَبِّي",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Abi Dawud 5050 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 551,
       "word": 49,
       "vocalized": "وَضَعْتُ",
       "reading": "وَضَعْتُ",
@@ -352,6 +387,13 @@
       "reason": "Unchanged by the book's «مؤوي»."
     },
     {
+      "entry": 554,
+      "word": 43,
+      "vocalized": "مؤوي",
+      "reading": "مُؤْوِيَ",
+      "reason": "The matched hadith gives this word no vowels; they come from Hisn al-Muslim (108 (28: أذكار النوم)), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
       "entry": 555,
       "word": 28,
       "vocalized": "بْنِ",
@@ -378,6 +420,13 @@
       "vocalized": "اللَّهُمَّ",
       "reading": "اللَّهُمَّ",
       "reason": "Unchanged by the book's «إني»."
+    },
+    {
+      "entry": 556,
+      "word": 38,
+      "vocalized": "إني",
+      "reading": "إِنِّي",
+      "reason": "The matched hadith gives this word no vowels; they come from Jami al-Tirmidhi 3394 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
     },
     {
       "entry": 556,
@@ -434,6 +483,13 @@
       "vocalized": "أَنْزَلْتَ",
       "reading": "أَنْزَلْتَ",
       "reason": "Unchanged by the book's «ونبيك»."
+    },
+    {
+      "entry": 557,
+      "word": 77,
+      "vocalized": "ونبيك",
+      "reading": "وَنَبِيِّكَ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sahih al-Bukhari 6315 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
     },
     {
       "entry": 557,

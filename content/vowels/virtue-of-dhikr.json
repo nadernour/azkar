@@ -65,6 +65,13 @@
       "reason": "The ending doesn't depend on the difference nearby (book «شبرا», database «بِشِبْرٍ»)."
     },
     {
+      "entry": 8,
+      "word": 31,
+      "vocalized": "يَتَبَّعُونَ",
+      "reading": "يَتَّبِعُونَ",
+      "reason": "The database's «يَتَبَّعُونَ» isn't a verb form (the ta of «يتتبّعون» can't drop after the ya); Ahmad has the same hadith by the same Suhayl with «يَتَّبِعُونَ مَجَالِسَ الذِّكْرِ» (Open-Hadith-Data), and al-Nawawi reads the word with the ayn. (2026-12-23)"
+    },
+    {
       "entry": 9,
       "word": 46,
       "vocalized": "إِلَيَّ",
@@ -124,8 +131,8 @@
       "entry": 12,
       "word": 50,
       "vocalized": "وَثَلاَثِمَائَةِ",
-      "reading": "وَثَلاَثِمَائَةِ",
-      "reason": "Genitive, joined to «ستين» after «على»."
+      "reading": "وَثَلاَثِمِائَةِ",
+      "reason": "The database's fatha on the mim is a slip: «مِائَة» everywhere else in the collections. Genitive, joined to «ستين» after «على». (2026-12-23; kept as it was on 2026-12-10, when only the ending was looked at.)"
     },
     {
       "entry": 12,

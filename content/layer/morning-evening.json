@@ -227,7 +227,8 @@
           "count": 1,
           "sections": [
             "morning",
-            "evening"
+            "evening",
+            "bedtime"
           ]
         }
       ]

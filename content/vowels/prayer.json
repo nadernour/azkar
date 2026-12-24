@@ -101,6 +101,13 @@
     },
     {
       "entry": 65,
+      "word": 43,
+      "vocalized": "السموات",
+      "reading": "السَّمَوَاتِ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Ibn Majah 3121 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 65,
       "word": 44,
       "vocalized": "وَالْأَرْضَ",
       "reading": "وَالْأَرْضَ",
@@ -126,6 +133,20 @@
       "vocalized": "مِلْءَ",
       "reading": "مِلْءَ",
       "reason": "The ending doesn't depend on the difference nearby (book «السموات والأرض», database «السَّمَاوَاتِ وَمِلْءَ الْأَرْضِ»)."
+    },
+    {
+      "entry": 65,
+      "word": 158,
+      "vocalized": "السموات",
+      "reading": "السَّمَوَاتِ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Abi Dawud 760 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 65,
+      "word": 159,
+      "vocalized": "والأرض",
+      "reading": "وَالْأَرْضِ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Abi Dawud 760 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
     },
     {
       "entry": 65,
@@ -458,6 +479,13 @@
     },
     {
       "entry": 85,
+      "word": 41,
+      "vocalized": "والأرض",
+      "reading": "وَالْأَرْضِ",
+      "reason": "The matched hadith gives this word no vowels; they come from Musnad Ahmad (Open-Hadith-Data, 691), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 85,
       "word": 42,
       "vocalized": "وَمَا",
       "reading": "وَمَا",
@@ -549,6 +577,13 @@
     },
     {
       "entry": 92,
+      "word": 41,
+      "vocalized": "السموات",
+      "reading": "السَّمَوَاتِ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Abi Dawud 846 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 92,
       "word": 42,
       "vocalized": "وَمِلْءَ",
       "reading": "وَمِلْءَ",
@@ -623,6 +658,13 @@
       "vocalized": "أَشْهَدُ",
       "reading": "أَشْهَدُ",
       "reason": "The ending doesn't depend on the difference nearby (book «ألا», database «أَنْ لاَ»)."
+    },
+    {
+      "entry": 98,
+      "word": 66,
+      "vocalized": "ألا",
+      "reading": "أَلَّا",
+      "reason": "The matched hadith gives this word no vowels; they come from a text quoted on dorar.net (الراوي: علي بن أبي طالب المحدث: شعيب الأرناؤوط المصدر: تخريج المسند لشعيب الصفحة أو الرقم: 965 خلاصة حكم المحدث: إسناده ضعيف), which has the same wording. Approved by the owner, 2026-12-24."
     },
     {
       "entry": 98,
@@ -742,6 +784,13 @@
       "vocalized": "كَثِيرًا",
       "reading": "كَثِيرًا",
       "reason": "The ending doesn't depend on the difference nearby (book «ولا», database «��َلاَ»)."
+    },
+    {
+      "entry": 103,
+      "word": 49,
+      "vocalized": "ولا",
+      "reading": "وَلَا",
+      "reason": "The matched hadith gives this word no vowels; they come from Sahih al-Bukhari 6326 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
     },
     {
       "entry": 103,

@@ -324,6 +324,97 @@
       "reason": "dorar.net's one different spelling is a typo."
     },
     {
+      "entry": 52,
+      "word": 80,
+      "vocalized": "أشهد",
+      "reading": "أَشْهَدُ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Ibn Majah 721 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 52,
+      "word": 81,
+      "vocalized": "أن",
+      "reading": "أَنْ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Ibn Majah 721 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 52,
+      "word": 82,
+      "vocalized": "لا",
+      "reading": "لَا",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Ibn Majah 721 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 52,
+      "word": 83,
+      "vocalized": "إله",
+      "reading": "إِلَهَ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Ibn Majah 721 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 52,
+      "word": 84,
+      "vocalized": "إلا",
+      "reading": "إِلَّا",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Ibn Majah 721 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 52,
+      "word": 85,
+      "vocalized": "الله",
+      "reading": "اللَّهُ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Ibn Majah 721 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 52,
+      "word": 86,
+      "vocalized": "رضيت",
+      "reading": "رَضِيتُ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Ibn Majah 721 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 52,
+      "word": 87,
+      "vocalized": "بالله",
+      "reading": "بِاللَّهِ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Ibn Majah 721 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 52,
+      "word": 88,
+      "vocalized": "ربا",
+      "reading": "رَبًّا",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Ibn Majah 721 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 52,
+      "word": 89,
+      "vocalized": "وبالإسلام",
+      "reading": "وَبِالْإِسْلَامِ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Ibn Majah 721 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 52,
+      "word": 90,
+      "vocalized": "دينا",
+      "reading": "دِينًا",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Ibn Majah 721 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 52,
+      "word": 91,
+      "vocalized": "وبمحمد",
+      "reading": "وَبِمُحَمَّدٍ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Ibn Majah 721 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 52,
+      "word": 92,
+      "vocalized": "نبيا",
+      "reading": "نَبِيًّا",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Ibn Majah 721 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
       "entry": 54,
       "word": 53,
       "vocalized": "الْبَارِدَةِ",
@@ -336,6 +427,20 @@
       "vocalized": "الْمَطِيرَةِ",
       "reading": "الْمَطِيرَةِ",
       "reason": "Joined to «الباردةِ», genitive."
+    },
+    {
+      "entry": 55,
+      "word": 56,
+      "vocalized": "لآيَاتٍ",
+      "reading": "لَآيَاتٍ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Abi Dawud 58 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 55,
+      "word": 57,
+      "vocalized": "لأُولِى",
+      "reading": "لِأُولِى",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Abi Dawud 58 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
     },
     {
       "entry": 55,

@@ -17,8 +17,13 @@ Next to it, "text" holds the words the spans cover, without tashkeel, spans
 joined by « | ». `fill` writes it; `check` and the build stop when it no longer
 matches, so a later change to the book's text can't move a span unnoticed.
 The words an instruction card suggests saying ("wording") are spans too, given
-as [entry, first, last], so they can come from any accepted entry. The notes
-are the only text written by hand: `check` looks up every «quotation» in them.
+as [entry, first, last], so they can come from any accepted entry. Where the
+owner took a scholar's words instead, the wording has "quote" (the words with
+their tashkeel) and "source", and `check` wants those words in that source's
+quotation in content/card-sources.tsv. Quotes and notes are the only text written
+by hand: `check` looks up every «quotation» in the notes.
+content/card-sources.tsv says which trusted source gives each card's occasion
+and each wording: `check` wants a row for every one of them.
 """
 
 import csv
@@ -35,10 +40,13 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 BOOK = ROOT / "content" / "book"
 VOCALIZED = ROOT / "content" / "vocalized"
 LAYER = ROOT / "content" / "layer"
+SOURCES = ROOT / "content" / "card-sources.tsv"
 
 CATEGORIES = json.loads((ROOT / "content" / "sections.json").read_text(encoding="utf-8"))
 SECTIONS = [s["key"] for c in CATEGORIES for s in c["sections"]]
 PART_KINDS = ["chain", "hadith", "remark"]
+SOURCE_VALUES = {"about": {"occasion", "wording"}, "agrees": {"yes", "partly", "no"},
+                 "source": {"book", "hadith", "adawi", "huwayni", "hisn", "ibn-baz", "ibn-uthaymeen", "islamqa"}}
 ENTRY_KEYS = {"entry", "title", "parts", "say", "supports", "note"}
 SAY_KEYS = {"words", "text", "count", "sections", "instruction", "wording", "quran", "same_as", "virtue", "note"}
 
@@ -58,7 +66,10 @@ def cut_first(text: str, letters: str) -> str:
 
 def wording_text(w: dict, join) -> str:
     """The words a wording's spans [entry, first, last] cover; `join` is
-    span_text, or the build's span_display for the vocalized text."""
+    span_text, or the build's span_display for the vocalized text. A quoted
+    wording has its words in "quote"."""
+    if "quote" in w:
+        return plain_word(w["quote"]) if join is span_text else w["quote"]
     return cut_first(" ".join(join(words_of(n), [[a, b]]) for n, a, b in w["words"]), w.get("cut", ""))
 
 
@@ -166,14 +177,24 @@ def valid_spans(spans, n: int) -> bool:
     return True
 
 
-def check_wording(say: dict, statuses: dict[int, str]) -> list[str]:
-    """The suggested words of an instruction card: spans of accepted entries."""
+def check_wording(say: dict, statuses: dict[int, str], rows: list[dict]) -> list[str]:
+    """The suggested words of an instruction card: spans of accepted entries, or
+    words quoted from a source; `rows` are the card's rows in card-sources.tsv."""
     errors = []
     if say.get("wording") and not (say.get("instruction") and "same_as" not in say):
         errors.append("only an instruction with a card of its own has a wording")
     for w in say.get("wording") or []:
-        if set(w) - {"words", "text", "count", "cut"}:
+        if set(w) - ({"quote", "source", "text", "count"} if "quote" in w else {"words", "text", "count", "cut"}):
             errors.append(f"unknown wording keys {sorted(w)}")
+        if "count" in w and (not isinstance(w["count"], int) or w["count"] < 1):
+            errors.append(f"wording count {w['count']!r}")
+        if "quote" in w:
+            quotes = [search_copy(r["quote"]) for r in rows if r["about"] == "wording" and r["source"] == w.get("source")]
+            if not any(f" {search_copy(w['quote'])} " in f" {q} " for q in quotes):
+                errors.append(f"wording «{w['quote']}» isn't in a quotation from {w.get('source')} ({SOURCES.name})")
+            if w.get("text") != wording_text(w, span_text):
+                errors.append(f"the wording's text doesn't match its quote «{w['quote']}» (run fill)")
+            continue
         bad = [x for x in w["words"] if len(x) != 3 or statuses.get(x[0]) != "accepted"
                or not valid_spans([x[1:]], len(words_of(x[0])))]
         if bad:
@@ -182,8 +203,6 @@ def check_wording(say: dict, statuses: dict[int, str]) -> list[str]:
             errors.append(f"the wording's text doesn't match words {w['words']} (run fill, then read it again)")
         elif w.get("cut") and not span_text(words_of(w["words"][0][0]), [w["words"][0][1:]]).startswith(w["cut"]):
             errors.append(f"wording {w['text']!r}: nothing to cut")
-        if "count" in w and (not isinstance(w["count"], int) or w["count"] < 1):
-            errors.append(f"wording count {w['count']!r}")
     return errors
 
 
@@ -259,7 +278,7 @@ def check_chapter(slug: str, statuses: dict[int, str]) -> list[str]:
                 errors.append(f"{w}: no section")
             if s.get("instruction") not in (None, True):
                 errors.append(f"{w}: instruction {s['instruction']!r}")
-            errors += [f"{w}: {x}" for x in check_wording(s, statuses)]
+            errors += [f"{w}: {x}" for x in check_wording(s, statuses, card_sources().get((n, i), []))]
             if s.get("note"):
                 errors += [f"{w}: {x}" for x in check_note(s["note"], n, [s["same_as"]] if "same_as" in s else [])]
             for q in s.get("quran") or []:
@@ -306,9 +325,44 @@ def check_cards(slugs: list[str]) -> list[str]:
     return errors
 
 
+@functools.lru_cache(maxsize=None)
+@functools.lru_cache(maxsize=None)
+def card_sources() -> dict[tuple[int, int], list[dict]]:
+    """The rows of content/card-sources.tsv by card: (entry, place of the item in `say`, from 0)."""
+    out = {}
+    with SOURCES.open(encoding="utf-8", newline="") as f:
+        for r in csv.DictReader(f, delimiter="\t"):
+            out.setdefault((int(r["entry"]), int(r["item"])), []).append(r)
+    return out
+
+
+def check_sources(slugs: list[str]) -> list[str]:
+    """Every card has a source for its occasion, and one for its wording if it has one."""
+    errors, left = [], dict(card_sources())
+    for path in sorted(LAYER.glob("*.json")):
+        for item in json.loads(path.read_text(encoding="utf-8"))["entries"]:
+            for i, s in enumerate(item.get("say") or []):
+                if "same_as" in s:
+                    continue
+                rows = left.pop((item["entry"], i), [])
+                where = f"{path.stem} entry {item['entry']} say[{i}]"
+                wanted = {"occasion", "wording"} if s.get("wording") else {"occasion"}
+                found = {r["about"] for r in rows}
+                if path.stem not in slugs:
+                    continue
+                if wanted != found:
+                    errors.append(f"{where}: sources for {sorted(found)}, expected {sorted(wanted)} ({SOURCES.name})")
+                for r in rows:
+                    bad = [k for k, values in SOURCE_VALUES.items() if r[k] not in values]
+                    if bad or (r["source"] not in ("book", "hadith") and not r["url"].startswith("https://")):
+                        errors.append(f"{where}: source row {r['title']!r}: {bad or 'no link'}")
+    errors += [f"{SOURCES.name}: entry {n} say[{i}] has no card of its own" for n, i in left]
+    return errors
+
+
 def check_chapters(slugs: list[str]) -> list[str]:
     st = statuses()
-    return [e for slug in slugs for e in check_chapter(slug, st)] + check_cards(slugs)
+    return [e for slug in slugs for e in check_chapter(slug, st)] + check_cards(slugs) + check_sources(slugs)
 
 
 def check(slugs: list[str]) -> bool:

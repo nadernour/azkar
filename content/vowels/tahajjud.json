@@ -24,6 +24,48 @@
     },
     {
       "entry": 23,
+      "word": 58,
+      "vocalized": "السمٰوات",
+      "reading": "السَّمَٰوَاتِ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sahih al-Bukhari 1120 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 23,
+      "word": 59,
+      "vocalized": "والأرض",
+      "reading": "وَالْأَرْضِ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sahih al-Bukhari 1120 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 23,
+      "word": 61,
+      "vocalized": "ولك",
+      "reading": "وَلَكَ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sahih al-Bukhari 1120 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 23,
+      "word": 62,
+      "vocalized": "الحمد",
+      "reading": "الْحَمْدُ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sahih al-Bukhari 1120 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 23,
+      "word": 63,
+      "vocalized": "أنت",
+      "reading": "أَنْتَ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sahih al-Bukhari 1120 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 23,
+      "word": 64,
+      "vocalized": "ملك",
+      "reading": "مَلِكُ",
+      "reason": "The matched hadith gives this word no vowels; they come from Hisn al-Muslim (32 (16: دعاء الاستفتاح)), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 23,
       "word": 65,
       "vocalized": "السَّمَٰوَاتِ",
       "reading": "السَّمَٰوَاتِ",

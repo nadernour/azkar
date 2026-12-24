@@ -297,6 +297,13 @@
     },
     {
       "entry": 186,
+      "word": 52,
+      "vocalized": "وآل",
+      "reading": "وَآلِ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan al-Nasa'i 1293 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 186,
       "word": 53,
       "vocalized": "مُحَمَّدٍ",
       "reading": "مُحَمَّدٍ",

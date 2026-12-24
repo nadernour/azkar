@@ -185,6 +185,13 @@
     },
     {
       "entry": 197,
+      "word": 74,
+      "vocalized": "يتعوذ",
+      "reading": "يَتَعَوَّذُ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sahih al-Bukhari 1376 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 197,
       "word": 75,
       "vocalized": "مِنْ",
       "reading": "مِنْ",

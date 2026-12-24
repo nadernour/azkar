@@ -129,10 +129,31 @@
     },
     {
       "entry": 280,
+      "word": 53,
+      "vocalized": "وسقيت",
+      "reading": "وَسَقَيْتَ",
+      "reason": "The matched hadith gives this word no vowels; they come from a text quoted on dorar.net (الراوي: رجل خدم النبي صلى الله عليه وسلم المحدث: ابن القيم المصدر: صيغ الحمد الصفحة أو الرقم: 1/36 خلاصة حكم المحدث: إسناده صحيح), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 280,
       "word": 54,
       "vocalized": "وَأَغْنَيْتَ",
       "reading": "وَأَغْنَيْتَ",
       "reason": "The ending doesn't depend on the difference nearby (book «وسقيت», database «وَأَسْقَيْتَ»)."
+    },
+    {
+      "entry": 281,
+      "word": 66,
+      "vocalized": "بسم",
+      "reading": "بِسْمِ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Abi Dawud 784 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 281,
+      "word": 67,
+      "vocalized": "الله",
+      "reading": "اللَّهِ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Abi Dawud 784 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
     },
     {
       "entry": 282,
@@ -161,6 +182,34 @@
       "vocalized": "اسْمُ",
       "reading": "اسْمُ",
       "reason": "Subject of the passive «يُذكَر», nominative."
+    },
+    {
+      "entry": 284,
+      "word": 56,
+      "vocalized": "بسم",
+      "reading": "بِسْمِ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Abi Dawud 3767 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 284,
+      "word": 57,
+      "vocalized": "الله",
+      "reading": "اللَّهِ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Abi Dawud 3767 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 284,
+      "word": 58,
+      "vocalized": "أوله",
+      "reading": "أَوَّلَهُ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Abi Dawud 3767 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
+    },
+    {
+      "entry": 284,
+      "word": 59,
+      "vocalized": "وآخره",
+      "reading": "وَآخِرَهُ",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Abi Dawud 3767 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
     },
     {
       "entry": 285,
@@ -266,6 +315,13 @@
       "vocalized": "لَهُمْ",
       "reading": "لَهُمْ",
       "reason": "The ending doesn't depend on the difference nearby (book «فيما», database «فِي مَا»)."
+    },
+    {
+      "entry": 290,
+      "word": 75,
+      "vocalized": "فيما",
+      "reading": "فِيمَا",
+      "reason": "The matched hadith gives this word no vowels; they come from Sunan Abi Dawud 3729 (hadith-api), which has the same wording. Approved by the owner, 2026-12-24."
     },
     {
       "entry": 290,

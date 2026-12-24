@@ -9,12 +9,7 @@
     "Text is transcribed exactly as printed, including the book's own tashkeel marks and letter forms. Corrections are listed separately and applied only once approved.",
     "Review: the only OCR flag was an `order` flag on «سماع» in the heading, where the word occurs twice (once on each title line). The OCR read the same word, so nothing was wrong. misprints.py found 0 candidates and no check-scan or unknown words."
   ],
-  "skipped": [
-    {
-      "pages": "26",
-      "what": "The (*) footnote «تعقيب : يلاحظ أننا نسوق هذا الحديث …», anchored after «شيطانا »: general commentary addressed to unbelievers, not about the hadith or its wording."
-    }
-  ],
+  "skipped": [],
   "author_text": [],
   "entries": [
     {
@@ -31,10 +26,12 @@
       "text": "حدثنا قتيبة حدثنا الليث عن جعفر بن ربيعة عن الأعرج **عن أبي هريرة رضي الله عنه أن النبي ﷺ قال : « إذا سمعتم صياح الديكة فاسألوا الله من فضله فإنها رأت ملكا ، وإذا سمعتم نهيق الحمار فتعوذوا بالله من الشيطان فإنه رأى شيطانا » .**",
       "grading": "صحيح",
       "takhrij": "ورواه مسلم ج١٧ ص٤٦ ، وأبو داود ج٥ ص٣٣١ ، والترمذي ج٩ ص٤٢٦ تحفة وقال : حسن صحيح وابن السني في عمل اليوم والليلة رقم ٣١٢ ، وأحمد ٢ / ٣٦٤ ، ٣٠٦ .",
-      "footnotes": [],
+      "footnotes": [
+        "(*) [على «شيطانا»] تعقيب : يلاحظ أننا نسوق هذا الحديث وأمثاله للمتقين الذين يؤمنون بالغيب ويبتغون فضلا من ربهم ورضوانا ، الذين يستمعون القول فيتبعون أحسنه ، أما الملاحدة الذين لا يؤمنون بالغيب ولا يؤمنون إلا بالمحسوسات الذين ضل سعيهم في الحياة الدنيا ، أولئك الذين ختم الله على قلوبهم وسمعهم وأبصارهم فلم يعودوا يفقهون قليلا ولا كثيرا الذين عجزت عقولهم أن تفهم أن الله على كل شيء قدير وإذا قضى أمرا فإنما يقول له كن فيكون ، فما لنا إلا أن نبشرهم بنار جهنم هي حسبهم ولعنهم الله ولهم عذاب مقيم ."
+      ],
       "corrections": [],
       "transcriber_notes": [
-        "The (*) footnote marker after «شيطانا » » points to a «تعقيب» (general commentary), which is skipped and logged in `skipped`.",
+        "The (*) footnote is a «تعقيب» on the hadith, printed with a bare «*» under the source references. 2026-12-23: transcribed at the owner's request, so that the footnotes are complete; until then it was left out as general commentary.",
         "«رأى» is printed with final alif maqsura (zoomed at 597 dpi). The small mark over «بالله» is the font's ligature for the divine name, not a printed tashkeel, so it isn't kept. Citation and takhrij digits checked at 328 dpi."
       ]
     }
