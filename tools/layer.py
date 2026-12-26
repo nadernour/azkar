@@ -40,6 +40,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 BOOK = ROOT / "content" / "book"
 VOCALIZED = ROOT / "content" / "vocalized"
 LAYER = ROOT / "content" / "layer"
+QABAS = ROOT / "content" / "qabas-book.json"
 SOURCES = ROOT / "content" / "card-sources.tsv"
 
 CATEGORIES = json.loads((ROOT / "content" / "sections.json").read_text(encoding="utf-8"))
@@ -48,7 +49,7 @@ PART_KINDS = ["chain", "hadith", "remark"]
 SOURCE_VALUES = {"about": {"occasion", "wording"}, "agrees": {"yes", "partly", "no"},
                  "source": {"book", "hadith", "adawi", "huwayni", "hisn", "ibn-baz", "ibn-uthaymeen", "islamqa"}}
 ENTRY_KEYS = {"entry", "title", "parts", "say", "supports", "note"}
-SAY_KEYS = {"words", "text", "count", "sections", "instruction", "guidance", "wording", "quran", "same_as", "virtue", "note", "section_notes"}
+SAY_KEYS = {"words", "text", "count", "sections", "instruction", "guidance", "wording", "quran", "same_as", "virtue", "note", "section_notes", "no_card"}
 
 
 def plain_word(w: str) -> str:
@@ -277,7 +278,9 @@ def check_chapter(slug: str, statuses: dict[int, str]) -> list[str]:
                 errors.append(f"{w}: unknown sections {bad}")
             if s.get("sections") and statuses[n] != "accepted":
                 errors.append(f"{w}: a {statuses[n]} entry goes in no section unless the owner places it")
-            if not s.get("sections") and statuses[n] == "accepted":
+            if "no_card" in s and (s["no_card"] is not True or s.get("sections")):
+                errors.append(f"{w}: no_card is true, and in place of sections")
+            if not s.get("sections") and not s.get("no_card") and statuses[n] == "accepted":
                 errors.append(f"{w}: no section")
             if s.get("instruction") not in (None, True):
                 errors.append(f"{w}: instruction {s['instruction']!r}")
@@ -309,10 +312,12 @@ def check_chapter(slug: str, statuses: dict[int, str]) -> list[str]:
 
 
 def statuses() -> dict[int, str]:
+    """Each entry's status for the cards: by the Qabas's grading if it prints one, else the big book's."""
+    qabas = {d["entry"]: d["grading"] for d in json.loads(QABAS.read_text(encoding="utf-8"))["items"] if d["kind"] == "hadith"}
     out = {}
     for u in units():
         for n, e in book_entries(u["slug"]).items():
-            out[n] = status(corrected(e, "grading") if e.get("grading") else None)
+            out[n] = status(qabas.get(n) or corrected(e, "grading") or None)
     return out
 
 

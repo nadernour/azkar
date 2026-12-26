@@ -8,6 +8,24 @@ These rules follow the owner's answers on the decisions desk (2026-11-17 and 11-
 
 **Every word to recite comes from the book.** Titles, words to say, virtues, parts and wordings are all word spans into the book's text, and `tools/layer.py fill` writes their text from the data. The `note` fields and a wording quoted from a scholar (see «Words to say») are the only Arabic typed by hand. Don't compose a wording the book doesn't print (a morning form of an evening dhikr, a variant word put into the main wording): say it in a `note` instead.
 
+One exception, below: where the Sheikh's abridgement words a card differently, the card says the abridgement's words.
+
+## The Qabas comes first
+
+The cards follow «قبس مختار من صحيح الأذكار», the Sheikh's own abridgement (6th printing, 2012), and the big book adds to it (owner, 2026-12-26). Two files hold it:
+
+- `content/qabas-book.json`: its whole text as printed, slips included (headings, 177 hadiths with grading, source and footnotes, the Sheikh's own lines). It wasn't typed or read by OCR: the PDF's letters were decoded from their glyph numbers, vowels included, and compared with the page images (scripts in `.cache/qabas-decode/`). `entry` is the hadith's number in the big book; entry 65 comes in two parts. Honorifics whose font is missing in the PDF are written out («عز وجل», «تبارك وتعالى», «رضي الله عنه»), except one sign on pp. 5 and 8 whose words are unknown, left out. The build writes it to `content/app/qabas.json`, the app's second book.
+- `content/qabas.json`: its wording of the 18 cards it words differently, with the pages; the build stops if a wording isn't in the Qabas's text. The vowels of a card that has the same words stay ours: the Qabas's vowels have printing slips. Entry 320 keeps «ربنا آتنا», the words of the Quran (owner). `big_book_only` lists a card of a Qabas hadith whose own words the Qabas leaves out (65.4).
+- `card_grading` in `content/app/entries.json` is the grading a card shows; `grading` stays the big book's.
+- A card is `main` if its hadith, or one with `same_as` to it, is in the Qabas. Main cards come first in every section, the others after them; `content/app/sections.json` (generated) has the order. Two older rules stand before this one: guidance comes first, and 558 is said last at bedtime, so 555 stays before it.
+
+- **What the Qabas has is done as the Qabas has it, without asking** (owner, 2026-12-26): a dhikr it prints with a grading has a card even if the big book prints none (553), it goes in the section of the Qabas's chapter (161, the last of its one chapter for morning and evening; in the morning alone, since it is said once a day and protects «يومه ذلك حتى يمسي»), and of several narrations the card is the one it prints (558, with 556 and 557 as `same_as`). What the owner had ruled out before stays out (138). `card_status` follows `card_grading`; `grading` and `status` are the big book's.
+- **The Qabas never changes the big book** (owner, 2026-12-26): it is for the cards only. The text of «أذكار اليوم والليلة» shown in the app changes only by a newer edition of it or for a very clear mistake.
+
+## Morning and evening are one section
+
+As in the Qabas, morning and evening are one section in the app, with a switch at its top between the two times (owner, 2026-12-26). A dhikr whose words change with the time (145 «أصبحنا» / «أمسينا», 146) is one card, which shows the form of the time chosen; one with the same words for both shows in both; one with a single time shows only in it (148, 152 and 161 in the morning, 153 and 163 in the evening). In the layer the items still carry `morning` and `evening`; the build joins them in `content/app/sections.json` (`switch`, `times`, `evening_card`).
+
 ## How to read a chapter
 
 1. `.venv/bin/python tools/layer.py show FIRST-LAST` prints each entry's words with their numbers (⟦ opens and ⟧ closes the bold type). It cuts the chain before the bold to its last words; `--all` prints it whole.
@@ -78,9 +96,9 @@ The app's categories and their sub-categories, with their Arabic names and order
 - A dua asking forgiveness with no stated time goes in `istighfar`, and a dhikr with a stated virtue and no time in `general`. The nearest section where none fits exactly (the owner agreed to this on 2026-12-12; the categories themselves are reviewed together with the cards before they are adopted, owner, 2026-12-23): «in a night» in `evening`, the call to the eclipse prayer in `weather`, the first fruits in `joy`.
 - In the prayer: `prayer-opening`, `ruku`, `rising` (from ruku), `sujud`, `between-sujud`; what is said in both ruku and sujud is in both (split by the owner, 2026-12-26), `tashahhud` (up to the taslim), and `in-prayer` («أدعية الصلاة») for the rest, also where the hadith names no place: then the card names none either, even if the scholars do (103; owner, 2026-12-24). `night-prayer` is added where the hadith ties the dhikr to the night prayer or the witr.
 - A `same_as` item's sections must all be on the card it points to. `check` enforces this too.
-- Only entries the Sheikh grades sahih or hasan (`accepted`). Weak entries are never azkar to recite; entries with no grading stay out unless the owner places them (owner, 2026-12-09), even from Sahih Muslim: the tashahhud of Ibn Abbas (98) is read in the book only (owner, 2026-12-26). Of the forms of the tasbih after the prayer only one has a card, 33, 33, 33 and the hundredth (119); the others (117, 120, 121) are read in the book and support it (owner, 2026-12-26). `check` enforces both.
+- Only entries the Sheikh grades sahih or hasan (`accepted`). Weak entries are never azkar to recite; entries with no grading stay out unless the owner places them (owner, 2026-12-09), even from Sahih Muslim: the tashahhud of Ibn Abbas (98) is read in the book only (owner, 2026-12-26). Words to say of an accepted entry that has no card carry `"no_card": true` in place of sections (194, Umar's words to the Prophet ﷺ). Of the forms of the tasbih after the prayer only one has a card, 33, 33, 33 and the hundredth (119); the others (117, 120, 121) are read in the book and support it (owner, 2026-12-26). `check` enforces both.
 - A section with one card opens straight on the card, with no list before it (owner, 2026-12-26).
-- Guidance always comes first in its section (owner, 2026-12-26); `check` enforces it in every `order`. After it, a session lists its dhikr in the book's order, unless the section has an `order` in `content/sections.json` (`<entry>.<item>`, every card of the section): `bedtime` starts with shaking out the bed and ends with 556 («فاجعلهن آخر ما تقول»), and `tashahhud` goes as the prayer does: the tashahhud, the salawat on the Prophet ﷺ, the duas, the taslim (owner, 2026-12-26). `check` enforces that the list is complete.
+- Guidance always comes first in its section (owner, 2026-12-26); `check` enforces it in every `order`. After it, a session lists its dhikr in the book's order, unless the section has an `order` in `content/sections.json` (`<entry>.<item>`, every card of the section): `bedtime` starts with shaking out the bed and ends with 558 («فاجعلهن آخر ما تقول»), and `tashahhud` goes as the prayer does: the tashahhud, the salawat on the Prophet ﷺ, the duas, the taslim (owner, 2026-12-26). `check` enforces that the list is complete.
 
 ## Virtue
 

@@ -126,7 +126,7 @@ def entry_data(slug: str, e: dict, item: dict, words: list[dict]) -> dict:
                 parts.append([i, i, kind, 0 if kind == "after" else 1])
     text = [w.replace("**", "") for w in shown_words(words)]
     display = lambda spans: " ".join(" ".join(text[a:b + 1]) for a, b in spans)
-    grading = corrected(e, "grading") if e.get("grading") else None
+    grading = corrected(e, "grading") or None
     say = item.get("say") or []
     return {
         "n": e["number"],

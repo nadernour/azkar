@@ -415,6 +415,17 @@
           "decided_by": "auto",
           "source": "transcriber",
           "reason": "Transcriber's judgment: Ibn Wahb's shaykh here, who narrates from Abu Aqil al-Qurashi, is Sa'id ibn Abi Ayyub (so in Abu Dawud 3851); no narration names him «سعيد بن أيوب». The correction only restores the dropped «أبي» in the name."
+        },
+        {
+          "id": 15,
+          "field": "text",
+          "printed": "إذا أكل وشرب",
+          "corrected": "إذا أكل أو شرب",
+          "confidence": 0.95,
+          "status": "approved",
+          "decided_by": "owner",
+          "source": "transcriber",
+          "reason": "Abu Dawud 3851, the cited source, and the 2004 edition have «أو شرب» (the 1987 edition «وشرب»). Only the narrator's words, nothing recited. Approved by the owner on 2026-12-26."
         }
       ],
       "transcriber_notes": [

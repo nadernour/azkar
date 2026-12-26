@@ -1,0 +1,1615 @@
+[
+  {
+    "key": "morning-evening",
+    "name": "الصباح والمساء",
+    "sections": [
+      {
+        "key": "morning-evening",
+        "name": "الصباح والمساء",
+        "switch": [
+          "morning",
+          "evening"
+        ],
+        "cards": [
+          {
+            "card": "163.0",
+            "times": [
+              "evening"
+            ],
+            "main": true
+          },
+          {
+            "card": "141.0",
+            "times": [
+              "morning",
+              "evening"
+            ],
+            "main": true
+          },
+          {
+            "card": "142.0",
+            "times": [
+              "morning",
+              "evening"
+            ],
+            "main": true
+          },
+          {
+            "card": "143.0",
+            "times": [
+              "morning",
+              "evening"
+            ],
+            "main": true
+          },
+          {
+            "card": "144.0",
+            "times": [
+              "morning",
+              "evening"
+            ],
+            "main": true
+          },
+          {
+            "card": "145.0",
+            "evening_card": "145.1",
+            "times": [
+              "morning",
+              "evening"
+            ],
+            "main": true
+          },
+          {
+            "card": "146.1",
+            "evening_card": "146.0",
+            "times": [
+              "morning",
+              "evening"
+            ],
+            "main": true
+          },
+          {
+            "card": "147.0",
+            "times": [
+              "morning",
+              "evening"
+            ],
+            "main": true
+          },
+          {
+            "card": "148.0",
+            "times": [
+              "morning"
+            ],
+            "main": true
+          },
+          {
+            "card": "149.0",
+            "times": [
+              "morning",
+              "evening"
+            ],
+            "main": true
+          },
+          {
+            "card": "150.0",
+            "times": [
+              "morning",
+              "evening"
+            ],
+            "main": true
+          },
+          {
+            "card": "152.0",
+            "times": [
+              "morning"
+            ],
+            "main": true
+          },
+          {
+            "card": "153.1",
+            "times": [
+              "evening"
+            ],
+            "main": true
+          },
+          {
+            "card": "161.0",
+            "times": [
+              "morning"
+            ],
+            "main": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "prayer",
+    "name": "الصلاة",
+    "sections": [
+      {
+        "key": "wudu",
+        "name": "الوضوء",
+        "cards": [
+          {
+            "card": "32.0",
+            "main": true
+          },
+          {
+            "card": "29.0",
+            "main": false
+          },
+          {
+            "card": "578.2",
+            "main": false
+          }
+        ]
+      },
+      {
+        "key": "adhan",
+        "name": "الأذان والإقامة",
+        "cards": [
+          {
+            "card": "47.0",
+            "main": true
+          },
+          {
+            "card": "49.0",
+            "main": true
+          },
+          {
+            "card": "51.0",
+            "main": true
+          },
+          {
+            "card": "44.0",
+            "main": false
+          },
+          {
+            "card": "45.0",
+            "main": false
+          },
+          {
+            "card": "45.1",
+            "main": false
+          },
+          {
+            "card": "53.0",
+            "main": false
+          },
+          {
+            "card": "54.0",
+            "main": false
+          }
+        ]
+      },
+      {
+        "key": "mosque",
+        "name": "الذهاب إلى المسجد ودخوله",
+        "cards": [
+          {
+            "card": "55.1",
+            "main": true
+          },
+          {
+            "card": "56.0",
+            "main": true
+          },
+          {
+            "card": "57.0",
+            "main": true
+          },
+          {
+            "card": "57.1",
+            "main": true
+          },
+          {
+            "card": "661.0",
+            "main": false
+          },
+          {
+            "card": "661.1",
+            "main": false
+          }
+        ]
+      },
+      {
+        "key": "prayer-opening",
+        "name": "افتتاح الصلاة",
+        "cards": [
+          {
+            "card": "63.0",
+            "main": true
+          },
+          {
+            "card": "64.0",
+            "main": true
+          },
+          {
+            "card": "65.0",
+            "main": true
+          },
+          {
+            "card": "67.0",
+            "main": false
+          },
+          {
+            "card": "68.0",
+            "main": false
+          },
+          {
+            "card": "91.0",
+            "main": false
+          }
+        ]
+      },
+      {
+        "key": "ruku",
+        "name": "الركوع",
+        "cards": [
+          {
+            "card": "65.1",
+            "main": true
+          },
+          {
+            "card": "79.0",
+            "main": true
+          },
+          {
+            "card": "80.0",
+            "main": true
+          },
+          {
+            "card": "81.0",
+            "main": true
+          }
+        ]
+      },
+      {
+        "key": "rising",
+        "name": "الرفع من الركوع",
+        "cards": [
+          {
+            "card": "65.2",
+            "main": true
+          },
+          {
+            "card": "60.0",
+            "main": false
+          },
+          {
+            "card": "84.0",
+            "main": false
+          },
+          {
+            "card": "90.0",
+            "main": false
+          }
+        ]
+      },
+      {
+        "key": "sujud",
+        "name": "السجود",
+        "cards": [
+          {
+            "card": "93.0",
+            "main": true
+          },
+          {
+            "card": "65.3",
+            "main": true
+          },
+          {
+            "card": "79.0",
+            "main": true
+          },
+          {
+            "card": "80.0",
+            "main": true
+          },
+          {
+            "card": "81.1",
+            "main": true
+          },
+          {
+            "card": "94.0",
+            "main": true
+          },
+          {
+            "card": "95.0",
+            "main": true
+          }
+        ]
+      },
+      {
+        "key": "between-sujud",
+        "name": "بين السجدتين",
+        "cards": [
+          {
+            "card": "96.0",
+            "main": true
+          }
+        ]
+      },
+      {
+        "key": "tashahhud",
+        "name": "التشهد والتسليم",
+        "cards": [
+          {
+            "card": "97.0",
+            "main": true
+          },
+          {
+            "card": "183.0",
+            "main": true
+          },
+          {
+            "card": "99.0",
+            "main": true
+          },
+          {
+            "card": "100.0",
+            "main": true
+          },
+          {
+            "card": "101.0",
+            "main": true
+          },
+          {
+            "card": "65.4",
+            "main": false
+          },
+          {
+            "card": "369.0",
+            "main": false
+          }
+        ]
+      },
+      {
+        "key": "in-prayer",
+        "name": "أدعية الصلاة",
+        "cards": [
+          {
+            "card": "34.0",
+            "main": true
+          },
+          {
+            "card": "103.0",
+            "main": true
+          },
+          {
+            "card": "165.0",
+            "main": true
+          },
+          {
+            "card": "73.0",
+            "main": false
+          },
+          {
+            "card": "92.0",
+            "main": false
+          },
+          {
+            "card": "111.0",
+            "main": false
+          },
+          {
+            "card": "197.0",
+            "main": false
+          }
+        ]
+      },
+      {
+        "key": "after-prayer",
+        "name": "بعد الصلاة",
+        "cards": [
+          {
+            "card": "124.0",
+            "main": true
+          },
+          {
+            "card": "119.0",
+            "main": true
+          },
+          {
+            "card": "123.0",
+            "main": true
+          },
+          {
+            "card": "122.0",
+            "main": true
+          },
+          {
+            "card": "126.0",
+            "main": true
+          },
+          {
+            "card": "127.0",
+            "main": true
+          },
+          {
+            "card": "128.0",
+            "main": true
+          },
+          {
+            "card": "129.0",
+            "main": true
+          },
+          {
+            "card": "130.0",
+            "main": true
+          },
+          {
+            "card": "35.0",
+            "main": true
+          }
+        ]
+      },
+      {
+        "key": "night-prayer",
+        "name": "قيام الليل والوتر",
+        "cards": [
+          {
+            "card": "23.0",
+            "main": true
+          },
+          {
+            "card": "34.0",
+            "main": true
+          },
+          {
+            "card": "35.0",
+            "main": true
+          },
+          {
+            "card": "36.0",
+            "main": true
+          },
+          {
+            "card": "67.0",
+            "main": false
+          },
+          {
+            "card": "68.0",
+            "main": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "sleep-waking",
+    "name": "النوم",
+    "sections": [
+      {
+        "key": "bedtime",
+        "name": "عند النوم",
+        "cards": [
+          {
+            "card": "551.0",
+            "main": true
+          },
+          {
+            "card": "156.0",
+            "main": true
+          },
+          {
+            "card": "159.0",
+            "main": true
+          },
+          {
+            "card": "548.0",
+            "main": true
+          },
+          {
+            "card": "550.0",
+            "main": true
+          },
+          {
+            "card": "20.0",
+            "main": true
+          },
+          {
+            "card": "147.0",
+            "main": true
+          },
+          {
+            "card": "552.0",
+            "main": true
+          },
+          {
+            "card": "554.0",
+            "main": true
+          },
+          {
+            "card": "553.0",
+            "main": true
+          },
+          {
+            "card": "555.0",
+            "main": false
+          },
+          {
+            "card": "558.0",
+            "main": true
+          }
+        ]
+      },
+      {
+        "key": "waking",
+        "name": "عند الاستيقاظ",
+        "cards": [
+          {
+            "card": "20.1",
+            "main": true
+          },
+          {
+            "card": "21.0",
+            "main": true
+          },
+          {
+            "card": "22.0",
+            "main": true
+          }
+        ]
+      },
+      {
+        "key": "dreams",
+        "name": "الرؤيا",
+        "cards": [
+          {
+            "card": "562.0",
+            "main": true
+          },
+          {
+            "card": "563.0",
+            "main": true
+          },
+          {
+            "card": "564.0",
+            "main": true
+          },
+          {
+            "card": "565.0",
+            "main": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "daily-life",
+    "name": "البيت والطعام",
+    "sections": [
+      {
+        "key": "home",
+        "name": "البيت والاستئذان",
+        "cards": [
+          {
+            "card": "163.0",
+            "main": true
+          },
+          {
+            "card": "173.0",
+            "main": true
+          },
+          {
+            "card": "402.0",
+            "main": false
+          }
+        ]
+      },
+      {
+        "key": "toilet",
+        "name": "الخلاء",
+        "cards": [
+          {
+            "card": "27.0",
+            "main": true
+          },
+          {
+            "card": "28.0",
+            "main": true
+          }
+        ]
+      },
+      {
+        "key": "food-before",
+        "name": "قبل الطعام",
+        "cards": [
+          {
+            "card": "279.0",
+            "main": true
+          },
+          {
+            "card": "284.0",
+            "main": true
+          },
+          {
+            "card": "280.0",
+            "main": false
+          }
+        ]
+      },
+      {
+        "key": "food-after",
+        "name": "بعد الطعام",
+        "cards": [
+          {
+            "card": "288.0",
+            "main": true
+          },
+          {
+            "card": "280.1",
+            "main": false
+          },
+          {
+            "card": "286.0",
+            "main": false
+          },
+          {
+            "card": "287.0",
+            "main": false
+          }
+        ]
+      },
+      {
+        "key": "food-host",
+        "name": "الدعاء لصاحب الطعام",
+        "cards": [
+          {
+            "card": "289.0",
+            "main": true
+          },
+          {
+            "card": "290.0",
+            "main": true
+          },
+          {
+            "card": "278.0",
+            "main": false
+          }
+        ]
+      },
+      {
+        "key": "clothes",
+        "name": "الثوب الجديد",
+        "cards": [
+          {
+            "card": "638.0",
+            "main": true
+          },
+          {
+            "card": "639.0",
+            "main": true
+          }
+        ]
+      },
+      {
+        "key": "slaughter",
+        "name": "الذبح",
+        "cards": [
+          {
+            "card": "585.0",
+            "main": false
+          },
+          {
+            "card": "586.0",
+            "main": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "on-the-road",
+    "name": "السفر",
+    "sections": [
+      {
+        "key": "farewell",
+        "name": "توديع المسافر",
+        "cards": [
+          {
+            "card": "635.0",
+            "main": true
+          },
+          {
+            "card": "636.0",
+            "main": true
+          },
+          {
+            "card": "634.0",
+            "main": true
+          }
+        ]
+      },
+      {
+        "key": "travel",
+        "name": "في السفر",
+        "cards": [
+          {
+            "card": "627.0",
+            "main": true
+          },
+          {
+            "card": "628.0",
+            "main": true
+          },
+          {
+            "card": "629.0",
+            "main": true
+          },
+          {
+            "card": "153.0",
+            "main": true
+          },
+          {
+            "card": "631.0",
+            "main": true
+          },
+          {
+            "card": "630.0",
+            "main": false
+          }
+        ]
+      },
+      {
+        "key": "return",
+        "name": "الرجوع من السفر",
+        "cards": [
+          {
+            "card": "633.0",
+            "main": false
+          },
+          {
+            "card": "628.0",
+            "main": true
+          },
+          {
+            "card": "632.0",
+            "main": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "hajj-umrah",
+    "name": "الحج والعمرة",
+    "sections": [
+      {
+        "key": "ihram",
+        "name": "الإحرام والتلبية",
+        "cards": [
+          {
+            "card": "591.0",
+            "main": false
+          },
+          {
+            "card": "590.0",
+            "main": false
+          }
+        ]
+      },
+      {
+        "key": "tawaf",
+        "name": "الطواف والسعي",
+        "cards": [
+          {
+            "card": "592.0",
+            "main": false
+          },
+          {
+            "card": "598.1",
+            "main": false
+          }
+        ]
+      },
+      {
+        "key": "jamarat",
+        "name": "عرفة ورمي الجمرات",
+        "cards": [
+          {
+            "card": "595.1",
+            "main": false
+          },
+          {
+            "card": "593.0",
+            "main": false
+          },
+          {
+            "card": "594.0",
+            "main": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "hardship",
+    "name": "المرض والشدة",
+    "sections": [
+      {
+        "key": "illness",
+        "name": "المرض والرقية",
+        "cards": [
+          {
+            "card": "433.0",
+            "main": true
+          },
+          {
+            "card": "434.0",
+            "main": true
+          },
+          {
+            "card": "436.0",
+            "main": true
+          },
+          {
+            "card": "444.0",
+            "main": true
+          },
+          {
+            "card": "444.1",
+            "main": true
+          },
+          {
+            "card": "451.0",
+            "main": true
+          },
+          {
+            "card": "453.0",
+            "main": true
+          },
+          {
+            "card": "435.0",
+            "main": false
+          },
+          {
+            "card": "443.0",
+            "main": false
+          },
+          {
+            "card": "449.0",
+            "main": false
+          },
+          {
+            "card": "450.0",
+            "main": false
+          },
+          {
+            "card": "452.0",
+            "main": false
+          },
+          {
+            "card": "454.0",
+            "main": false
+          }
+        ]
+      },
+      {
+        "key": "distress",
+        "name": "الكرب والفزع",
+        "cards": [
+          {
+            "card": "168.0",
+            "main": true
+          },
+          {
+            "card": "625.0",
+            "main": true
+          },
+          {
+            "card": "654.0",
+            "main": true
+          },
+          {
+            "card": "308.0",
+            "main": false
+          },
+          {
+            "card": "330.0",
+            "main": false
+          }
+        ]
+      },
+      {
+        "key": "waswas",
+        "name": "الغضب والوسوسة",
+        "cards": [
+          {
+            "card": "164.0",
+            "main": true
+          },
+          {
+            "card": "165.0",
+            "main": true
+          },
+          {
+            "card": "204.0",
+            "main": false
+          }
+        ]
+      },
+      {
+        "key": "enemy",
+        "name": "لقاء العدو",
+        "cards": [
+          {
+            "card": "605.0",
+            "main": true
+          },
+          {
+            "card": "314.0",
+            "main": false
+          },
+          {
+            "card": "599.0",
+            "main": false
+          },
+          {
+            "card": "600.0",
+            "main": false
+          },
+          {
+            "card": "601.0",
+            "main": false
+          },
+          {
+            "card": "602.0",
+            "main": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "death",
+    "name": "الجنائز",
+    "sections": [
+      {
+        "key": "bereavement",
+        "name": "الاحتضار والمصيبة والتعزية",
+        "cards": [
+          {
+            "card": "476.0",
+            "main": false
+          },
+          {
+            "card": "462.0",
+            "main": true
+          },
+          {
+            "card": "470.0",
+            "main": true
+          },
+          {
+            "card": "471.0",
+            "main": false
+          },
+          {
+            "card": "472.0",
+            "main": false
+          },
+          {
+            "card": "474.0",
+            "main": false
+          },
+          {
+            "card": "475.0",
+            "main": false
+          },
+          {
+            "card": "478.0",
+            "main": false
+          },
+          {
+            "card": "495.0",
+            "main": false
+          }
+        ]
+      },
+      {
+        "key": "funeral",
+        "name": "صلاة الجنازة والدفن",
+        "cards": [
+          {
+            "card": "523.0",
+            "main": true
+          },
+          {
+            "card": "525.0",
+            "main": true
+          },
+          {
+            "card": "526.0",
+            "main": true
+          },
+          {
+            "card": "524.0",
+            "main": false
+          }
+        ]
+      },
+      {
+        "key": "graves",
+        "name": "زيارة القبور",
+        "cards": [
+          {
+            "card": "512.0",
+            "main": true
+          },
+          {
+            "card": "514.0",
+            "main": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "people",
+    "name": "مع الناس",
+    "sections": [
+      {
+        "key": "greeting",
+        "name": "السلام",
+        "cards": [
+          {
+            "card": "388.0",
+            "main": true
+          },
+          {
+            "card": "390.0",
+            "main": false
+          },
+          {
+            "card": "391.0",
+            "main": false
+          },
+          {
+            "card": "395.0",
+            "main": false
+          },
+          {
+            "card": "398.0",
+            "main": false
+          }
+        ]
+      },
+      {
+        "key": "sneezing",
+        "name": "العطاس",
+        "cards": [
+          {
+            "card": "684.0",
+            "main": true
+          },
+          {
+            "card": "684.1",
+            "main": true
+          },
+          {
+            "card": "684.2",
+            "main": true
+          },
+          {
+            "card": "691.0",
+            "main": true
+          }
+        ]
+      },
+      {
+        "key": "gathering",
+        "name": "المجالس والخطب",
+        "cards": [
+          {
+            "card": "692.0",
+            "main": true
+          },
+          {
+            "card": "419.0",
+            "main": false
+          },
+          {
+            "card": "575.1",
+            "main": false
+          },
+          {
+            "card": "575.2",
+            "main": false
+          },
+          {
+            "card": "669.0",
+            "main": false
+          },
+          {
+            "card": "678.0",
+            "main": false
+          }
+        ]
+      },
+      {
+        "key": "marriage",
+        "name": "الزواج والأولاد",
+        "cards": [
+          {
+            "card": "333.0",
+            "main": false
+          },
+          {
+            "card": "162.0",
+            "main": true
+          },
+          {
+            "card": "424.0",
+            "main": true
+          },
+          {
+            "card": "428.0",
+            "main": true
+          },
+          {
+            "card": "429.0",
+            "main": true
+          },
+          {
+            "card": "423.0",
+            "main": false
+          }
+        ]
+      },
+      {
+        "key": "kindness",
+        "name": "المعروف والصدقة",
+        "cards": [
+          {
+            "card": "609.0",
+            "main": false
+          },
+          {
+            "card": "644.0",
+            "main": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "occasions",
+    "name": "الأحوال والمواسم",
+    "sections": [
+      {
+        "key": "weather",
+        "name": "المطر والريح",
+        "cards": [
+          {
+            "card": "646.0",
+            "main": true
+          },
+          {
+            "card": "648.0",
+            "main": true
+          },
+          {
+            "card": "140.0",
+            "main": false
+          },
+          {
+            "card": "319.0",
+            "main": false
+          },
+          {
+            "card": "319.1",
+            "main": false
+          },
+          {
+            "card": "645.0",
+            "main": false
+          },
+          {
+            "card": "647.0",
+            "main": false
+          },
+          {
+            "card": "649.0",
+            "main": false
+          },
+          {
+            "card": "651.0",
+            "main": false
+          },
+          {
+            "card": "653.0",
+            "main": false
+          }
+        ]
+      },
+      {
+        "key": "eclipse",
+        "name": "الكسوف",
+        "cards": [
+          {
+            "card": "134.0",
+            "main": false
+          },
+          {
+            "card": "135.0",
+            "main": false
+          },
+          {
+            "card": "133.0",
+            "main": false
+          }
+        ]
+      },
+      {
+        "key": "animals",
+        "name": "أصوات الحيوان",
+        "cards": [
+          {
+            "card": "24.0",
+            "main": true
+          },
+          {
+            "card": "24.1",
+            "main": true
+          },
+          {
+            "card": "25.0",
+            "main": true
+          }
+        ]
+      },
+      {
+        "key": "joy",
+        "name": "التعجب والسرور",
+        "cards": [
+          {
+            "card": "621.0",
+            "main": true
+          },
+          {
+            "card": "626.0",
+            "main": true
+          },
+          {
+            "card": "660.0",
+            "main": true
+          },
+          {
+            "card": "640.0",
+            "main": false
+          },
+          {
+            "card": "641.0",
+            "main": false
+          }
+        ]
+      },
+      {
+        "key": "friday",
+        "name": "الجمعة",
+        "cards": [
+          {
+            "card": "578.0",
+            "main": false
+          }
+        ]
+      },
+      {
+        "key": "fasting",
+        "name": "الصيام وليلة القدر",
+        "cards": [
+          {
+            "card": "659.0",
+            "main": true
+          },
+          {
+            "card": "567.0",
+            "main": false
+          },
+          {
+            "card": "569.0",
+            "main": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "supplication",
+    "name": "الأدعية",
+    "sections": [
+      {
+        "key": "duas",
+        "name": "أدعية جامعة",
+        "cards": [
+          {
+            "card": "320.0",
+            "main": true
+          },
+          {
+            "card": "294.0",
+            "main": false
+          },
+          {
+            "card": "295.0",
+            "main": false
+          },
+          {
+            "card": "324.0",
+            "main": false
+          },
+          {
+            "card": "325.0",
+            "main": false
+          },
+          {
+            "card": "326.0",
+            "main": false
+          },
+          {
+            "card": "332.0",
+            "main": false
+          },
+          {
+            "card": "336.0",
+            "main": false
+          },
+          {
+            "card": "337.1",
+            "main": false
+          },
+          {
+            "card": "569.0",
+            "main": false
+          },
+          {
+            "card": "604.0",
+            "main": false
+          }
+        ]
+      },
+      {
+        "key": "refuge",
+        "name": "الاستعاذة",
+        "cards": [
+          {
+            "card": "190.0",
+            "main": false
+          },
+          {
+            "card": "192.0",
+            "main": false
+          },
+          {
+            "card": "193.0",
+            "main": false
+          },
+          {
+            "card": "195.0",
+            "main": false
+          },
+          {
+            "card": "196.0",
+            "main": false
+          },
+          {
+            "card": "198.0",
+            "main": false
+          },
+          {
+            "card": "199.0",
+            "main": false
+          },
+          {
+            "card": "200.0",
+            "main": false
+          },
+          {
+            "card": "202.0",
+            "main": false
+          },
+          {
+            "card": "203.0",
+            "main": false
+          },
+          {
+            "card": "205.0",
+            "main": false
+          },
+          {
+            "card": "206.0",
+            "main": false
+          },
+          {
+            "card": "207.0",
+            "main": false
+          },
+          {
+            "card": "208.0",
+            "main": false
+          },
+          {
+            "card": "209.0",
+            "main": false
+          },
+          {
+            "card": "210.0",
+            "main": false
+          },
+          {
+            "card": "211.0",
+            "main": false
+          }
+        ]
+      },
+      {
+        "key": "istighfar",
+        "name": "الاستغفار",
+        "cards": [
+          {
+            "card": "142.0",
+            "main": true
+          },
+          {
+            "card": "534.0",
+            "main": true
+          },
+          {
+            "card": "321.0",
+            "main": false
+          },
+          {
+            "card": "334.0",
+            "main": false
+          },
+          {
+            "card": "537.0",
+            "main": false
+          },
+          {
+            "card": "538.0",
+            "main": false
+          },
+          {
+            "card": "541.0",
+            "main": false
+          }
+        ]
+      },
+      {
+        "key": "istikhara",
+        "name": "الاستخارة",
+        "cards": [
+          {
+            "card": "338.0",
+            "main": true
+          }
+        ]
+      },
+      {
+        "key": "prophet-duas",
+        "name": "أدعية النبي ﷺ لأشخاص ومواقف",
+        "cards": [
+          {
+            "card": "314.0",
+            "main": false
+          },
+          {
+            "card": "315.0",
+            "main": false
+          },
+          {
+            "card": "327.0",
+            "main": false
+          },
+          {
+            "card": "328.0",
+            "main": false
+          },
+          {
+            "card": "329.0",
+            "main": false
+          },
+          {
+            "card": "329.1",
+            "main": false
+          },
+          {
+            "card": "335.0",
+            "main": false
+          },
+          {
+            "card": "379.0",
+            "main": false
+          },
+          {
+            "card": "435.0",
+            "main": false
+          },
+          {
+            "card": "445.0",
+            "main": false
+          },
+          {
+            "card": "472.0",
+            "main": false
+          },
+          {
+            "card": "475.0",
+            "main": false
+          },
+          {
+            "card": "602.0",
+            "main": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "dhikr",
+    "name": "الذكر في كل وقت",
+    "sections": [
+      {
+        "key": "general",
+        "name": "التسبيح والتهليل والحمد",
+        "cards": [
+          {
+            "card": "9.0",
+            "main": true
+          },
+          {
+            "card": "10.0",
+            "main": true
+          },
+          {
+            "card": "11.0",
+            "main": true
+          },
+          {
+            "card": "15.0",
+            "main": true
+          },
+          {
+            "card": "18.0",
+            "main": true
+          },
+          {
+            "card": "161.0",
+            "main": true
+          },
+          {
+            "card": "331.0",
+            "main": false
+          },
+          {
+            "card": "337.0",
+            "main": false
+          },
+          {
+            "card": "578.1",
+            "main": false
+          },
+          {
+            "card": "614.0",
+            "main": false
+          }
+        ]
+      },
+      {
+        "key": "salawat",
+        "name": "الصلاة على النبي ﷺ",
+        "cards": [
+          {
+            "card": "183.0",
+            "main": true
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -295,6 +295,8 @@ def check_corrections(r: Report, where: str, e: dict) -> None:
         elif decided_by == "auto" and conf < 0.9:
             r.error(where, f"correction {c['id']}: approved automatically below 0.90")
         value = field_value(e, c["field"])
+        if c["field"] == "grading":  # a missing grading, supplied from another edition: "printed" is ""
+            value = value or ""
         if not isinstance(value, str) or value.count(c["printed"]) != 1:
             r.error(where, f"correction {c['id']}: printed text must occur exactly once in {c['field']}")
         for c2 in bad_chars(c["corrected"]):

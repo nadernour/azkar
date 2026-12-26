@@ -1945,10 +1945,10 @@
           "printed": "لغيره",
           "corrected": "صحيح لغيره",
           "confidence": 0.95,
-          "status": "rejected",
+          "status": "approved",
           "decided_by": "owner",
           "source": "transcriber",
-          "reason": "Owner's review 2026-10-23 (decided by Claude at the owner's request): The grading line prints only «لغيره»: the first word is missing, with no gap where it stood (checked on the scan, p. 317). The Sheikh's own footnote on it cites «رجاله رجال الصحيح» (al-Zawa'id), and his source footnote quotes al-Albani's «إسناده صحيح» for the supporting route through Amir ibn Sa'd, so the grading is read as «صحيح لغيره». Rejected by the owner on 2026-11-18 (second look): the missing first word of the grading isn't supplied; it could be «حسن» as well as «صحيح»."
+          "reason": "Owner's review 2026-10-23 (decided by Claude at the owner's request): The grading line prints only «لغيره»: the first word is missing, with no gap where it stood (checked on the scan, p. 317). The Sheikh's own footnote on it cites «رجاله رجال الصحيح» (al-Zawa'id), and his source footnote quotes al-Albani's «إسناده صحيح» for the supporting route through Amir ibn Sa'd, so the grading is read as «صحيح لغيره». Rejected by the owner on 2026-11-18 (second look): the missing first word of the grading isn't supplied; it could be «حسن» as well as «صحيح». Approved by the owner on 2026-12-26, on new evidence: the 2004 edition prints «صحيح لغيره»."
         },
         {
           "id": 71,

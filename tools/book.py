@@ -29,6 +29,8 @@ def field_value(entry: dict, field: str):
 def corrected(entry: dict, field: str) -> str:
     """The field's printed value with its approved corrections applied."""
     value = field_value(entry, field)
+    if field == "grading":  # a grading the book leaves out can be supplied: "printed" is then ""
+        value = value or ""
     for c in entry["corrections"]:
         if c["field"] == field and c["status"] == "approved":
             if value.count(c["printed"]) != 1:

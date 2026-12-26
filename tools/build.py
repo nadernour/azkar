@@ -2,10 +2,19 @@
 
 Usage: python tools/build.py
 
-Writes two files, made fresh on every run:
+Writes four files, made fresh on every run:
 
     content/app/entries.json      one record per numbered entry (693), in the book's page order
     content/app/author_text.json  the Sheikh's own text (preface, verses, notes, essays …), in book order
+    content/app/qabas.json        the abridgement, «قبس مختار من صحيح الأذكار», as the app's second book
+    content/app/sections.json     the app's sections with their cards in the order shown
+
+The cards follow the Sheikh's abridgement, «قبس مختار من صحيح الأذكار» (owner,
+2026-12-26): content/qabas-book.json is its whole text, and content/qabas.json
+its wording of the cards that differ (the build finds each of them in that text). A card of a Qabas hadith is "main" and comes
+before the others in its section; where the Qabas words it differently the card
+says the Qabas's words and has "wording_from": "qabas". The entry's "grading"
+stays the big book's and "card_grading" is the one the card shows.
 
 Everything comes from content/book (the source of truth, with its approved
 corrections applied), content/vocalized (the tashkeel, with the vowel readings
@@ -66,6 +75,7 @@ import re
 import sys
 from collections import Counter
 
+from arabic import words as arabic_words
 from book import corrected
 from spelling import modern, unused
 from vowel_list import bold_flags, to_read
@@ -76,6 +86,8 @@ VOCALIZED = ROOT / "content" / "vocalized"
 MATCHES = ROOT / "content" / "matches"
 LAYER = ROOT / "content" / "layer"
 OUT = ROOT / "content" / "app"
+QABAS = ROOT / "content" / "qabas.json"
+QABAS_BOOK = ROOT / "content" / "qabas-book.json"
 
 TASHKEEL = re.compile("[ؐ-ًؚ-ٰٟـ]")
 LETTERS = re.compile("[ء-ي]")
@@ -199,7 +211,8 @@ def status(grading: str | None) -> str:
         return "weak"
     # «لغيره» alone is printed so in entry 516 (kept as printed): sahih or hasan
     # «لغيره», accepted either way.
-    if grading.startswith(("صحيح", "حسن")) or grading == "لغيره":
+    # The Qabas also grades the chain: «سنده صحيح», «إسناده حسن».
+    if re.sub(r"^(سنده الظاهر|سنده|إسناده|إسناد) ", "", grading).startswith(("صحيح", "حسن")) or grading == "لغيره":
         return "accepted"
     raise BuildError(f"unknown grading «{grading}»")
 
@@ -244,7 +257,7 @@ def build_entry(e: dict, v: dict, m: dict, slug: str, title: str) -> dict:
                          f"(tools/vowel_list.py {slug} --entry {e['number']})")
     p, needs_split = parts(" ".join(shown_words(v["words"])))
     bold = [x["text"] for x in p if x["kind"] in ("hadith", "bold")]
-    grading = corrected(e, "grading") if e.get("grading") else None
+    grading = corrected(e, "grading") or None
     return {
         "number": e["number"],
         "item": e.get("label"),
@@ -320,6 +333,108 @@ def build() -> tuple[list[dict], list[dict], Counter]:
     return entries, authors, bare, layers
 
 
+# Final «ى» of the Qabas that its vowels leave open, each read in its place.
+QABAS_SPELLING = {"إلَي": "إلَى", "أَبى": "أَبي", "أبى": "أبي", "الكرسى": "الكرسي", "يمسى": "يمسي", "لدغَتنى": "لدغَتني",
+                  "يَعْنى": "يَعْني", "وفى": "وفي", "فهى": "فهي", "أَوى": "أَوى",
+                  "يمضى": "يمضي", "حَولَنى": "حَولَني", "جَوَارى": "جَوَاري"}
+
+
+def qabas_shown(text: str) -> str:
+    """The Qabas's text in the app's spelling; Quran passages stay as printed."""
+    out = []
+    for piece in re.split("(﴿[^﴾]*﴾)", text):
+        if not piece.startswith("﴿"):
+            words = re.split("([ء-يٱ" + "\u064b-\u0652\u0670" + "]+)", piece)
+            piece = "".join(QABAS_SPELLING[w] if w in QABAS_SPELLING else shown(w) if w.strip() else w for w in words)
+        out.append(piece)
+    return "".join(out)
+
+
+def build_qabas() -> dict:
+    book = json.loads(QABAS_BOOK.read_text(encoding="utf-8"))
+    items, number = [], 0
+    for d in book["items"]:
+        d = {k: qabas_shown(v) if k in ("text", "after") else [qabas_shown(x) for x in v] if k == "footnotes" else v
+             for k, v in d.items()}
+        if d["kind"] == "hadith":
+            number += 1
+            d = {"kind": "hadith", "number": number, **{k: v for k, v in d.items() if k != "kind"}}
+        items.append(d)
+    return {"legend": book["legend"], "items": items}
+
+
+def apply_qabas(entries: list[dict]) -> list[dict]:
+    """Puts the Qabas's gradings and wordings on the cards, and returns the sections with their cards in order."""
+    import layer
+    data = json.loads(QABAS.read_text(encoding="utf-8"))
+    by_number = {e["number"]: e for e in entries}
+    qabas: dict[int, dict] = {}
+    for h in json.loads(QABAS_BOOK.read_text(encoding="utf-8"))["items"]:
+        if h["kind"] == "hadith":
+            h = qabas.setdefault(h["entry"], {**h, "words": ""}) | {"text": h["text"]}
+            qabas[h["entry"]]["words"] += " " + " ".join(arabic_words(h["text"]))
+    if not set(qabas) <= set(by_number):
+        raise BuildError("qabas-book.json: an unknown entry")
+    for e in entries:
+        h = qabas.get(e["number"])
+        e["card_grading"] = (h["grading"] if h else None) or e["grading"]
+        e["in_qabas"] = h is not None
+        e["card_status"] = status(e["card_grading"])
+    for c in data["cards"]:
+        n, i = map(int, c["card"].split("."))
+        say = by_number[n]["say"]
+        if n not in qabas or i >= len(say) or say[i]["same_as"]:
+            raise BuildError(f"qabas.json: {c['card']} is not a card of a Qabas hadith")
+        text = shown(c["text"])
+        for t in [c["text"], *c.get("wording", {}).values()]:
+            if " ".join(arabic_words(t)) not in qabas[n]["words"]:
+                raise BuildError(f"qabas.json {c['card']}: not the words of the Qabas")
+        if text == say[i]["text"]:
+            raise BuildError(f"qabas.json {c['card']}: the same words as the big book's")
+        say[i].update(text=text, wording_from="qabas")
+        for k, w in c.get("wording", {}).items():
+            say[i]["wording"][int(k)]["text"] = shown(w)
+
+    main = {s["same_as"] or n for n in qabas for s in by_number[n]["say"]}
+    cards = {f"{e['number']}.{i}": s for e in entries for i, s in enumerate(e["say"]) if not s["same_as"]}
+    for card, s in cards.items():
+        s["main"] = int(card.split(".")[0]) in main and card not in data["big_book_only"]
+    out = []
+    for c in layer.CATEGORIES:
+        sections = []
+        for x in c["sections"]:
+            order = x.get("order")
+            if not order:
+                order = sorted((k for k, s in cards.items() if x["key"] in s["sections"]),
+                               key=lambda k: (not cards[k].get("guidance"), not cards[k]["main"]))
+            sections.append({"key": x["key"], "name": x["name"],
+                             "cards": [{"card": k, "main": cards[k]["main"]} for k in order]})
+        if c["key"] == "morning-evening":
+            sections = [morning_evening(c["name"], cards)]
+        out.append({"key": c["key"], "name": c["name"], "sections": sections})
+    return out
+
+
+def morning_evening(name: str, cards: dict[str, dict]) -> dict:
+    """One section for morning and evening, as in the Qabas, with a switch between the two times (owner, 2026-12-26).
+
+    A hadith with a morning form and an evening form (145, 146) is one card: "card" is the
+    form shown in the morning and "evening_card" the one shown in the evening. Every other card
+    has its one text and shows in the "times" it has."""
+    both = ["morning", "evening"]
+    times = {k: [t for t in both if t in s["sections"]] for k, s in cards.items()}
+    out = []
+    for k in (k for k, t in times.items() if t):
+        pair = {t[0]: x for x, t in times.items() if len(t) == 1 and x.split(".")[0] == k.split(".")[0]}
+        if len(pair) == 2:
+            if k == min(pair.values()):
+                out.append({"card": pair["morning"], "evening_card": pair["evening"], "times": both, "main": cards[k]["main"]})
+        else:
+            out.append({"card": k, "times": times[k], "main": cards[k]["main"]})
+    out.sort(key=lambda x: (not cards[x["card"]].get("guidance"), not x["main"]))
+    return {"key": "morning-evening", "name": name, "switch": both, "cards": out}
+
+
 def write(path: pathlib.Path, data: list) -> None:
     path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
@@ -327,11 +442,15 @@ def write(path: pathlib.Path, data: list) -> None:
 def main() -> None:
     try:
         entries, authors, bare, layers = build()
+        sections = apply_qabas(entries)
+        qabas = build_qabas()
     except (BuildError, ValueError) as err:
         sys.exit(f"build stopped: {err}")
     OUT.mkdir(parents=True, exist_ok=True)
     write(OUT / "entries.json", entries)
     write(OUT / "author_text.json", authors)
+    write(OUT / "sections.json", sections)
+    write(OUT / "qabas.json", qabas)
 
     statuses = Counter(e["status"] for e in entries)
     split = sum(e["needs_split"] for e in entries)
@@ -349,6 +468,9 @@ def main() -> None:
           f"{sum(1 for e in entries if any(s['sections'] for s in e['say']))} in a section")
     print(f"{len(authors)} passages of the Sheikh's own text: "
           + ", ".join(f"{n} {k}" for k, n in Counter(a["kind"] for a in authors).most_common()))
+    shown_cards = {c["card"]: c["main"] for g in sections for x in g["sections"] for c in x["cards"]}
+    print(f"cards: {len(shown_cards)}, {sum(shown_cards.values())} main (in the Qabas); "
+          f"{sum(s.get('wording_from') == 'qabas' for e in entries for s in e['say'])} worded by it")
     print(f"Wrote {(OUT / 'entries.json').relative_to(ROOT)} and {(OUT / 'author_text.json').relative_to(ROOT)}")
 
 

@@ -243,7 +243,7 @@
           "words": [[42, 47]],
           "text": "أستودع الله دينك وأمانتك وخواتيم عملك",
           "count": 1,
-          "sections": [],
+          "sections": ["farewell"],
           "same_as": 636
         }
       ],

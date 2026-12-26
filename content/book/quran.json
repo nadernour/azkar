@@ -964,7 +964,19 @@
       "grading": "حسن",
       "takhrij": "وعزاه ابن كثير في تفسيره ١ / ٤٤١ إلى ابن أبي حاتم . وقد توبع إبراهيم بن سويد متابعة ضعيفة ذكرها ابن كثير ، تابعه يحيى بن حية أبو جناب الكلبي ، عند ابن مردويه وعبد بن حميد ، وذكر له شاهدًا معضلًا من طريق سفيان الثوري رفعه بلفظ « من قرأ آخر آل عمران فلم يتفكر فيها ويله » يعد بأصابعه عشرا . وأخرجه أحمد ٥ / ٢٥٥ ، ٢٥٧ .",
       "footnotes": [],
-      "corrections": [],
+      "corrections": [
+        {
+          "id": 51,
+          "field": "text",
+          "printed": "ثم قال : يصلي",
+          "corrected": "ثم قام يصلي",
+          "confidence": 0.95,
+          "status": "approved",
+          "decided_by": "owner",
+          "source": "transcriber",
+          "reason": "The 2004 edition (Dar Ibn Rajab) prints «ثم قام يصلي», and hadith sites quote Ibn Hibban 620 so; «قال : يصلي» makes no sense here. Only the narrator's words, nothing recited. Approved by the owner on 2026-12-26."
+        }
+      ],
       "transcriber_notes": [
         "The citation prints «-رحمه الله-» with dashes. Marks as printed: «جالسًا», «عبدًا شكورًا», «عليَّ» (zoomed). «ثم قال : يصلي» is printed so. The Prophet's words open with « but no closing mark is printed after «الآية كلها» (zoomed). The source footnote runs from p. 158 to p. 159 («=») and its paragraphs are joined; «شاهدًا معضلًا» print tanween fathas (zoomed)."
       ]
