@@ -317,19 +317,22 @@ def statuses() -> dict[int, str]:
 
 
 def check_cards(slugs: list[str]) -> list[str]:
-    """`order` in sections.json names exactly the section's cards. «same_as» must lead to an entry with a card of its own, in the same sections."""
-    own, errors, refs, cards_in = {}, [], [], {}
+    """`order` in sections.json names exactly the section's cards, guidance first. «same_as» must lead to an entry with a card of its own, in the same sections."""
+    own, errors, refs, cards_in, guidance = {}, [], [], {}, set()
     for path in sorted(LAYER.glob("*.json")):
         for item in json.loads(path.read_text(encoding="utf-8"))["entries"]:
             say = item.get("say") or []
             own[item["entry"]] = [set(s.get("sections") or []) for s in say if "same_as" not in s]
             refs += [(path.stem, item["entry"], s) for s in say if "same_as" in s]
+            guidance |= {f"{item['entry']}.{k}" for k, s in enumerate(say) if s.get("guidance")}
             for k, s in enumerate(say):
                 for x in s.get("sections") or [] if "same_as" not in s else []:
                     cards_in.setdefault(x, []).append(f"{item['entry']}.{k}")
     for x in (x for c in CATEGORIES for x in c["sections"] if "order" in x):
         if sorted(x["order"]) != sorted(cards_in.get(x["key"], [])):
             errors.append(f"sections.json {x['key']}: order isn't the section's cards {cards_in.get(x['key'])}")
+        if x["order"] != sorted(x["order"], key=lambda c: c not in guidance):
+            errors.append(f"sections.json {x['key']}: guidance must come first")
     for slug, n, s in refs:
         ref, cards = s["same_as"], own.get(s["same_as"], [])
         if slug in slugs and not cards:

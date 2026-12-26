@@ -13,21 +13,29 @@
     {"key": "between-sujud", "name": "بين السجدتين"},
     {"key": "tashahhud", "name": "التشهد والتسليم", "order": ["97.0", "183.0", "99.0", "100.0", "101.0", "65.4", "369.0"]},
     {"key": "in-prayer", "name": "أدعية الصلاة"},
-    {"key": "after-prayer", "name": "بعد الصلاة"},
+    {"key": "after-prayer", "name": "بعد الصلاة", "order": ["124.0", "119.0", "123.0", "122.0", "126.0", "127.0", "128.0", "129.0", "130.0", "35.0"]},
     {"key": "night-prayer", "name": "قيام الليل والوتر"}]},
   {"key": "sleep-waking", "name": "النوم", "sections": [
-    {"key": "bedtime", "name": "عند النوم"},
+    {"key": "bedtime", "name": "عند النوم",
+     "order": ["551.0", "156.0", "159.0", "548.0", "550.0", "20.0", "147.0", "552.0", "554.0", "555.0", "556.0"]},
     {"key": "waking", "name": "عند الاستيقاظ"},
     {"key": "dreams", "name": "الرؤيا"}]},
   {"key": "daily-life", "name": "البيت والطعام", "sections": [
     {"key": "home", "name": "البيت والاستئذان"},
     {"key": "toilet", "name": "الخلاء"},
-    {"key": "food", "name": "الطعام والشراب"},
+    {"key": "food-before", "name": "قبل الطعام"},
+    {"key": "food-after", "name": "بعد الطعام"},
+    {"key": "food-host", "name": "الدعاء لصاحب الطعام"},
     {"key": "clothes", "name": "الثوب الجديد"},
     {"key": "slaughter", "name": "الذبح"}]},
-  {"key": "travel-hajj", "name": "السفر والحج", "sections": [
-    {"key": "travel", "name": "السفر"},
-    {"key": "hajj", "name": "الحج والعمرة"}]},
+  {"key": "on-the-road", "name": "السفر", "sections": [
+    {"key": "farewell", "name": "توديع المسافر", "order": ["635.0", "636.0", "634.0"]},
+    {"key": "travel", "name": "في السفر", "order": ["627.0", "628.0", "629.0", "153.0", "630.0", "631.0"]},
+    {"key": "return", "name": "الرجوع من السفر", "order": ["633.0", "628.0", "632.0"]}]},
+  {"key": "hajj-umrah", "name": "الحج والعمرة", "sections": [
+    {"key": "ihram", "name": "الإحرام والتلبية", "order": ["591.0", "590.0"]},
+    {"key": "tawaf", "name": "الطواف والسعي"},
+    {"key": "jamarat", "name": "عرفة ورمي الجمرات"}]},
   {"key": "hardship", "name": "المرض والشدة", "sections": [
     {"key": "illness", "name": "المرض والرقية"},
     {"key": "distress", "name": "الكرب والفزع"},

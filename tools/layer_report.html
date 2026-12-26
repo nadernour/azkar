@@ -139,13 +139,25 @@ html{scroll-padding-top:68px}
 .ph .hm{font:700 34px/1.4 Amiri,serif;margin:16px 0 12px}
 .ph .two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
 .ph .two button{height:150px;border-radius:24px;padding:16px;background:var(--c);color:var(--on);display:flex;flex-direction:column;font-weight:700;font-size:19px}
+.ph .three{grid-template-columns:repeat(3,1fr);gap:8px}
+.ph .three button{height:84px;border-radius:18px;padding:12px;font-size:15px}
+.ph .cds{gap:8px}
+.ph .cds button{height:auto;min-height:92px;border-radius:18px;padding:12px 14px;font-size:16px;line-height:1.5;justify-content:space-between;gap:4px;text-align:start}
+.ph .cds button:last-child:nth-child(odd){grid-column:1/-1;min-height:70px}
+.ph .g0 button{background:#e1f0e9;color:#0c3d31}
+.ph .g1 button{background:#fbeed3;color:#4a3305}
+.ph .g2 button{background:#e4e8f7;color:#1e2454}
+.ph .gh{font:700 15px/1.5 "IBM Plex Sans Arabic",sans-serif;color:#0f5a48;margin:20px 0 2px}
+.ph .hd .al{width:auto;font-size:15px;text-decoration:underline}
 .ph .two small,.ph .li small{font-size:14px;font-weight:400;opacity:.8}
 .ph .li{display:flex;width:100%;gap:12px;align-items:center;justify-content:space-between;min-height:58px;padding:8px 2px;border-bottom:1px solid #e3e5ea}
 .ph .li.ar{font:400 21px/1.7 Amiri,serif}
 .ph .li small{font-family:"IBM Plex Sans Arabic",sans-serif;flex:none}
 .ph .li.new{background:#fff3d6;border-radius:10px;padding-inline:10px}
 .ph.run{background:var(--c)}
-.ph .pg{display:flex;align-items:center;gap:10px;padding:0 20px 10px;color:var(--on);font-size:14px}
+.ph .pg{display:flex;align-items:center;gap:10px;padding:0 14px 8px;color:var(--on);font-size:14px}
+.ph .pg button{color:var(--on);font-size:14px;font-weight:700;min-height:36px;padding:0 4px}
+.ph .pg button:disabled{opacity:.35}
 .ph .pg div{flex:1;height:5px;border-radius:9px;background:color-mix(in srgb,var(--on) 28%,transparent)}
 .ph .pg div i{display:block;height:100%;border-radius:9px;background:var(--on)}
 .ph .sh{flex:1;margin:0 10px;background:#fff;border-radius:26px;overflow-y:auto;padding:18px 20px;display:flex;flex-direction:column}
@@ -460,16 +472,22 @@ function go(n) {
 const TONE = {morning: ["#f4b642", "#1c1303"], evening: ["#1e2454", "#fff"], bedtime: ["#33265c", "#fff"]};
 // a point can also propose to split a section: mock.split = {from, into: [{key, name, cards, notes}]}
 MOCKS.forEach(p => p.mock.split?.into.forEach(s => SUB[s.key] = {...s, cat: SUB[p.mock.split.from].cat}));
+// a point can propose a whole new division: mock.tree = {tiles, lists, groups: [{name, cats}], cats: [{key, name, sections: [{key, name, cards}]}]}; its keys get "n:" here
+MOCKS.forEach(p => p.mock.tree?.cats.forEach(c => { const cat = CAT["n:" + c.key] = {key: "n:" + c.key, name: c.name, sections: []};
+  c.sections.forEach(s => cat.sections.push(SUB["n:" + s.key] = {...s, key: "n:" + s.key, tree: true, list: p.mock.tree.lists.includes(c.key), cat})); }));
+const plain = key => key?.replace(/^n:/, "");
 const catSections = (cat, point) => { const x = point?.mock.split; return CAT[cat].sections.flatMap(s => s.key === x?.from ? x.into : [s]); };
 const secCards = (key, point) => {
+  if (SUB[key].tree) return SUB[key].cards.map(id => ({id, ...find(id)}));
   const part = point?.mock.split?.into.find(s => s.key === key);
   if (part) return part.cards.map(id => { const {e, s} = find(id); return {id, e, s: id in part.notes ? {...s, note: part.notes[id]} : s}; });
-  const m = point?.mock.say && point.mock, list = entries.flatMap(e => e.say.map((s, k) => ({id: `${e.n}.${k}`, e, s})))
+  // mock.notes = {card: note} and mock.order = {section: [cards]} go with a proposal that touches more than one card
+  const m = point?.mock.say && point.mock, list = entries.flatMap(e => e.say.map((s, k) => { const id = `${e.n}.${k}`, note = m?.notes?.[id]; return {id, e, s: note ? {...s, note} : s}; }))
     .filter(c => c.id !== m?.id && !c.s.same_as && c.s.sections.includes(key));
   if (m && m.say.sections.includes(key)) list.push({id: m.id, e: entries.find(e => e.n === parseInt(m.id)), s: m.say, fresh: !m.old});
-  const order = SUB[key].order;
+  const order = m?.order?.[key] || SUB[key].order;
   if (order) return list.sort((a, b) => order.indexOf(a.id) - order.indexOf(b.id));
-  return list.sort((a, b) => a.e.n - b.e.n || a.id.localeCompare(b.id));
+  return list.sort((a, b) => (b.s.guide ? 1 : 0) - (a.s.guide ? 1 : 0) || a.e.n - b.e.n || a.id.localeCompare(b.id));  // guidance always comes first
 };
 const cardsN = n => n === 1 ? "ذكر واحد" : n === 2 ? "ذكران" : A(n) + (n < 11 ? " أذكار" : " ذكرًا");
 // what is counted on a card: each line with its number, or the whole card
@@ -485,21 +503,32 @@ function phone(box, stack, point) {
   const reset = () => { clearTimeout(timer); line = n = 0; done = false; };
   const head = (title, back) => `<div class="hd">${back ? '<button type="button" data-a="back" aria-label="رجوع">→</button>' : "<i></i>"}<h4>${esc(title)}</h4><i></i></div>`;
   function draw() {
-    const t = top(), [c, on] = TONE[t.sec] || ["#0f5a48", "#fff"];
+    const t = top(), [c, on] = TONE[plain(t.sec)] || ["#0f5a48", "#fff"];
     box.style.setProperty("--c", c); box.style.setProperty("--on", on);
     box.className = "ph" + (t.at === "card" ? " run" : "");
-    if (t.at === "home") {
+    const tree = point?.mock.tree, tile = k => `<button type="button" data-a="sec" data-k="${k}" style="--c:${(TONE[plain(k)] || ["#0f5a48"])[0]};--on:${(TONE[plain(k)] || [0, "#fff"])[1]}">${esc(SUB[k].name)}<small>${cardsN(secCards(k, point).length)}</small></button>`;
+    if (t.at === "home" && tree) {
+      box.innerHTML = `<div class="bd"><div class="hm">الأذكار</div><div class="two">${["n:morning", "n:evening"].map(tile).join("")}</div>
+        <div class="two three">${tree.tiles.map(k => tile("n:" + k)).join("")}</div>
+        ${tree.groups.map((g, i) => `<div class="gh">${esc(g.name)}</div><div class="two cds g${i}">${g.cats.map(k => { const n = CAT["n:" + k].sections.length;
+          return `<button type="button" data-a="cat" data-k="n:${esc(k)}">${esc(CAT["n:" + k].name)}<small>${n === 2 ? "قسمان" : A(n) + (n < 11 ? " أقسام" : " قسمًا")}</small></button>`; }).join("")}</div>`).join("")}
+        <div class="gh"></div><button type="button" class="li" data-a="chs"><b>الكتاب، بترتيب الشيخ</b><small>‹</small></button></div>`;
+    } else if (t.at === "home") {
       box.innerHTML = `<div class="bd"><div class="hm">الأذكار</div><div class="two">${["morning", "evening"].map(k =>
         `<button type="button" data-a="sec" data-k="${k}" style="--c:${TONE[k][0]};--on:${TONE[k][1]}">${esc(SUB[k].name)}<small>${cardsN(secCards(k, point).length)}</small></button>`).join("")}</div>
         ${DATA.categories.filter(x => x.key !== "morning-evening").map(x => `<button type="button" class="li" data-a="cat" data-k="${esc(x.key)}"><b>${esc(x.name)}</b><small>‹</small></button>`).join("")}
         <button type="button" class="li" data-a="chs"><b>الكتاب، بترتيب الشيخ</b><small>‹</small></button></div>`;
+    } else if (t.at === "cat" && tree) {
+      const g = tree.groups.findIndex(x => x.cats.includes(plain(t.cat)));
+      box.innerHTML = head(CAT[t.cat].name, true) + `<div class="bd"><div class="two cds g${g}" style="margin-top:12px">${CAT[t.cat].sections.map(s =>
+        `<button type="button" data-a="sec" data-k="${esc(s.key)}">${esc(s.name)}<small>${cardsN(s.cards.length)}</small></button>`).join("")}</div></div>`;
     } else if (t.at === "cat") {
       box.innerHTML = head(CAT[t.cat].name, true) + `<div class="bd">${catSections(t.cat, point).map(s =>
         `<button type="button" class="li${t.marks?.includes(s.key) || s.cards?.map ? " new" : ""}" data-a="sec" data-k="${esc(s.key)}"><b>${esc(s.name)}</b><small>${cardsN(secCards(s.key, point).length)}</small></button>`).join("")}</div>`;
     } else if (t.at === "sec") {
       box.innerHTML = head(SUB[t.sec].name, true) + `<div class="bd">${secCards(t.sec, point).map(x => {
         const all = steps(x.s).reduce((a, b) => a + b, 0);
-        return `<button type="button" class="li ar${x.s.guide ? " gl" : x.fresh && point ? " new" : ""}" data-a="card" data-k="${x.id}"><span>${esc(x.e.say.length > 1 || (!x.s.instruction && !x.s.text.includes(x.e.title)) ? clip(x.s.text, 14) : x.e.title)}</span><small>${x.s.guide ? "توجيه" : counted(x.s) ? times(all) : ""}</small></button>`; }).join("")}</div>`;
+        return `<button type="button" class="li ar${x.s.guide ? " gl" : x.fresh && point ? " new" : ""}" data-a="card" data-k="${x.id}"><span>${esc(x.s.guide || x.e.say.length > 1 || (!x.s.instruction && !x.s.text.includes(x.e.title)) ? clip(x.s.text, 14) : x.e.title)}</span><small>${x.s.guide ? "توجيه" : counted(x.s) ? times(all) : ""}</small></button>`; }).join("")}</div>`;
       const row = box.querySelector(".li.new, .li.gl") || (point === null && MOCKS.some(p => location.hash === "#mock-" + p.id && p.mock.after === "list") ? box.querySelector(`[data-k="${MOCKS.find(p => location.hash === "#mock-" + p.id).mock.id}"]`) : null);
       const bd = box.querySelector(".bd"), mid = () => { if (row?.isConnected) bd.scrollTop = row.offsetTop - bd.offsetTop - bd.clientHeight / 2; };
       mid(); document.fonts?.ready.then(mid);
@@ -534,15 +563,16 @@ function phone(box, stack, point) {
     return {list: [{id: t.id}], i: 0, e, s: m?.id === t.id ? m.say : s, id: t.id};
   }
   function drawCard(t) {
-    const {list, i, e, s} = current(t), note = s.notes?.[t.sec] || s.note, goal = steps(s), y = box.querySelector(".sh")?.scrollTop;
+    const {list, i, e, s} = current(t), note = s.notes?.[plain(t.sec)] || s.note, goal = steps(s), y = box.querySelector(".sh")?.scrollTop;
     const lines = s.wording.length ? s.wording.map((w, k) => goal.length > 1 || w.count
         ? `<div class="ln${!counted(s) ? "" : done || k < line ? " ok" : k === line ? " at" : ""}${w.open ? " open" : ""}"><span>${esc(w.text)}${w.open ? "<small>كلام الحديث، واللفظ لم يُحدَّد بعد</small>" : ""}</span><b>${k < line || done ? "✓" : times(w.count || 1)}</b></div>`
         : `<div>${esc(w.text)}</div>`).join("")
       : s.quran.length ? s.quran.map(q => `<div>${esc(q.text)}</div>`).join("") : `<div>${esc(s.text)}</div>`;
-    const long = (s.quran.length ? s.quran.map(q => q.text).join(" ") : s.text).length > 260 && !s.wording.length;
+    const long = (s.quran.length ? s.quran.map(q => q.text).join(" ") : s.wording.length ? s.wording.map(w => w.text).join(" ") : s.text).length > 260;
     const isNew = point && !point.mock.old && t.id === point.mock.id && s.note !== entries.find(x => x.n === e.n).say[0]?.note;
-    box.innerHTML = head(t.sec ? SUB[t.sec].name : "الذكر", stack.length > 1) + `
-      ${list.length > 1 ? `<div class="pg"><div><i style="width:${(i + (done ? 1 : 0)) / list.length * 100}%"></i></div>${A(i + 1)} من ${A(list.length)}</div>` : ""}
+    const all = SUB[t.sec]?.tree && list.length > 1 && !stack.some(x => x.at === "sec");
+    box.innerHTML = (all ? head(SUB[t.sec].name, true).replace(/<i><\/i><\/div>$/, '<button type="button" class="al" data-a="all">القائمة</button></div>') : head(t.sec ? SUB[t.sec].name : "الذكر", stack.length > 1)) + `
+      ${list.length > 1 ? `<div class="pg"><button type="button" data-a="prev"${i ? "" : " disabled"}>→ السابق</button><div><i style="width:${(i + (done ? 1 : 0)) / list.length * 100}%"></i></div>${A(i + 1)} من ${A(list.length)}<button type="button" data-a="skip"${i + 1 < list.length ? "" : " disabled"}>التالي ←</button></div>` : ""}
       <div class="sh${s.guide ? " gd" : ""}">${s.guide ? '<span class="tag">توجيه</span>' : ""}<div class="tx${long ? " long" : ""}">${lines}</div>
         ${note ? `<p class="nt${isNew ? " new" : ""}">${esc(note)}</p>` : ""}
         <div class="src"><span>الحديث ${A(e.n)} · ${esc(e.grading || "لم يذكر الشيخ حكمًا")}</span><button type="button" data-a="book" data-k="${e.n}">اقرأه في الكتاب ‹</button></div></div>
@@ -567,10 +597,12 @@ function phone(box, stack, point) {
     if (a === "tap") { tap(); box.querySelector(".tap")?.focus({preventScroll: true}); return; }
     reset();
     if (a === "next") { const t = top(), {list, i} = current(t); if (i + 1 < list.length) t.id = list[i + 1].id; else stack.pop(); }
+    if (a === "prev" || a === "skip") { const t = top(), {list, i} = current(t), x = list[i + (a === "skip" ? 1 : -1)]; if (x) t.id = x.id; }
     if (a === "back") stack.pop();
     if (a === "cat") stack.push({at: "cat", cat: k});
     if (a === "sec") { const list = secCards(k, point);  // one dhikr: straight to it, no list
-      stack.push(list.length === 1 ? {at: "card", id: list[0].id, sec: k} : {at: "sec", sec: k}); }
+      stack.push(list.length === 1 || SUB[k].tree && !SUB[k].list ? {at: "card", id: list[0].id, sec: k} : {at: "sec", sec: k}); }
+    if (a === "all") stack[stack.length - 1] = {at: "sec", sec: top().sec};
     if (a === "card") stack.push({at: "card", id: k, sec: top().sec});
     if (a === "chs") stack.push({at: "chs"});
     if (a === "ch") stack.push({at: "ch", ch: k});
@@ -593,7 +625,8 @@ function drawMock(name) {
   const path = (id, sec, at) => { const cat = sec && SUB[sec].cat.key, list = {at: "sec", sec};
     return [home, ...(sec ? [...(cat === "morning-evening" ? [] : [{at: "cat", cat}]), list] : []), ...(at === "card" ? [{at: "card", id, sec}] : [])]; };
   const shows = [];
-  if (point?.mock.split) { const {from} = point.mock.split, cat = SUB[from].cat.key;
+  if (point?.mock.tree) shows.push(["الآن", [home], null], ["بعد الاقتراح", [{at: "home"}], point]);
+  else if (point?.mock.split) { const {from} = point.mock.split, cat = SUB[from].cat.key;
     shows.push(["الآن", [home, {at: "cat", cat, marks: [from]}], null], ["بعد الاقتراح", [home, {at: "cat", cat}], point]); }
   else if (point?.mock.cat) shows.push(["الآن", [home, {at: "cat", cat: point.mock.cat, marks: point.mock.marks}], null]);
   else if (point) { const m = point.mock; m.was
