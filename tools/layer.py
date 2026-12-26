@@ -48,7 +48,7 @@ PART_KINDS = ["chain", "hadith", "remark"]
 SOURCE_VALUES = {"about": {"occasion", "wording"}, "agrees": {"yes", "partly", "no"},
                  "source": {"book", "hadith", "adawi", "huwayni", "hisn", "ibn-baz", "ibn-uthaymeen", "islamqa"}}
 ENTRY_KEYS = {"entry", "title", "parts", "say", "supports", "note"}
-SAY_KEYS = {"words", "text", "count", "sections", "instruction", "wording", "quran", "same_as", "virtue", "note"}
+SAY_KEYS = {"words", "text", "count", "sections", "instruction", "guidance", "wording", "quran", "same_as", "virtue", "note", "section_notes"}
 
 
 def plain_word(w: str) -> str:
@@ -70,7 +70,8 @@ def wording_text(w: dict, join) -> str:
     wording has its words in "quote"."""
     if "quote" in w:
         return plain_word(w["quote"]) if join is span_text else w["quote"]
-    return cut_first(" ".join(join(words_of(n), [[a, b]]) for n, a, b in w["words"]), w.get("cut", ""))
+    text = cut_first(" ".join(join(words_of(n), [[a, b]]) for n, a, b in w["words"]), w.get("cut", ""))
+    return " ".join([text] * w.get("repeat", 1))
 
 
 @functools.lru_cache(maxsize=None)
@@ -184,10 +185,12 @@ def check_wording(say: dict, statuses: dict[int, str], rows: list[dict]) -> list
     if say.get("wording") and not (say.get("instruction") and "same_as" not in say):
         errors.append("only an instruction with a card of its own has a wording")
     for w in say.get("wording") or []:
-        if set(w) - ({"quote", "source", "text", "count"} if "quote" in w else {"words", "text", "count", "cut"}):
+        if set(w) - ({"quote", "source", "text", "count"} if "quote" in w else {"words", "text", "count", "cut", "repeat"}):
             errors.append(f"unknown wording keys {sorted(w)}")
         if "count" in w and (not isinstance(w["count"], int) or w["count"] < 1):
             errors.append(f"wording count {w['count']!r}")
+        if "repeat" in w and (not isinstance(w["repeat"], int) or w["repeat"] < 2):
+            errors.append(f"wording repeat {w['repeat']!r}")
         if "quote" in w:
             quotes = [search_copy(r["quote"]) for r in rows if r["about"] == "wording" and r["source"] == w.get("source")]
             if not any(f" {search_copy(w['quote'])} " in f" {q} " for q in quotes):
@@ -278,6 +281,11 @@ def check_chapter(slug: str, statuses: dict[int, str]) -> list[str]:
                 errors.append(f"{w}: no section")
             if s.get("instruction") not in (None, True):
                 errors.append(f"{w}: instruction {s['instruction']!r}")
+            by = s.get("section_notes", {})
+            if by and (not isinstance(by, dict) or s.get("note") or not set(by) <= set(s.get("sections") or []) or not all(isinstance(x, str) and x for x in by.values())):
+                errors.append(f"{w}: section_notes gives a note for each of the item's own sections, in place of note")
+            if "guidance" in s and (s["guidance"] is not True or not s.get("instruction") or s.get("wording")):
+                errors.append(f"{w}: guidance is an instruction with no wording")
             errors += [f"{w}: {x}" for x in check_wording(s, statuses, card_sources().get((n, i), []))]
             if s.get("note"):
                 errors += [f"{w}: {x}" for x in check_note(s["note"], n, [s["same_as"]] if "same_as" in s else [])]
@@ -309,13 +317,19 @@ def statuses() -> dict[int, str]:
 
 
 def check_cards(slugs: list[str]) -> list[str]:
-    """«same_as» must lead to an entry with a card of its own, in the same sections."""
-    own, errors, refs = {}, [], []
+    """`order` in sections.json names exactly the section's cards. «same_as» must lead to an entry with a card of its own, in the same sections."""
+    own, errors, refs, cards_in = {}, [], [], {}
     for path in sorted(LAYER.glob("*.json")):
         for item in json.loads(path.read_text(encoding="utf-8"))["entries"]:
             say = item.get("say") or []
             own[item["entry"]] = [set(s.get("sections") or []) for s in say if "same_as" not in s]
             refs += [(path.stem, item["entry"], s) for s in say if "same_as" in s]
+            for k, s in enumerate(say):
+                for x in s.get("sections") or [] if "same_as" not in s else []:
+                    cards_in.setdefault(x, []).append(f"{item['entry']}.{k}")
+    for x in (x for c in CATEGORIES for x in c["sections"] if "order" in x):
+        if sorted(x["order"]) != sorted(cards_in.get(x["key"], [])):
+            errors.append(f"sections.json {x['key']}: order isn't the section's cards {cards_in.get(x['key'])}")
     for slug, n, s in refs:
         ref, cards = s["same_as"], own.get(s["same_as"], [])
         if slug in slugs and not cards:

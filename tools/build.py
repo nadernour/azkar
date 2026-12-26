@@ -170,6 +170,8 @@ def apply_layer(entry: dict, item: dict, words: list[dict]) -> None:
         "count": s["count"],
         "sections": s.get("sections") or [],
         **({"instruction": True} if s.get("instruction") else {}),
+        **({"guidance": True} if s.get("guidance") else {}),
+        **({"section_notes": s["section_notes"]} if s.get("section_notes") else {}),
         **({"wording": [wording(w) for w in s["wording"]]} if s.get("wording") else {}),
         **({"quran": s["quran"]} if s.get("quran") else {}),
         "same_as": s.get("same_as"),

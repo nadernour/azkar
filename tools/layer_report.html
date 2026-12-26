@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>مراجعة بطاقات الأذكار</title>
-<meta name="claude:search" content="صفحة مراجعة بطاقات تطبيق الأذكار، فيها ثلاثة أقسام: نقاط تحتاج قرارًا مع كلام المصادر والاقتراح، وكلمات ينتظر تشكيلها الموافقة مع النص الذي أُخذ منه، والبطاقات كلها كما ستظهر في التطبيق ومصادرها تحتها. يختار المراجع جوابًا أو يكتب ملاحظة، وتُحفظ إجاباته. صفحة عربية خضراء، بخط أميري للأحاديث.">
+<meta name="claude:search" content="صفحة مراجعة بطاقات تطبيق الأذكار، فيها أربعة أقسام: موك أب لشاشات التطبيق على هاتف يُجرَّب بالضغط، ونقاط تحتاج قرارًا مع كلام المصادر والاقتراح، وكلمات ينتظر تشكيلها الموافقة مع النص الذي أُخذ منه، والبطاقات كلها كما ستظهر في التطبيق ومصادرها تحتها. يختار المراجع جوابًا أو يكتب ملاحظة، وتُحفظ إجاباته. صفحة عربية خضراء، بخط أميري للأحاديث.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;600&family=Noto+Kufi+Arabic:wght@600;700&display=swap">
@@ -112,7 +112,69 @@ summary{cursor:pointer;color:var(--muted);font-size:16px;min-height:36px}
 .words s{color:var(--muted);text-decoration:none}
 .words small{font-size:14px;color:var(--muted)}
 @media (max-width:700px){.bar{position:static}.tabs .wrap{overflow:visible}.tabs a{flex:1 1 0;flex-direction:column;align-items:center;gap:0;padding:7px 4px 5px;line-height:1.5}.ba{grid-template-columns:minmax(0,1fr);gap:0}.ba dd{margin-bottom:6px}#count{margin:0}.rows>div{grid-template-columns:2.8em minmax(0,1fr)}.rows>div>:nth-child(3){grid-column:2}}
+.tabs a[hidden]{display:none}
 html{scroll-padding-top:68px}
+/* the mock-up: a phone with the app's screens, in the app's own colours whatever the page's theme */
+#mbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:18px}
+#mbar label{display:flex;gap:8px;align-items:center}
+#mpts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;width:100%}
+#mpts a{display:flex;flex-direction:column;background:var(--soft);color:var(--ink);text-decoration:none;border-radius:12px;padding:8px 12px;font-size:15px;line-height:1.6}
+#mpts b{font-size:20px}
+#mpts small{color:var(--muted);margin-top:auto}
+#mbar [aria-current],#mbar [aria-current] small{background:var(--field);color:#fff}
+#mtext{text-align:center}
+.mstep{display:flex;justify-content:center;align-items:center;gap:14px;margin-bottom:6px;font-size:19px}
+.mstep .chip{padding:7px 16px;flex:none}
+#phones{display:flex;flex-wrap:wrap;gap:28px;justify-content:center}
+#phones figure{margin:0;width:min(390px,100%)}
+#phones figcaption{text-align:center;font-weight:600;font-size:18px;margin-bottom:8px}
+.ph{--c:#0f5a48;--on:#fff;height:780px;border:9px solid #17191c;border-radius:44px;overflow:hidden;display:flex;flex-direction:column;background:#fff;color:#16181d;color-scheme:light;box-shadow:0 14px 40px #0004;line-height:1.6}
+.ph button{border:0;background:none;color:inherit;border-radius:0}
+.ph button:focus-visible{outline-color:#d97706;outline-offset:-3px}
+.ph .hd{display:flex;align-items:center;gap:4px;padding:14px 10px 10px;background:var(--c);color:var(--on)}
+.ph .hd h4{margin:0;flex:1;font:700 18px/1.5 "IBM Plex Sans Arabic",sans-serif;text-align:center}
+.ph .hd button,.ph .hd i{width:44px;height:44px;padding:0;text-align:center;font-size:24px;flex:none;font-style:normal}
+.ph .bd{flex:1;overflow-y:auto;padding:6px 18px 18px}
+.ph .bd,.ph .sh{scrollbar-width:none}
+.ph .hm{font:700 34px/1.4 Amiri,serif;margin:16px 0 12px}
+.ph .two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
+.ph .two button{height:150px;border-radius:24px;padding:16px;background:var(--c);color:var(--on);display:flex;flex-direction:column;font-weight:700;font-size:19px}
+.ph .two small,.ph .li small{font-size:14px;font-weight:400;opacity:.8}
+.ph .li{display:flex;width:100%;gap:12px;align-items:center;justify-content:space-between;min-height:58px;padding:8px 2px;border-bottom:1px solid #e3e5ea}
+.ph .li.ar{font:400 21px/1.7 Amiri,serif}
+.ph .li small{font-family:"IBM Plex Sans Arabic",sans-serif;flex:none}
+.ph .li.new{background:#fff3d6;border-radius:10px;padding-inline:10px}
+.ph.run{background:var(--c)}
+.ph .pg{display:flex;align-items:center;gap:10px;padding:0 20px 10px;color:var(--on);font-size:14px}
+.ph .pg div{flex:1;height:5px;border-radius:9px;background:color-mix(in srgb,var(--on) 28%,transparent)}
+.ph .pg div i{display:block;height:100%;border-radius:9px;background:var(--on)}
+.ph .sh{flex:1;margin:0 10px;background:#fff;border-radius:26px;overflow-y:auto;padding:18px 20px;display:flex;flex-direction:column}
+.ph .tx{margin:auto 0;font-family:Amiri,serif;font-size:27px;line-height:1.95;text-align:center}
+.ph .tx.long{font-size:22px;text-align:start}
+.ph .ln{display:flex;align-items:center;justify-content:space-between;gap:12px;text-align:start;font-size:23px;line-height:1.8;padding:4px 10px;border-radius:12px}
+.ph .ln.at{background:#e3f1eb}
+.ph .ln.ok{opacity:.45}
+.ph .ln b{flex:none;font:600 15px "IBM Plex Sans Arabic",sans-serif}
+.ph .ln small{display:block;font:400 13px/1.5 "IBM Plex Sans Arabic",sans-serif;color:#8a4b00}
+.ph .ln.open{outline:1px dashed #c98a2b;font-size:20px}
+.ph .nt{font-size:15px;color:#4a4f5a;margin:12px 0 0;border-top:1px solid #e3e5ea;padding-top:10px}
+.ph .nt.new{background:#fff3d6;border-radius:10px;padding:10px;border:0;color:#16181d}
+.ph .li.gl{background:#e3f1eb;border-radius:14px;padding:10px 12px;margin:6px 0;border:0}.ph .li.gl small{background:#0f5a48;color:#fff;opacity:1;border-radius:99px;padding:2px 12px}
+.ph .li.ar span{flex:1;min-width:0;white-space:nowrap;overflow:hidden}
+.ph .gd{background:#eef6f2}.ph .tag{align-self:center;background:#0f5a48;color:#fff;border-radius:99px;padding:2px 16px;font-size:14px;font-weight:600}
+.ph div.tap{height:96px}
+.ph .nx{background:var(--on);color:var(--c);border-radius:99px;padding:12px 40px;font-weight:700;font-size:18px}
+.ph .src{display:flex;justify-content:space-between;align-items:center;font-size:14px;color:#4a4f5a;margin-top:6px}
+.ph .src button{color:#0f5a48;font-weight:700;font-size:15px;padding:8px 0}
+.ph .tap{color:var(--on);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:12px;font-size:14px;height:180px;flex:none}
+.ph .rg{width:112px;height:112px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--on) var(--p),color-mix(in srgb,var(--on) 25%,transparent) 0)}
+.ph .rg span{width:96px;height:96px;border-radius:50%;background:var(--c);display:grid;place-items:center;font-size:30px;font-weight:700}
+.ph .fl{font:400 20px/2.05 Amiri,serif;padding-top:10px}
+.ph .ft{background:#f3f4f6;border-radius:14px;padding:10px 14px;margin-top:12px;font:400 17px/1.9 Amiri,serif;overflow-wrap:anywhere}.ph .ft b{font:600 15px "IBM Plex Sans Arabic",sans-serif}.ph .ft p{margin:6px 0 0}
+.ph .tn{display:flex;justify-content:space-between;border-top:1px solid #e3e5ea;padding:6px 12px 12px;flex:none}.ph .tn button{color:#0f5a48;font-weight:700;font-size:15px}
+.ph .bk h5{font:700 21px/1.7 Amiri,serif;margin:8px 0 0;color:#0f5a48}.ph .bk .gr{margin:4px 0;font-weight:600;font-size:15px;color:#0f5a48}
+.ph .pn{text-align:center;font-size:15px;font-weight:600;color:#6b7280;padding:8px 0}
+.ph .fl .chain{color:#6b7280;font-size:18px}.ph .fl .tag{display:block;height:10px;padding:0;font-size:0;background:none}  /* a further narration starts a new line, with no label */
 @media (min-width:701px){#elist .e{scroll-margin-top:112px}}
 a{color:var(--accent)}
 @media (prefers-reduced-motion:no-preference){button{transition:background .15s}}
@@ -128,11 +190,12 @@ a{color:var(--accent)}
   <a href="#points" id="tab-points">نقاط القرار <b></b></a>
   <a href="#vowels" id="tab-vowels">التشكيل <b></b></a>
   <a href="#cards" id="tab-cards">البطاقات <b></b></a>
+  <a href="#mock" id="tab-mock">موك أب <b></b></a>
 </div></nav>
 <main>
   <section class="band" id="view-points" hidden><div class="wrap">
     <h2>نقاط تحتاج قرارك</h2>
-    <p class="lead">قارنتُ متى يقال كل ذكر، ولفظ ما يقال في بطاقات التوجيه، بهذه المصادر: حصن المسلم، ومواقع ابن باز وابن عثيمين والإسلام سؤال وجواب، ودروس الشيخ مصطفى العدوي والشيخ أبي إسحاق الحويني. هذه هي البطاقات التي وجدت فيها فرقًا أو لم أجد لها كلامًا. لم أغيّر منها شيئًا، والقرار لك.</p>
+    <p class="lead">هذه بطاقات وجدتُ فيها ما يحتاج رأيك. في كل نقطة كلام الكتاب أولًا، ثم المصادر الأخرى، ثم اقتراحي. لا يتغير شيء قبل جوابك.</p>
     <div id="plist">جارٍ التحميل…</div>
     <div id="qlist"></div>
   </div></section>
@@ -140,6 +203,13 @@ a{color:var(--accent)}
     <h2>تشكيل ينتظر موافقتك</h2>
     <p class="lead">هذه كلمات تقال في الذكر، ولم يشكّلها الكتاب ولم نجد لها تشكيلًا في قاعدة الأحاديث. أخذتُ تشكيلها من نصوص مشكولة فيها العبارة نفسها. الكلمة <mark>المظلَّلة</mark> هي الجديدة، وتحتها النص الذي أُخذت منه. المصدر هنا للتشكيل فقط، لا للحكم على الحديث. ولن يدخل شيء منها التطبيق قبل موافقتك.</p>
     <div id="vlist">جارٍ التحميل…</div>
+  </div></section>
+  <section class="band" id="view-mock" hidden><div class="wrap">
+    <h2>التطبيق كما سيظهر</h2>
+    <p class="lead">اضغط على قسم، ثم على ذكر، وجرّب العدّاد. الكلام هو كلام البطاقات الحقيقي، أما الألوان والشكل فمبدئية حتى جلسة التصميم.</p>
+    <div id="mbar"></div>
+    <p id="mtext"></p>
+    <div id="phones"></div>
   </div></section>
   <div id="view-cards">
     <div class="bar" id="bar"><div class="wrap">
@@ -166,6 +236,8 @@ a{color:var(--accent)}
 <script>
 {
 const DATA = /*DATA*/null;
+const MOCKS = DATA.points.filter(p => p.mock && !p.done);  // only what waits for the owner: a settled point leaves the page
+DATA.points = DATA.points.filter(p => !p.done);
 const PAGE = 30;
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -262,6 +334,7 @@ function drawPoints() {
     ${(p.cards || []).map(id => pointCard(id, (p.change || {})[id])).join("")}
     ${p.lines ? `<ul class="lines">${p.lines.map(([id, t]) => { const {e, s} = find(id);
       return `<li><span class="num">الحديث ${link(e.n)}</span> <span class="ar">${esc(clip(s.text, 9))}</span><div>${esc(t || s.note || "")}</div></li>`; }).join("")}</ul>` : ""}
+    ${p.mock ? `<p><a href="#mock-${esc(p.id)}">شاهدها في الموك أب، الآن وبعد الاقتراح</a></p>` : ""}
     ${choiceRow(p.id, p.options, p.rec)}</article>`).join("");
 }
 
@@ -304,8 +377,10 @@ function card(e, s, k) {
     ${s.quran.map(recited).join("")}
     ${s.virtue ? `<div class="ar virtue"><span class="lbl">الفضل</span>${esc(s.virtue)}</div>` : ""}
     ${s.note ? `<p class="note">${esc(s.note)}</p>` : ""}
+    ${Object.entries(s.notes).map(([k, x]) => `<p class="note">في قسم «${esc(SUB[k].name)}»: ${esc(x)}</p>`).join("")}
     ${s.same_as ? `<p class="meta">هو ذكر الحديث ${link(s.same_as)}: لهما في التطبيق بطاقة واحدة، ويُذكر هذا الحديث عليها.</p>` : ""}
     ${DATA.points.filter(p => [...(p.cards || []), ...(p.lines || []).map(l => l[0])].includes(`${e.n}.${k}`)).map(p => `<p class="meta">في نقاط القرار: <a href="#${esc(p.id)}">${esc(p.head)}</a></p>`).join("")}
+    <p class="meta"><a href="#mock-${e.n}-${k}">شاهدها في الموك أب</a></p>
     ${s.src.length ? `<details><summary>المصادر (${A(s.src.length)})</summary>${sources(s.src)}</details>` : ""}
   </div>`;
 }
@@ -380,11 +455,164 @@ function go(n) {
   $("e" + n).scrollIntoView();
 }
 
+// ---- the mock-up ----
+// A phone keeps a stack of screens: {at: "home"|"cat"|"sec"|"card"|"chs"|"ch"|"book", …}. `point` puts a point's proposed card in place.
+const TONE = {morning: ["#f4b642", "#1c1303"], evening: ["#1e2454", "#fff"], bedtime: ["#33265c", "#fff"]};
+// a point can also propose to split a section: mock.split = {from, into: [{key, name, cards, notes}]}
+MOCKS.forEach(p => p.mock.split?.into.forEach(s => SUB[s.key] = {...s, cat: SUB[p.mock.split.from].cat}));
+const catSections = (cat, point) => { const x = point?.mock.split; return CAT[cat].sections.flatMap(s => s.key === x?.from ? x.into : [s]); };
+const secCards = (key, point) => {
+  const part = point?.mock.split?.into.find(s => s.key === key);
+  if (part) return part.cards.map(id => { const {e, s} = find(id); return {id, e, s: id in part.notes ? {...s, note: part.notes[id]} : s}; });
+  const m = point?.mock.say && point.mock, list = entries.flatMap(e => e.say.map((s, k) => ({id: `${e.n}.${k}`, e, s})))
+    .filter(c => c.id !== m?.id && !c.s.same_as && c.s.sections.includes(key));
+  if (m && m.say.sections.includes(key)) list.push({id: m.id, e: entries.find(e => e.n === parseInt(m.id)), s: m.say, fresh: !m.old});
+  const order = SUB[key].order;
+  if (order) return list.sort((a, b) => order.indexOf(a.id) - order.indexOf(b.id));
+  return list.sort((a, b) => a.e.n - b.e.n || a.id.localeCompare(b.id));
+};
+const cardsN = n => n === 1 ? "ذكر واحد" : n === 2 ? "ذكران" : A(n) + (n < 11 ? " أذكار" : " ذكرًا");
+// what is counted on a card: each line with its number, or the whole card
+// Nobody counts on a phone while praying: what is said inside the prayer has no counter, and guidance has none either.
+// What is said once needs no counter anywhere, only a next button.
+const PRAYING = ["prayer-opening", "ruku", "rising", "sujud", "between-sujud", "tashahhud", "in-prayer"];
+const counted = s => !s.guide && !s.sections.some(x => PRAYING.includes(x)) && steps(s).some(n => n > 1);
+const steps = s => s.wording.some(w => w.count) ? s.wording.map(w => w.count || 1) : [s.count];
+
+function phone(box, stack, point) {
+  let line = 0, n = 0, done = false, timer;
+  const top = () => stack[stack.length - 1];
+  const reset = () => { clearTimeout(timer); line = n = 0; done = false; };
+  const head = (title, back) => `<div class="hd">${back ? '<button type="button" data-a="back" aria-label="رجوع">→</button>' : "<i></i>"}<h4>${esc(title)}</h4><i></i></div>`;
+  function draw() {
+    const t = top(), [c, on] = TONE[t.sec] || ["#0f5a48", "#fff"];
+    box.style.setProperty("--c", c); box.style.setProperty("--on", on);
+    box.className = "ph" + (t.at === "card" ? " run" : "");
+    if (t.at === "home") {
+      box.innerHTML = `<div class="bd"><div class="hm">الأذكار</div><div class="two">${["morning", "evening"].map(k =>
+        `<button type="button" data-a="sec" data-k="${k}" style="--c:${TONE[k][0]};--on:${TONE[k][1]}">${esc(SUB[k].name)}<small>${cardsN(secCards(k, point).length)}</small></button>`).join("")}</div>
+        ${DATA.categories.filter(x => x.key !== "morning-evening").map(x => `<button type="button" class="li" data-a="cat" data-k="${esc(x.key)}"><b>${esc(x.name)}</b><small>‹</small></button>`).join("")}
+        <button type="button" class="li" data-a="chs"><b>الكتاب، بترتيب الشيخ</b><small>‹</small></button></div>`;
+    } else if (t.at === "cat") {
+      box.innerHTML = head(CAT[t.cat].name, true) + `<div class="bd">${catSections(t.cat, point).map(s =>
+        `<button type="button" class="li${t.marks?.includes(s.key) || s.cards?.map ? " new" : ""}" data-a="sec" data-k="${esc(s.key)}"><b>${esc(s.name)}</b><small>${cardsN(secCards(s.key, point).length)}</small></button>`).join("")}</div>`;
+    } else if (t.at === "sec") {
+      box.innerHTML = head(SUB[t.sec].name, true) + `<div class="bd">${secCards(t.sec, point).map(x => {
+        const all = steps(x.s).reduce((a, b) => a + b, 0);
+        return `<button type="button" class="li ar${x.s.guide ? " gl" : x.fresh && point ? " new" : ""}" data-a="card" data-k="${x.id}"><span>${esc(x.e.say.length > 1 || (!x.s.instruction && !x.s.text.includes(x.e.title)) ? clip(x.s.text, 14) : x.e.title)}</span><small>${x.s.guide ? "توجيه" : counted(x.s) ? times(all) : ""}</small></button>`; }).join("")}</div>`;
+      const row = box.querySelector(".li.new, .li.gl") || (point === null && MOCKS.some(p => location.hash === "#mock-" + p.id && p.mock.after === "list") ? box.querySelector(`[data-k="${MOCKS.find(p => location.hash === "#mock-" + p.id).mock.id}"]`) : null);
+      const bd = box.querySelector(".bd"), mid = () => { if (row?.isConnected) bd.scrollTop = row.offsetTop - bd.offsetTop - bd.clientHeight / 2; };
+      mid(); document.fonts?.ready.then(mid);
+    } else if (t.at === "chs") {
+      box.innerHTML = head("الكتاب", true) + `<div class="bd">${DATA.chapters.map(x =>
+        `<button type="button" class="li" data-a="ch" data-k="${esc(x.slug)}"><b>${esc(x.title)}</b><small>${hadiths(x.last - x.first + 1)}</small></button>`).join("")}</div>`;
+    } else if (t.at === "ch") {
+      box.innerHTML = head(DATA.chapters.find(x => x.slug === t.ch).title, true) + `<div class="bd">${entries.filter(e => e.chapter === t.ch).map(e =>
+        `<button type="button" class="li ar" data-a="book" data-k="${e.n}"><span>${esc(e.title)}</span><small>${A(e.n)}</small></button>`).join("")}</div>`;
+    } else if (t.at === "book") {  // the book itself, one hadith a screen, by its number
+      const e = entries.find(x => x.n === t.n), ch = DATA.chapters.find(x => x.slug === e.chapter);
+      const turn = (n, text) => entries.some(x => x.n === n) ? `<button type="button" data-a="turn" data-k="${n}">${text}</button>` : "<span></span>";
+      box.innerHTML = head(ch.title, true) + `<div class="bd bk"><div class="pn">الحديث ${A(e.n)}</div>${e.heading ? `<h5>${esc(e.heading)}</h5>` : ""}
+        <div class="fl">${fullText(e)}</div><p class="gr">${esc(e.grading || "لم يذكر الشيخ حكمًا")}</p>
+        ${e.foot.length ? `<div class="ft"><b>الحاشية</b>${e.foot.map(f => `<p>${esc(f)}</p>`).join("")}</div>` : ""}</div>
+        <div class="tn">${turn(e.n - 1, `→ الحديث ${A(e.n - 1)}`)}${turn(e.n + 1, `الحديث ${A(e.n + 1)} ←`)}</div>`;
+    } else drawCard(t);
+    fit(); document.fonts?.ready.then(fit);
+  }
+  // a dhikr in a list takes one line, cut after the last whole word that fits
+  function fit() {
+    box.querySelectorAll(".li.ar span").forEach(x => {
+      const all = x.dataset.all ||= x.textContent, w = all.replace(/ …$/, "").split(" ");
+      x.textContent = all;
+      while (x.scrollWidth > x.clientWidth && w.length > 1) { w.pop(); x.textContent = w.join(" ").replace(/[ ،.:]+$/, "") + " …"; }
+    });
+  }
+  function current(t) {
+    const list = t.sec ? secCards(t.sec, point) : [], i = list.findIndex(x => x.id === t.id);
+    if (i >= 0) return {list, i, ...list[i]};
+    const {e, s} = find(t.id), m = point?.mock;
+    return {list: [{id: t.id}], i: 0, e, s: m?.id === t.id ? m.say : s, id: t.id};
+  }
+  function drawCard(t) {
+    const {list, i, e, s} = current(t), note = s.notes?.[t.sec] || s.note, goal = steps(s), y = box.querySelector(".sh")?.scrollTop;
+    const lines = s.wording.length ? s.wording.map((w, k) => goal.length > 1 || w.count
+        ? `<div class="ln${!counted(s) ? "" : done || k < line ? " ok" : k === line ? " at" : ""}${w.open ? " open" : ""}"><span>${esc(w.text)}${w.open ? "<small>كلام الحديث، واللفظ لم يُحدَّد بعد</small>" : ""}</span><b>${k < line || done ? "✓" : times(w.count || 1)}</b></div>`
+        : `<div>${esc(w.text)}</div>`).join("")
+      : s.quran.length ? s.quran.map(q => `<div>${esc(q.text)}</div>`).join("") : `<div>${esc(s.text)}</div>`;
+    const long = (s.quran.length ? s.quran.map(q => q.text).join(" ") : s.text).length > 260 && !s.wording.length;
+    const isNew = point && !point.mock.old && t.id === point.mock.id && s.note !== entries.find(x => x.n === e.n).say[0]?.note;
+    box.innerHTML = head(t.sec ? SUB[t.sec].name : "الذكر", stack.length > 1) + `
+      ${list.length > 1 ? `<div class="pg"><div><i style="width:${(i + (done ? 1 : 0)) / list.length * 100}%"></i></div>${A(i + 1)} من ${A(list.length)}</div>` : ""}
+      <div class="sh${s.guide ? " gd" : ""}">${s.guide ? '<span class="tag">توجيه</span>' : ""}<div class="tx${long ? " long" : ""}">${lines}</div>
+        ${note ? `<p class="nt${isNew ? " new" : ""}">${esc(note)}</p>` : ""}
+        <div class="src"><span>الحديث ${A(e.n)} · ${esc(e.grading || "لم يذكر الشيخ حكمًا")}</span><button type="button" data-a="book" data-k="${e.n}">اقرأه في الكتاب ‹</button></div></div>
+      ${!counted(s) ? `<div class="tap"><button type="button" class="nx" data-a="next">${i + 1 < list.length ? "التالي ←" : "تم"}</button></div>`
+      : !done && goal[line] === 1 ? `<div class="tap"><button type="button" class="nx" data-a="tap">${line + 1 < goal.length || i + 1 < list.length ? "التالي ←" : "تم"}</button></div>` : `<button type="button" class="tap" data-a="tap" aria-label="عدّ مرة"><span class="rg" style="--p:${done ? 100 : n / goal[line] * 100}%"><span>${done ? "✓" : A(n)}</span></span>${
+        done ? (i + 1 < list.length ? "تم، ننتقل للذي بعده" : "انتهى القسم") : `من ${A(goal[line])}<br>اضغط للعد`}</button>`}`;
+    if (y) box.querySelector(".sh").scrollTop = y;
+  }
+  function tap() {
+    if (done) return;
+    const t = top(), {list, i, s} = current(t), goal = steps(s);
+    if (++n >= goal[line]) {
+      if (line + 1 < goal.length) { line++; n = 0; }
+      else { done = true; if (i + 1 < list.length) timer = setTimeout(() => { reset(); t.id = list[i + 1].id; draw(); box.querySelector(".sh").scrollTop = 0; }, 900); }
+    }
+    draw();
+  }
+  box.addEventListener("click", ev => {
+    const b = ev.target.closest("[data-a]");
+    if (!b) return;
+    const {a, k} = b.dataset;
+    if (a === "tap") { tap(); box.querySelector(".tap")?.focus({preventScroll: true}); return; }
+    reset();
+    if (a === "next") { const t = top(), {list, i} = current(t); if (i + 1 < list.length) t.id = list[i + 1].id; else stack.pop(); }
+    if (a === "back") stack.pop();
+    if (a === "cat") stack.push({at: "cat", cat: k});
+    if (a === "sec") { const list = secCards(k, point);  // one dhikr: straight to it, no list
+      stack.push(list.length === 1 ? {at: "card", id: list[0].id, sec: k} : {at: "sec", sec: k}); }
+    if (a === "card") stack.push({at: "card", id: k, sec: top().sec});
+    if (a === "chs") stack.push({at: "chs"});
+    if (a === "ch") stack.push({at: "ch", ch: k});
+    if (a === "book") stack.push({at: "book", n: Number(k)});
+    if (a === "turn") top().n = Number(k);
+    draw();
+  });
+  draw();
+}
+
+// #mock is the app from its first screen, #mock-124-0 one card, #mock-u-s1-68 a point before and after
+function drawMock(name) {
+  const what = name.slice(5), at = MOCKS.findIndex(p => p.id === what), point = MOCKS[at], one = /^(\d+)-(\d+)$/.exec(what);
+  const step = (i, text) => MOCKS[i] ? `<a class="chip" href="#mock-${esc(MOCKS[i].id)}">${text}</a>` : `<span class="chip" style="opacity:.4">${text}</span>`;
+  $("mbar").innerHTML = `<a class="chip"${point || one ? "" : ' aria-current="page"'} href="#mock">التطبيق من أوله</a>
+    <label>الحديث <input id="m-entry" inputmode="numeric" placeholder="رقم الحديث"></label>
+    ${MOCKS.length ? `<nav id="mpts" aria-label="النقاط">${MOCKS.map((p, i) => `<a href="#mock-${esc(p.id)}"${p === point ? ' aria-current="page"' : ""}><b>${A(i + 1)}</b>${esc(p.head)}<small>${p.done ? "✓ تم" : "ينتظر قرارك"}</small></a>`).join("")}</nav>` : ""}`;
+  $("mtext").innerHTML = point ? `<span class="mstep">${step(at - 1, "→ السابق")}<b>${A(at + 1)}. ${esc(point.head)}</b>${step(at + 1, "التالي ←")}</span>${esc(point.mock.text)}` : "";
+  const home = {at: "home"};
+  const path = (id, sec, at) => { const cat = sec && SUB[sec].cat.key, list = {at: "sec", sec};
+    return [home, ...(sec ? [...(cat === "morning-evening" ? [] : [{at: "cat", cat}]), list] : []), ...(at === "card" ? [{at: "card", id, sec}] : [])]; };
+  const shows = [];
+  if (point?.mock.split) { const {from} = point.mock.split, cat = SUB[from].cat.key;
+    shows.push(["الآن", [home, {at: "cat", cat, marks: [from]}], null], ["بعد الاقتراح", [home, {at: "cat", cat}], point]); }
+  else if (point?.mock.cat) shows.push(["الآن", [home, {at: "cat", cat: point.mock.cat, marks: point.mock.marks}], null]);
+  else if (point) { const m = point.mock; m.was
+    ? shows.push(["قبل", path(m.id, m.section, m.before), {mock: {id: m.id, say: m.was, old: true}}], ["الآن، بعد قرارك", path(m.id, m.section, m.after), null])
+    : point.done ? shows.push(["الآن", path(m.id, m.section, m.before), null]) : shows.push(["الآن", path(m.id, m.section, m.before), null], ["بعد الاقتراح", path(m.id, m.section, m.after), point]); }
+  else if (one && entries.find(e => e.n === Number(one[1]))?.say[one[2]]) {
+    let id = `${one[1]}.${one[2]}`, s = find(id).s;
+    if (s.same_as) { const e = entries.find(x => x.n === s.same_as), k = e.say.findIndex(x => !x.same_as); id = `${e.n}.${k}`; s = e.say[k]; }
+    shows.push(["", path(id, s.sections[0], "card"), null]);
+  } else shows.push(["", [home], null]);
+  $("phones").innerHTML = shows.map(([title]) => `<figure>${title ? `<figcaption>${title}</figcaption>` : ""}<div class="ph"></div></figure>`).join("");
+  [...document.querySelectorAll("#phones .ph")].forEach((box, i) => phone(box, shows[i][1], shows[i][2]));
+}
+
 // The address's #name says what to show: a view, a point or vowels of one of them, or an entry (#e126).
-const VIEWS = ["points", "vowels", "cards"];
+const VIEWS = ["points", "vowels", "cards", "mock"];
 function route() {
   const name = location.hash.slice(1), n = /^e(\d+)$/.exec(name);
-  const next = n ? "cards" : name.startsWith("u-") || name.startsWith("q-") ? "points" : name.startsWith("v-") ? "vowels"
+  const next = n ? "cards" : /^mock-/.test(name) ? "mock" : name.startsWith("u-") || name.startsWith("q-") ? "points" : name.startsWith("v-") ? "vowels"
     : VIEWS.includes(name) ? name : DATA.points.length ? "points" : DATA.vowels.length ? "vowels" : "cards";
   if (next !== view) {
     if (view) scrolled[view] = scrollY;
@@ -393,6 +621,7 @@ function route() {
     const top = $("tabs").previousElementSibling.offsetHeight;
     scrollTo(0, scrolled[view] ?? Math.min(scrollY, top));
   }
+  if (view === "mock") { drawMock(name); return; }
   if (n) go(Number(n[1])); else if (!VIEWS.includes(name) && name) $(name)?.scrollIntoView();
 }
 
@@ -446,6 +675,11 @@ document.addEventListener("toggle", ev => {
   if (!box.firstChild) box.innerHTML = fullText(entries.find(e => e.n === Number(d.dataset.n)));
 }, true);
 ["f-show", "f-chapter", "f-section"].forEach(id => $(id).addEventListener("change", () => { fresh = false; shown = PAGE; render(); }));
+$("view-mock").addEventListener("change", ev => {
+  if (ev.target.id !== "m-entry") return;
+  const n = Number(latin(ev.target.value.trim())), e = entries.find(x => x.n === n);
+  if (e?.say.length) location.hash = `mock-${n}-0`; else $("mtext").textContent = "هذا الحديث ليس له بطاقة.";
+});
 $("f-entry").addEventListener("change", ev => { const v = latin(ev.target.value.trim()); if (v) go(Number(v)); });
 addEventListener("hashchange", route);
 $("more").addEventListener("click", () => { fresh = false; shown += PAGE; render(); });
@@ -459,7 +693,6 @@ async function start(data) {
   if (started) return;
   started = true;
   ["points", "vowels"].forEach(v => { $("tab-" + v).hidden = !DATA[v].length && !(v === "points" && DATA.questions.length); });
-  $("tabs").hidden = $("tab-points").hidden && $("tab-vowels").hidden;
   try { entries = await (await fetch("entries.json")).json(); }
   catch (err) { ["elist", "plist", "vlist"].forEach(id => $(id).textContent = "لم تُحمَّل الأحاديث. أعد تحميل الصفحة."); route(); return; }
   if (data?.filters) { filters.forEach((id, i) => $(id).value = data.filters[i]); shown = data.shown || PAGE; fresh = false; }

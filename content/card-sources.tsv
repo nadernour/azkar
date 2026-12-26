@@ -60,6 +60,7 @@ entry	item	about	source	title	url	quote	agrees	note
 65	4	occasion	hisn	الدعاء بعد التشهد الأخير قبل السلام (58)	https://hisnmuslim.com/i/ar/24		yes	
 67	0	occasion	hisn	دعاء الاستفتاح (30)	https://hisnmuslim.com/i/ar/16		yes	
 68	0	occasion	islamqa	تخريج حديث في التسبيح والتحميد والتكبير عشرا في افتتاح الصلاة	https://islamqa.info/ar/answers/160115	فيكون من أدعية الاستفتاح التي تقال بعد تكبيرة الإحرام وقبل القراءة	yes	
+68	0	wording	hadith	افتتاح صلاة الليل		ويتعوذ من ضيق المقام يوم القيامة	yes	لفظ التعوذ في رواية النسائي للحديث نفسه: أعوذ بالله من ضيق المقام يوم القيامة
 73	0	occasion	ibn-baz	حكم قول: (آمين) بعد الفاتحة	https://binbaz.org.sa/fatwas/14780/%D8%AD%D9%83%D9%85-%D9%82%D9%88%D9%84-%D8%A7%D9%85%D9%8A%D9%86-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D9%81%D8%A7%D8%AA%D8%AD%D8%A9	كلمة آمين سنة للإمام والمنفرد والجماعة، سنة بعد الفاتحة	yes	
 79	0	occasion	hisn	دعاء الركوع (34)	https://hisnmuslim.com/i/ar/17		yes	
 79	0	occasion	hisn	دعاء السجود (42)	https://hisnmuslim.com/i/ar/19		yes	
@@ -71,6 +72,7 @@ entry	item	about	source	title	url	quote	agrees	note
 90	0	occasion	hisn	دعاء الرفع من الركوع (39)	https://hisnmuslim.com/i/ar/18		yes	
 91	0	occasion	islamqa	قول الصحابي: ربنا لك الحمد حمدا كثيرا طيبا هل يدل على مشروعية الزيادة في العبادة	https://islamqa.info/ar/answers/285348	وجاء في حديث آخر أن القائل أسرع ودخل في الصلاة وقد حفزه النفس، فحمد الله على ذلك	yes	
 92	0	occasion	ibn-baz	011 فصل في إطالة الركعة الأولى وقراءة السور وغير ذلك	https://binbaz.org.sa/audios/406/011-%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%A7%D8%B7%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%B1%D9%83%D8%B9%D8%A9-%D8%A7%D9%84%D8%A7%D9%88%D9%84%D9%89-%D9%88%D9%82%D8%B1%D8%A7%D8%A1%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D8%B1-%D9%88%D8%BA%D9%8A%D8%B1-%D8%B0%D9%84%D9%83	"رواه مسلم من حديث عبدالله ابن أبي أوفى في ""الصلاة"" باب ""ما يقول إذا رفع رأسه من الركوع"""	partly	لم يذكر الحديث موضعا، وباب مسلم: ما يقول إذا رفع رأسه من الركوع
+93	0	occasion	book	عنوان الحديث		الحث على الدعاء في السجود	yes	
 94	0	occasion	hisn	دعاء السجود (46)	https://hisnmuslim.com/i/ar/19		yes	
 95	0	occasion	hisn	دعاء السجود (47)	https://hisnmuslim.com/i/ar/19		yes	
 96	0	occasion	hisn	دعاء الجلسة بين السجدتين (48)	https://hisnmuslim.com/i/ar/20		yes	
@@ -86,6 +88,8 @@ entry	item	about	source	title	url	quote	agrees	note
 111	0	occasion	ibn-uthaymeen	هل توجد فروق بين صلاة الرجل وصلاة المرأة ؟	https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D9%87%D9%84%20%D8%AA%D9%88%D8%AC%D8%AF%20%D9%81%D8%B1%D9%88%D9%82%20%D8%A8%D9%8A%D9%86%20%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D8%B1%D8%AC%D9%84%20%D9%88%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D9%85%D8%B1%D8%A3%D8%A9%20%D8%9F/3d787839-0930-4efa-9cbe-c7a06dcb5530	لأن التسبيح للرجال والتصفيق للنساء	partly	للرجال، والمرأة تصفق
 117	0	occasion	hisn	الأذكار بعد السلام من الصلاة (69)	https://hisnmuslim.com/i/ar/25		yes	
 119	0	occasion	hisn	الأذكار بعد السلام من الصلاة (69)	https://hisnmuslim.com/i/ar/25		yes	
+119	0	wording	hadith	حديث أبي هريرة « من سبح في دبر كل صلاة .. »		من سبح في دبر كل صلاة ثلاثا وثلاثين وحمد الله ثلاثا وثلاثين وكبر الله ثلاثا وثلاثين	yes	
+119	0	wording	hisn	الأذكار بعد السلام من الصلاة (69)	https://hisnmuslim.com/i/ar/25		yes	
 120	0	occasion	ibn-baz	حكم الترتيب في الأذكار بعد الصلاة	https://binbaz.org.sa/fatwas/23051/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8-%D9%81%D9%8A-%D8%A7%D9%84%D8%A7%D8%B0%D9%83%D8%A7%D8%B1-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9	أو يكون التكبير أربعا وثلاثين، كله يقوله بعد السلام	yes	
 120	0	wording	ibn-baz	الأذكار الواردة بعد الصلاة	https://binbaz.org.sa/fatwas/17728/%D8%A7%D9%84%D8%A7%D8%B0%D9%83%D8%A7%D8%B1-%D8%A7%D9%84%D9%88%D8%A7%D8%B1%D8%AF%D8%A9-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9	وإن شاء زاد التكبيرة الرابعة تمام المائة	yes	
 121	1	occasion	ibn-baz	الأذكار الواردة بعد الصلاة	https://binbaz.org.sa/fatwas/17728/%D8%A7%D9%84%D8%A7%D8%B0%D9%83%D8%A7%D8%B1-%D8%A7%D9%84%D9%88%D8%A7%D8%B1%D8%AF%D8%A9-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9	سبحان الله، والحمد لله، ولا إله إلا الله، والله أكبر خمسا وعشرين	yes	
@@ -93,6 +97,8 @@ entry	item	about	source	title	url	quote	agrees	note
 122	0	occasion	hisn	الأذكار بعد السلام من الصلاة (67)	https://hisnmuslim.com/i/ar/25		yes	
 123	0	occasion	hisn	الأذكار بعد السلام من الصلاة (68)	https://hisnmuslim.com/i/ar/25		yes	
 124	0	occasion	hisn	الأذكار بعد السلام من الصلاة (66)	https://hisnmuslim.com/i/ar/25		yes	
+124	0	wording	book	حاشية الحديث		كيف الاستغفار ؟ قال : تقول : استغفر الله ، استغفر الله	yes	
+124	0	wording	hisn	الأذكار بعد السلام من الصلاة (66)	https://hisnmuslim.com/i/ar/25		yes	
 126	0	occasion	adawi	تفسير سورة الحشر [3]	https://audio.islamweb.net/audio/index.php?page=FullContent&audioid=126223	الدعاء دبر الصلوات المكتوبة بعد الأذكار فيه شيء من النزاع، وأكثر أهل العلم على جوازه؛ لحديث النبي صلى الله عليه وسلم: ( يا معاذ! لا تدع أن تقول دبر كل صلاة	yes	يستدل به على الدعاء بعد الصلاة
 126	0	occasion	hisn	الدعاء بعد التشهد الأخير قبل السلام (59)	https://hisnmuslim.com/i/ar/24		partly	بعد التشهد الأخير قبل السلام، وعندنا بعد الصلاة
 126	0	occasion	ibn-baz	"متى يُقال: ""اللهم أعني على ذكرك..""؟"	https://binbaz.org.sa/fatwas/23146/%D9%85%D8%AA%D9%89-%D9%8A%D9%82%D8%A7%D9%84-%D8%A7%D9%84%D9%84%D9%87%D9%85-%D8%A7%D8%B9%D9%86%D9%8A-%D8%B9%D9%84%D9%89-%D8%B0%D9%83%D8%B1%D9%83	في دبر كل صلاة قبل السلام، أفضل قبل السلام	no	قبل السلام، وعندنا بعد الصلاة
@@ -107,6 +113,7 @@ entry	item	about	source	title	url	quote	agrees	note
 130	0	occasion	hisn	الأذكار بعد السلام من الصلاة (71)	https://hisnmuslim.com/i/ar/25		yes	
 133	0	occasion	ibn-baz	"حكم قول ""الصلاة جامعة"" في الكسوف والعيدين؟"	https://binbaz.org.sa/fatwas/31550/%D8%AD%D9%83%D9%85-%D9%82%D9%88%D9%84-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%83%D8%B3%D9%88%D9%81-%D9%88%D8%A7%D9%84%D8%B9%D9%8A%D8%AF%D9%8A%D9%86	فقط الكسوف ينادى لها: الصلاة جامعة	yes	
 134	0	occasion	ibn-baz	باب الذكر في الكسوف	https://binbaz.org.sa/audios/3285/%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%B0%D9%83%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D9%83%D8%B3%D9%88%D9%81	فإذا رأيتم شيئا من ذلك فافزعوا إلى ذكره ودعائه واستغفاره	yes	
+135	0	occasion	book	عنوان الحديث		دعاء الله والصلاة عند الكسوف	yes	
 140	0	occasion	ibn-baz	17 الفصل الثاني والعشرون: في الذكر عند المصيبة	https://binbaz.org.sa/audios/3865/17-%D8%A7%D9%84%D9%81%D8%B5%D9%84-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%88%D8%A7%D9%84%D8%B9%D8%B4%D8%B1%D9%88%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D8%B0%D9%83%D8%B1-%D8%B9%D9%86%D8%AF-%D8%A7%D9%84%D9%85%D8%B5%D9%8A%D8%A8%D8%A9	وفي الأحاديث الأخيرة الحث على الاستسقاء عند الجدب	yes	
 141	0	occasion	hisn	أذكار الصباح والمساء (76)	https://hisnmuslim.com/i/ar/27		yes	
 142	0	occasion	hisn	أذكار الصباح والمساء (79)	https://hisnmuslim.com/i/ar/27		yes	
